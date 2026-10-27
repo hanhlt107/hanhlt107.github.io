@@ -1,4 +1,4 @@
-{% assign maxRelated = 3 %}
+{% assign maxRelated = 12 %}
 {% assign minCommon = 1 %}
 {% assign related = "" | split: "" %}
 
@@ -16,44 +16,165 @@
   {% endunless %}
 {% endfor %}
 
-{% assign related = related | sort: "date" | reverse | limit: maxRelated %}
+{% assign related = related | sort: "date" | reverse %}
 
 {% if related.size > 0 %}
-<div class="related-posts-section">
+<div class="related-posts-section" data-rp-carousel>
   <div class="related-posts-header">
     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
       stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/>
     </svg>
-    Bài viết liên quan
+    <span class="related-posts-header-text">Bài viết liên quan</span>
+    <div class="rp-nav" aria-hidden="true">
+      <button type="button" class="rp-arrow rp-prev" aria-label="Bài trước">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button type="button" class="rp-arrow rp-next" aria-label="Bài tiếp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
   </div>
-  <div class="related-posts-grid">
-    {% for post in related %}
-    <a href="{{ post.url | relative_url }}" class="related-post-card">
-      {% if post.thumbnail-img %}
-      <div class="related-post-thumb" style="background-image: url('{{ post.thumbnail-img | relative_url }}')"></div>
-      {% else %}
-      <div class="related-post-thumb related-post-thumb--placeholder">
-        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
-          stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
-          <line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
-        </svg>
-      </div>
-      {% endif %}
-      <div class="related-post-info">
-        <span class="related-post-title">{{ post.title }}</span>
-        <span class="related-post-meta">
-          <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/>
-            <line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+
+  <div class="rp-viewport">
+    <div class="rp-track">
+      {% for post in related limit: maxRelated %}
+      <a href="{{ post.url | relative_url }}" class="related-post-card">
+        {% if post.thumbnail-img %}
+        <div class="related-post-thumb" style="background-image: url('{{ post.thumbnail-img | relative_url }}')"></div>
+        {% else %}
+        <div class="related-post-thumb related-post-thumb--placeholder">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
           </svg>
-          {{ post.date | date: "%d/%m/%Y" }}
-        </span>
-      </div>
-    </a>
-    {% endfor %}
+        </div>
+        {% endif %}
+        <div class="related-post-info">
+          <span class="related-post-title">{{ post.title }}</span>
+          <span class="related-post-meta">
+            <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            {{ post.date | date: "%d/%m/%Y" }}
+          </span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
   </div>
+
+  <div class="rp-dots" aria-hidden="true"></div>
 </div>
+
+<script>
+(function () {
+  var root = document.querySelector('[data-rp-carousel]');
+  if (!root) return;
+  var viewport = root.querySelector('.rp-viewport');
+  var track = root.querySelector('.rp-track');
+  var dotsWrap = root.querySelector('.rp-dots');
+  var prevBtn = root.querySelector('.rp-prev');
+  var nextBtn = root.querySelector('.rp-next');
+  var cards = Array.prototype.slice.call(track.children);
+  if (cards.length === 0) return;
+
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var AUTOPLAY_MS = 4000;
+  var timer = null;
+  var pages = [];      // array of scrollLeft offsets, one per "page"
+  var current = 0;
+
+  function perView() {
+    var cardW = cards[0].getBoundingClientRect().width;
+    var gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 0;
+    var n = Math.round((viewport.clientWidth + gap) / (cardW + gap));
+    return Math.max(1, n);
+  }
+
+  function buildPages() {
+    pages = [];
+    var step = perView();
+    for (var i = 0; i < cards.length; i += step) {
+      pages.push(cards[i].offsetLeft - track.offsetLeft);
+    }
+    // build dots
+    dotsWrap.innerHTML = '';
+    if (pages.length <= 1) {
+      root.classList.add('rp-single');
+      return;
+    }
+    root.classList.remove('rp-single');
+    pages.forEach(function (_, i) {
+      var d = document.createElement('button');
+      d.type = 'button';
+      d.className = 'rp-dot';
+      d.setAttribute('aria-label', 'Trang ' + (i + 1));
+      d.addEventListener('click', function () { goTo(i, true); });
+      dotsWrap.appendChild(d);
+    });
+    syncActive();
+  }
+
+  function syncActive() {
+    var x = viewport.scrollLeft;
+    var best = 0, bestDist = Infinity;
+    pages.forEach(function (p, i) {
+      var dist = Math.abs(p - x);
+      if (dist < bestDist) { bestDist = dist; best = i; }
+    });
+    current = best;
+    var dots = dotsWrap.children;
+    for (var i = 0; i < dots.length; i++) {
+      dots[i].classList.toggle('is-active', i === current);
+    }
+  }
+
+  function goTo(i, userAction) {
+    if (pages.length === 0) return;
+    current = (i + pages.length) % pages.length;
+    viewport.scrollTo({ left: pages[current], behavior: reduceMotion ? 'auto' : 'smooth' });
+    if (userAction) restart();
+  }
+
+  function next() { goTo(current + 1); }
+  function prev() { goTo(current - 1); }
+
+  function start() {
+    if (reduceMotion || pages.length <= 1) return;
+    stop();
+    timer = setInterval(function () { goTo(current + 1); }, AUTOPLAY_MS);
+  }
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function restart() { stop(); start(); }
+
+  if (nextBtn) nextBtn.addEventListener('click', function () { next(); restart(); });
+  if (prevBtn) prevBtn.addEventListener('click', function () { prev(); restart(); });
+
+  root.addEventListener('mouseenter', stop);
+  root.addEventListener('mouseleave', start);
+  root.addEventListener('focusin', stop);
+  root.addEventListener('focusout', start);
+  viewport.addEventListener('scroll', function () {
+    window.clearTimeout(viewport._rpScrollT);
+    viewport._rpScrollT = window.setTimeout(syncActive, 120);
+  }, { passive: true });
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) stop(); else start();
+  });
+
+  var rt;
+  window.addEventListener('resize', function () {
+    window.clearTimeout(rt);
+    rt = window.setTimeout(function () { buildPages(); goTo(current); }, 200);
+  });
+
+  buildPages();
+  start();
+})();
+</script>
 {% endif %}

@@ -17,19 +17,72 @@
   margin-bottom: 16px;
 }
 
-.related-posts-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
+.related-posts-header-text {
+  flex: 1;
+  min-width: 0;
 }
 
-@media (max-width: 768px) {
-  .related-posts-grid { grid-template-columns: 1fr; }
+/* Carousel nav (arrows in header) */
+.rp-nav {
+  display: flex;
+  gap: 6px;
+}
+
+.rp-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid #e6e8eb;
+  background: #fff;
+  color: #4a5568;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.rp-arrow:hover {
+  background: #008aff;
+  border-color: #008aff;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.rp-arrow:active {
+  transform: translateY(0);
+}
+
+.rp-single .rp-nav,
+.rp-single .rp-dots {
+  display: none;
+}
+
+/* Viewport + track */
+.rp-viewport {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  margin: 0 -2px;
+  padding: 2px;
+}
+
+.rp-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.rp-track {
+  display: flex;
+  gap: 14px;
 }
 
 .related-post-card {
   display: flex;
   flex-direction: column;
+  flex: 0 0 calc((100% - 28px) / 3);
+  scroll-snap-align: start;
   border: 1px solid #eaecf0;
   border-radius: 10px;
   overflow: hidden;
@@ -95,4 +148,65 @@
   font-size: 0.72rem;
   color: #aab0bc;
   font-family: 'Open Sans', sans-serif;
+}
+
+/* Dots */
+.rp-dots {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 16px;
+}
+
+.rp-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: #d4d9e0;
+  cursor: pointer;
+  transition: background 0.2s ease, width 0.2s ease;
+}
+
+.rp-dot:hover {
+  background: #a9b2c0;
+}
+
+.rp-dot.is-active {
+  width: 20px;
+  background: #008aff;
+}
+
+@media (max-width: 768px) {
+  .related-post-card {
+    flex: 0 0 calc((100% - 14px) / 2);
+  }
+}
+
+@media (max-width: 480px) {
+  .related-post-card {
+    flex: 0 0 85%;
+  }
+}
+
+/* Dark mode */
+body.dark-mode .rp-arrow {
+  background: #1b1f27;
+  border-color: #2b313c;
+  color: #c2cad5;
+}
+
+body.dark-mode .rp-arrow:hover {
+  background: #008aff;
+  border-color: #008aff;
+  color: #fff;
+}
+
+body.dark-mode .rp-dot {
+  background: #3a424b;
+}
+
+body.dark-mode .rp-dot.is-active {
+  background: #58a6ff;
 }

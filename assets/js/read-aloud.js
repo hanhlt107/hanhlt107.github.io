@@ -13,10 +13,14 @@
 
   var VOICE = 'vi-VN-Wavenet-A';
 
-  var PLAY_LABEL   = '▶︎ Nghe bài viết';
-  var PAUSE_LABEL  = '⏸ Tạm dừng';
-  var RESUME_LABEL = '▶︎ Tiếp tục';
-  var LOAD_LABEL   = '⏳ Đang tải giọng…';
+  var PLAY_LABEL   = '▶︎';
+  var PAUSE_LABEL  = '⏸';
+  var RESUME_LABEL = '▶︎';
+  var LOAD_LABEL   = '⏳';
+
+  function setPlayingState(on) {
+    box.classList.toggle('is-playing', !!on);
+  }
 
   var CHUNK = 1800;
   var blockEls = [];
@@ -93,6 +97,7 @@
     fetchChunk(i).then(function (url) {
       if (!playing) return;
       playBtn.textContent = PAUSE_LABEL;
+      setPlayingState(true);
       audio.src = url;
       audio.playbackRate = parseFloat(rateSel.value) || 1;
       audio.play();
@@ -121,6 +126,7 @@
       u.onend = function () { if (playing) speak(i + 1); };
       u.onerror = function () { if (playing) speak(i + 1); };
       playBtn.textContent = PAUSE_LABEL;
+      setPlayingState(true);
       synth.speak(u);
     }
     speak(fromChunk);
@@ -141,6 +147,7 @@
     idx = 0;
     playBtn.textContent = PLAY_LABEL;
     stopBtn.disabled = true;
+    setPlayingState(false);
   }
 
   function reset() {
@@ -154,10 +161,10 @@
   playBtn.addEventListener('click', function () {
     if (!playing) {
       if (!useFallback && audio.src && audio.paused && audio.currentTime > 0 && !audio.ended) {
-        playing = true; audio.play(); playBtn.textContent = PAUSE_LABEL; return;
+        playing = true; audio.play(); playBtn.textContent = PAUSE_LABEL; setPlayingState(true); return;
       }
       if (useFallback && window.speechSynthesis && window.speechSynthesis.paused) {
-        playing = true; window.speechSynthesis.resume(); playBtn.textContent = PAUSE_LABEL; return;
+        playing = true; window.speechSynthesis.resume(); playBtn.textContent = PAUSE_LABEL; setPlayingState(true); return;
       }
       startPlaying();
     } else {
@@ -165,6 +172,7 @@
       if (useFallback && window.speechSynthesis) window.speechSynthesis.pause();
       else audio.pause();
       playBtn.textContent = RESUME_LABEL;
+      setPlayingState(false);
     }
   });
 

@@ -8,12 +8,22 @@
 {% assign prev_index = cur_index | minus: 1 %}
 {% assign next_index = cur_index | plus: 1 %}
 {% assign human_pos = cur_index | plus: 1 %}
+{% assign pct = human_pos | times: 100 | divided_by: series_posts.size %}
 
 <nav class="series-nav" aria-label="Điều hướng chuỗi bài {{ page.series }}">
   <div class="series-nav-head">
-    <span class="series-nav-badge">📚 Chuỗi bài</span>
-    <span class="series-nav-title">{{ page.series }}</span>
-    <span class="series-nav-count">Bài {{ human_pos }}/{{ series_posts.size }}</span>
+    <span class="series-nav-icon" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+    </span>
+    <div class="series-nav-heading">
+      <span class="series-nav-eyebrow">Chuỗi bài</span>
+      <span class="series-nav-title">{{ page.series }}</span>
+    </div>
+    <span class="series-nav-count">Bài {{ human_pos }}<span class="series-nav-count-total">/{{ series_posts.size }}</span></span>
+  </div>
+
+  <div class="series-nav-progress" aria-hidden="true">
+    <span class="series-nav-progress-fill" style="width: {{ pct }}%"></span>
   </div>
 
   <details class="series-nav-list">

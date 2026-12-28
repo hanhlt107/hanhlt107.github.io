@@ -9,7 +9,7 @@ Bạn là một fan cứng của **Marvel** nhưng không biết nên xem phim t
 
 💡 Đừng lo! Bài viết này sẽ giúp bạn xem **toàn bộ phim Marvel theo đúng dòng thời gian** để có trải nghiệm **hoàn hảo nhất!**
 
->🔥 Lưu ý: Danh sách này được cập nhật đến năm 2023 - đủ để bạn nắm bắt trọn vẹn câu chuyện trước khi bước vào những phần phim mới!
+>🔥 Lưu ý: Danh sách này được cập nhật đến tháng 12/2026 - đủ để bạn nắm bắt trọn vẹn câu chuyện trước khi bước vào những phần phim mới!
 
 <div style="border: 1px solid #e6e6e6; margin:64px 0"></div>
 
@@ -1342,7 +1342,158 @@ Monica Rambeau tỉnh dậy ở một vũ trụ song song, nơi cô được g�
 Post-credits:
 Bộ phim kết thúc với việc Kamala Khan chủ động tìm đến Kate Bishop (Hawkeye) tại căn hộ của cô, giống như cách Nick Fury từng tìm đến Tony Stark, và ngỏ ý muốn thành lập một đội siêu anh hùng mới. Điều này chính thức xác nhận việc xây dựng biệt đội anh hùng trẻ tuổi trong tương lai.
 
-_Trên đây là các phim siêu anh hùng trong danh sách thứ tự xem phim Marvel. Tất cả các phim đều có điểm iMDb cao và doanh thu ấn tượng. Đó là lý do mà nhiều người xem đi xem lại rất nhiều lần và chưa bao giờ cảm thấy chán._
+⚔️ **4. Deadpool & Wolverine (2024)**
+
+![anh](/assets/img/deadpool-wolverine-2024.jpg)
+
+Là bộ phim dán nhãn R đầu tiên của MCU, Deadpool & Wolverine (2024) vừa là màn chào sân ồn ào của gã lính đánh thuê lắm mồm, vừa là lời tri ân dành cho cả một thời kỳ phim Marvel của hãng Fox.
+
+Năm 2018, Wade Wilson (Ryan Reynolds) dùng thiết bị du hành thời gian của Cable để tìm đến Trái Đất-616 với hy vọng được gia nhập Avengers, nhưng bị Happy Hogan từ chối thẳng thừng. Sáu năm sau, Wade đã chia tay Vanessa, treo bộ đồ Deadpool lên và sống lay lắt bằng nghề bán xe cũ.
+
+Đúng ngày sinh nhật, Wade bị Cơ quan Phương sai Thời gian (TVA) bắt giữ và đưa đến gặp Mr. Paradox (Matthew Macfadyen). Gã đề nghị cho Wade một tương lai ở Dòng thời gian Thiêng liêng, kèm theo một sự thật tàn nhẫn: vũ trụ của Wade đang lụi tàn vì "thực thể neo" giữ cho nó ổn định — Logan — đã chết. Paradox còn định dùng cỗ máy Time Ripper để đẩy nhanh quá trình hủy diệt đó.
+
+Không chấp nhận mất đi những người mình yêu thương, Wade đánh cắp thiết bị TemPad và lùng sục khắp đa vũ trụ để tìm một Logan thay thế. Người anh mang về lại là một Wolverine (Hugh Jackman) say xỉn, dằn vặt, bị xem là phiên bản tệ nhất trong mọi vũ trụ. Khi Wade nhận ra Paradox đang hành động sau lưng cấp trên, gã lập tức tống cả hai vào Cõi Hư Không (The Void) — bãi phế thải ở tận cùng thời gian.
+
+Tại đây, họ bị bắt cùng Johnny Storm (Chris Evans) và đưa đến trước mặt Cassandra Nova (Emma Corrin), người chị em song sinh tàn độc của Giáo sư X. Johnny bị giết, còn Wade và Logan may mắn thoát khỏi con quái vật Alioth. Khi Logan phát hiện lời hứa "TVA có thể sửa lại quá khứ" chỉ là lời nói suông, hai kẻ bất tử lao vào đánh nhau đến ngất lịm.
+
+Họ được một nhóm kháng chiến cứu giúp, gồm Laura, Elektra, Blade và Gambit. Chính Laura đã thuyết phục Logan, người luôn day dứt vì cái chết của các đồng đội X-Men, đứng dậy chiến đấu thêm một lần nữa. Nhờ chiếc mũ của Juggernaut, cả nhóm khống chế được năng lực của Cassandra, và ả mở cánh cổng cho Wade cùng Logan trở về.
+
+Thế nhưng, Cassandra bám theo họ với âm mưu chiếm Time Ripper để xóa sổ mọi dòng thời gian, chỉ chừa lại Cõi Hư Không. Sau màn hỗn chiến với cả một đội quân biến thể Deadpool, Wade và Logan buộc phải phá hủy cỗ máy, dù biết người làm việc đó sẽ mất mạng. Cả hai cùng nắm tay gánh lấy nguồn năng lượng khủng khiếp, tiêu diệt Cassandra và kỳ diệu thay, cùng sống sót.
+
+Bộ phim khép lại trong một bữa tiệc ấm cúng bên bạn bè. Paradox bị bắt, vũ trụ của Wade được cứu, Logan ở lại bắt đầu cuộc đời mới bên Laura, còn Wade được khích lệ để hàn gắn với Vanessa.
+
+_Doanh thu phòng vé toàn cầu của phim là 1,338 tỷ USD._
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/73_1biulkYk" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+🦅 **5. Captain America: Brave New World (2025)**
+
+![anh](/assets/img/captain-america-2025.jpg)
+
+Tiếp nối chiếc khiên mà Steve Rogers để lại, Captain America: Brave New World (2025) là bài kiểm tra thực sự đầu tiên của Sam Wilson (Anthony Mackie) trong vai trò Captain America — một người hùng không có huyết thanh, chỉ có đôi cánh và lòng quả cảm.
+
+Năm tháng sau khi Thaddeus Ross (Harrison Ford) đắc cử Tổng thống Mỹ, Sam cùng chàng Falcon mới Joaquin Torres (Danny Ramirez) được cử đến Mexico để chặn đứng thương vụ mua bán hàng mật do Sidewinder (Giancarlo Esposito) đánh cắp. Họ thu hồi được món hàng, nhưng Sidewinder tẩu thoát.
+
+Ross mời Sam đến Nhà Trắng và ngỏ ý nhờ anh tái lập biệt đội Avengers. Tại hội nghị, ông công bố một kim loại mới mang tên Adamantium, được tìm thấy trên Đảo Celestial — phần thân thể của Tiamut nhô lên giữa Ấn Độ Dương sau sự kiện Eternals. Ross muốn các nước ký hiệp ước chia sẻ nguồn tài nguyên này để tránh một cuộc chạy đua vũ trang.
+
+Bất ngờ, giai điệu bài hát "Mr. Blue" vang lên. Isaiah Bradley (Carl Lumbly), người lính siêu chiến binh từng bị chính phủ Mỹ giam cầm, cùng nhiều người khác đột nhiên nổ súng về phía Ross rồi tỉnh lại mà không nhớ gì. Để minh oan cho Isaiah, Sam lần theo dấu vết đến một căn cứ bí mật và tìm ra kẻ giật dây: Samuel Sterns (Tim Blake Nelson), nhà khoa học bị nhiễm máu của Hulk từ sự kiện The Incredible Hulk, sở hữu trí tuệ siêu việt và khả năng điều khiển tâm trí.
+
+Sự thật dần phơi bày. Ross mắc bệnh tim giai đoạn cuối và sống được nhờ những viên thuốc do Sterns điều chế. Ông từng hứa trả tự do cho Sterns nhưng lại nuốt lời, khiến hắn nuôi hận và quyết phá nát danh tiếng của ông. Sterns điều khiển phi công Mỹ tấn công hạm đội Nhật Bản, suýt châm ngòi chiến tranh. Sam và Torres kịp thời ngăn chặn thảm họa trên không, nhưng Torres bị thương nặng.
+
+Đỉnh điểm của bộ phim bùng nổ ngay giữa buổi họp báo. Những viên thuốc đã âm thầm tích tụ phóng xạ gamma trong cơ thể Ross, và khi bí mật bị phanh phui, cơn thịnh nộ biến vị Tổng thống thành Red Hulk, phá nát một phần Nhà Trắng. Sau trận chiến không cân sức, Sam không hạ gục Ross bằng nắm đấm mà bằng lời nói, nhắc ông nhớ về những lần ngắm hoa anh đào cùng cô con gái Betty (Liv Tyler). Red Hulk dịu lại và trở về hình dạng con người.
+
+Bộ phim khép lại khi Isaiah được minh oan, hiệp ước được thông qua, còn Ross từ chức và tự nguyện vào nhà tù Raft. Tại đây, ông cuối cùng cũng được gặp lại con gái. Sam mời Torres gia nhập đội hình Avengers mới.
+
+Post-credits:
+Trong phòng giam, Sterns cảnh báo Sam rằng thế giới này không phải là duy nhất, và một cuộc tấn công từ những thế giới khác đang đến gần.
+
+_Doanh thu phòng vé toàn cầu của phim là 415 triệu USD._
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/1pHDWnXmK7Y" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+💥 **6. Thunderbolts\* (2025)**
+
+![anh](/assets/img/thunderbolts-2025.jpg)
+
+Khép lại Giai đoạn 5, Thunderbolts\* (2025) không kể về những người hùng hoàn hảo, mà về một nhóm kẻ lạc lõng mang đầy vết sẹo tâm lý, buộc phải học cách dựa vào nhau.
+
+Yelena Belova (Florence Pugh) vẫn chưa nguôi nỗi đau mất chị gái Natasha và ngày càng thấy trống rỗng với những phi vụ làm cho giám đốc CIA Valentina Allegra de Fontaine (Julia Louis-Dreyfus). Đứng trước nguy cơ bị luận tội, Valentina quyết định xóa sạch dấu vết: bà ta cử Yelena, John Walker (Wyatt Russell), Ava Starr (Hannah John-Kamen) và Taskmaster đến cùng một cơ sở bí mật để họ tự tiêu diệt lẫn nhau.
+
+Trong cuộc chạm trán, Taskmaster thiệt mạng, còn một chàng trai mất trí nhớ tên Bob (Lewis Pullman) bất ngờ tỉnh dậy từ khoang ngủ đông. Nhận ra mình đã bị gài bẫy, cả nhóm bắt tay nhau tìm đường thoát thân. Kỳ lạ thay, mỗi khi chạm vào Bob, họ lại nhìn thấy những ký ức đau đớn nhất đời mình.
+
+Bob thực chất là người sống sót của Dự án Sentry, một thí nghiệm tạo ra siêu nhân. Anh lao ra làm mồi nhử để cả nhóm chạy thoát, trúng đạn mà không hề hấn gì, rồi bị Valentina bắt về Tháp Avengers cũ, nay mang tên Watchtower. Bà ta muốn biến anh thành vị cứu tinh mới của nước Mỹ. Trong khi đó, nhóm của Yelena được "bố nuôi" Alexei Shostakov (David Harbour) giải cứu, rồi hợp lực cùng nghị sĩ Bucky Barnes (Sebastian Stan) tiến về New York.
+
+Sentry dễ dàng đánh bại tất cả. Nhưng khi anh quay sang chống lại Valentina và bị kích hoạt thiết bị ngắt, một thứ đáng sợ hơn trỗi dậy: The Void, hiện thân của nỗi trầm cảm và mặc cảm sâu kín trong Bob. Bóng tối nuốt chửng New York, giam cầm người dân trong những ký ức ám ảnh nhất của họ.
+
+Yelena chủ động bước vào bóng tối để tìm Bob, và các đồng đội lần lượt theo sau. Trong tâm trí anh, họ hiểu ra rằng không thể thắng The Void bằng nắm đấm: càng đánh trả, Bob càng bị nó nuốt lấy. Thứ cứu được anh là một cái ôm và lời khẳng định rằng anh không hề đơn độc. Ánh sáng trở lại, thành phố được giải thoát.
+
+Khi cả nhóm chuẩn bị bắt Valentina, bà ta nhanh tay hơn một bước, dẫn họ ra trước ống kính báo chí và giới thiệu đây là "New Avengers". Cả nhóm đành diễn theo, nhưng Yelena khẽ nói vào tai bà ta: từ giờ, chính họ mới là người nắm thóp bà.
+
+Post-credits:
+Mười bốn tháng sau, New Avengers đang đau đầu vì bị Sam Wilson kiện chuyện bản quyền tên gọi. Đúng lúc đó, Watchtower phát hiện một con tàu đến từ chiều không gian khác, trên thân in biểu tượng số "4", chính thức mở đường cho Bộ Tứ Siêu Đẳng.
+
+_Doanh thu phòng vé toàn cầu của phim là 382,4 triệu USD._
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/-sAOWhvheK8" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+### 🌌 Giai Đoạn 6: Ngày Tàn Của Đa Vũ Trụ
+
+🔥 **1. The Fantastic Four: First Steps (2025)**
+
+![anh](/assets/img/fantastic-four-2025.jpg)
+
+Mở màn Giai đoạn 6, The Fantastic Four: First Steps (2025) đưa khán giả đến Trái Đất-828, một thế giới thập niên 1960 mang màu sắc tương lai hoài cổ, nơi Bộ Tứ Siêu Đẳng là những người hùng duy nhất.
+
+Năm 1964, cả thế giới kỷ niệm bốn năm ngày Reed Richards (Pedro Pascal), Sue Storm (Vanessa Kirby), Ben Grimm (Ebon Moss-Bachrach) và Johnny Storm (Joseph Quinn) có được siêu năng lực sau một chuyến bay vào vũ trụ. Niềm vui nhân đôi khi Reed và Sue thông báo họ sắp có con đầu lòng.
+
+Thế nhưng, bình yên không kéo dài lâu. Silver Surfer (Julia Garner) xuất hiện và tuyên bố Trái Đất đã bị đánh dấu để hủy diệt bởi Galactus (Ralph Ineson), thực thể vũ trụ chuyên nuốt chửng các hành tinh. Nhóm lập tức bay vào không gian để tìm cách ngăn chặn, nhưng bị bắt giữ và đưa đến trước mặt hắn.
+
+Galactus cảm nhận được đứa bé trong bụng Sue mang sức mạnh vũ trụ khổng lồ, đủ để gánh thay cơn đói vĩnh hằng của hắn. Hắn đưa ra một cuộc trao đổi tàn nhẫn: giao đứa trẻ, Trái Đất sẽ được tha. Bộ Tứ từ chối và liều mình tháo chạy. Giữa cuộc rượt đuổi nghẹt thở quanh một ngôi sao neutron, Sue hạ sinh bé trai Franklin ngay trên tàu.
+
+Trở về nhà, họ đối mặt với sự phẫn nộ của cả thế giới vì đã chọn một đứa trẻ thay vì hàng tỷ sinh mạng. Sue bế Franklin bước ra trước đám đông và khẳng định cô sẽ không hy sinh con mình, nhưng cũng không từ bỏ nhân loại. Lời nói chân thành ấy đã hàn gắn lại niềm tin.
+
+Reed vạch ra kế hoạch dịch chuyển cả Trái Đất sang một hệ sao khác bằng những cây cầu khổng lồ, nhưng Silver Surfer phá hủy gần hết. Johnny giải mã được quá khứ của cô: cô là Shalla-Bal, người đã chấp nhận làm sứ giả cho Galactus để cứu lấy hành tinh quê hương. Sự thật ấy khiến cô dao động và bỏ đi.
+
+Với cây cầu cuối cùng còn sót lại ở Quảng trường Thời Đại, cả nhóm quyết định dụ Galactus vào bẫy. Sue dốc toàn bộ sức lực đẩy hắn về phía cánh cổng. Khi Johnny định hy sinh thân mình để kết thúc trận chiến, Shalla-Bal quay lại, thay cậu lao vào đẩy Galactus qua cổng và biến mất cùng hắn. Sue trút hơi thở cuối cùng vì kiệt sức, nhưng chính bé Franklin đã đưa mẹ trở về từ cõi chết.
+
+Mid-credits:
+Bốn năm sau, Sue đi lấy một cuốn sách để đọc cho Franklin. Khi quay lại, cô chết lặng: một người đàn ông khoác áo choàng xanh lá, tay cầm chiếc mặt nạ kim loại, đang ở bên con trai mình. Doctor Doom đã xuất hiện.
+
+_Doanh thu phòng vé toàn cầu của phim là 521,9 triệu USD._
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/pAsmrKyMqaA" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+🕷️ **2. Spider-Man: Brand New Day (2026)**
+
+![anh](/assets/img/spider-2026.jpg)
+
+Bốn năm sau câu thần chú khiến cả thế giới quên đi Peter Parker trong No Way Home, Spider-Man: Brand New Day (2026) là câu chuyện trưởng thành và cô đơn nhất của chàng Người Nhện do Tom Holland thủ vai.
+
+Peter chọn không xuất hiện trở lại trong đời MJ (Zendaya) và Ned (Jacob Batalon) để bảo vệ họ. Cậu dồn hết thời gian cho việc giữ gìn New York, được người dân yêu mến và được thám tử Jean DeWolff tin tưởng. Nhưng đằng sau lớp mặt nạ là một chàng trai chỉ còn biết trò chuyện bên mộ dì May.
+
+Mọi chuyện thay đổi khi một kẻ ngoại cảm bí ẩn, có khả năng nhảy từ cơ thể người này sang người khác, liên tục tấn công các cơ sở của Cục Kiểm soát Thiệt hại (DODC) để tìm thứ gọi là "V-Max". Trong lúc điều tra, Peter chạm trán Frank Castle / Punisher (Jon Bernthal) và nhận được manh mối từ Yelena Belova.
+
+Đúng lúc ấy, MJ và Ned trở về New York, và Peter phải tận mắt nhìn MJ hôn bạn trai mới. Sáng hôm sau, cơ thể cậu bắt đầu biến đổi: giác quan nhạy bén hơn, cổ tay mọc ra cơ quan phun tơ. Không làm chủ được sức mạnh mới, cậu đánh Mac Gargan / Scorpion một cách tàn bạo và vô tình làm một cảnh sát bị thương. Peter tìm đến Bruce Banner (Mark Ruffalo) để học cách chế tạo thiết bị kìm hãm năng lực.
+
+Kẻ ngoại cảm lần ra MJ qua bức thư Peter viết mà chưa bao giờ dám gửi. Sau khi cứu được cô, Peter phát hiện danh tính thật của đối thủ: Jean Grey (Sadie Sink), một dị nhân tuổi thiếu niên. Jean điều khiển Banner, biến anh thành Hulk và gây ra trận hỗn chiến tại trụ sở DODC trước khi bị giám đốc Bill Metzger (Tramell Tillman) bắt giữ.
+
+MJ đọc được bức thư. Peter xin lỗi và thổ lộ tình cảm, nhưng cô không còn chút ký ức nào về cậu. Dù vậy, cô vẫn mở lòng và mời cậu đến chơi cùng Ned. Cũng từ đây, Peter nhận ra Metzger đã nói dối: Jean chỉ đang đi tìm Sara, người chị em ruột cũng có năng lực ngoại cảm bị DODC bắt cóc và đã chết trong phòng giam. "V-Max" chỉ là dòng chữ phai mờ trên ống thông gió, hình ảnh cuối cùng Sara gửi cho Jean.
+
+Sự thật khiến Jean mất kiểm soát, tạo ra một trường năng lượng làm đóng băng mọi người xung quanh. Peter tháo bỏ thiết bị kìm hãm, chấp nhận con người mới của mình và ngăn Jean giết Metzger. Cậu để cô bước vào tâm trí mình, nơi có ký ức về dì May và tình yêu thương vô điều kiện. Hai kẻ mất mát tìm thấy sự đồng cảm. Khi Castle nổ súng về phía Jean, Peter lao ra đỡ đạn và bị thương nguy kịch, nhưng Jean đã dùng năng lực giữ lại mạng sống cho cậu.
+
+Bộ phim khép lại nhẹ nhàng mà xúc động. Trước mộ dì May, Peter hứa sẽ không cố gánh vác mọi thứ một mình nữa. Cậu gặp lại Ned, giới thiệu bản thân từ đầu bằng chính cái bắt tay quen thuộc năm nào.
+
+_Doanh thu phòng vé toàn cầu của phim là 2,541 tỷ USD, cao nhất trong các phim về Người Nhện._
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/8TZMtslA3UY" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+👿 **3. Avengers: Doomsday (2026)**
+
+_Phim khởi chiếu ngày 18/12/2026. Phần dưới đây tiết lộ toàn bộ nội dung, bạn hãy cân nhắc nếu chưa ra rạp nhé!_
+
+![anh](/assets/img/avengers-2026.jpg)
+
+Bảy năm sau Endgame, các Avengers tái hợp trên màn ảnh rộng, và Robert Downey Jr. trở lại MCU trong một vai diễn hoàn toàn trái ngược: Victor von Doom / Doctor Doom, kẻ đẩy cả đa vũ trụ đến bờ diệt vong.
+
+Đa vũ trụ đang sụp đổ. Các thế giới lần lượt va chạm và xóa sổ lẫn nhau trong những vụ Incursion, cho đến khi chỉ còn lại ba: Trái Đất-10005 của X-Men, Trái Đất-828 của Bộ Tứ Siêu Đẳng và Trái Đất-616 của Avengers.
+
+Reed Richards tìm đến người bạn cũ Victor von Doom, nhà độc tài kiêm pháp sư đeo mặt nạ của Latveria, để cùng dùng những khẩu pháo plasma khổng lồ giữ cho ba thế giới không đâm vào nhau. Tại đây, họ phát hiện Steve Rogers (Chris Evans) và Peggy Carter (Hayley Atwell) đang sống ẩn dật cùng con trai James. Steve tạm biệt gia đình, giúp Reed thuyết phục đội Avengers của Sam Wilson và New Avengers của Yelena cùng hợp tác. Sau một cuộc đụng độ, những X-Men còn sống sót cũng đồng ý tham gia.
+
+Trong khi đó, Thor (Chris Hemsworth) mơ thấy em trai Loki (Tom Hiddleston) và cùng Steve đi tìm. Ở tận cùng thời gian, nơi Loki một mình giữ cho đa vũ trụ không tan vỡ, họ chỉ còn thấy thi thể của anh với "Trái tim Thế giới" đã bị moi mất. Hung thủ chính là Doom. Vợ và con trai hắn đã chết trong một tai nạn do sự xuất hiện của Steve và Peggy ở Trái Đất-828 gây ra, và hắn muốn viết lại toàn bộ thực tại để trả thù.
+
+Khi bị vạch mặt, Doom chiếm quyền điều khiển các khẩu pháo. Scott Lang (Paul Rudd) hy sinh để phá hủy một khẩu, nhưng thế giới của X-Men vẫn bị xóa sổ. Cyclops (James Marsden) ở lại đến giây phút cuối cùng để những người khác kịp thoát thân. Chưa dừng lại, Doom còn bắt cóc Peggy và James.
+
+Các anh hùng chia làm hai: một nhóm cố trì hoãn vụ va chạm cuối cùng, nhóm còn lại tấn công pháo đài Latveria. Thor cầu nguyện cha mình và được ban sức mạnh Odinforce. Anh gần như đã đánh bại Doom, cho đến khi chiếc mặt nạ rơi xuống, để lộ khuôn mặt giống hệt Tony Stark. Chỉ một khoảnh khắc chần chừ, Thần Sấm phải trả giá bằng cả mạng sống. Steve cũng không còn nhấc nổi búa Mjölnir và bị Doom bắt giữ.
+
+Hai thế giới cuối cùng va vào nhau. Doom hiến tế James để hoàn tất nghi lễ, nhào nặn nên một thế giới mới từ tàn tích và tự phong mình làm Hoàng đế Thượng đế. Những người hùng bị hắn thay đổi ký ức và số phận: Bộ Tứ Siêu Đẳng trở thành kẻ phục tùng, còn Steve phải chiến đấu như một đấu sĩ mang tên Nomad.
+
+Giữa màn đêm tuyệt vọng ấy, một con tàu nhỏ rơi xuống thế giới mới. Bên trong là một phiên bản Tony Stark đến từ Trái Đất-1438, thắp lên tia hy vọng cuối cùng trước trận chiến Avengers: Secret Wars.
+
+_Tính đến ngày 27/12/2026, doanh thu phòng vé toàn cầu của phim là 1,545 tỷ USD._
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/irVNGjRFZGk" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+_Trên đây là các phim siêu anh hùng trong danh sách thứ tự xem phim Marvel. Phần lớn các phim đều có điểm iMDb cao và doanh thu ấn tượng. Đó là lý do mà nhiều người xem đi xem lại rất nhiều lần và chưa bao giờ cảm thấy chán._
 
 <div style="border: 1px solid #e6e6e6; margin:64px 0"></div>
 
@@ -1352,6 +1503,6 @@ _Trên đây là các phim siêu anh hùng trong danh sách thứ tự xem phim 
 ✅ **Xem theo thứ tự thời gian** nếu bạn là người mới!  
 ✅ **Đừng bỏ qua các after-credit**, vì chúng chứa nhiều manh mối quan trọng!  
 ✅ **Xem thêm series Marvel trên Disney**+, như Loki, WandaVision, What If…? để hiểu rõ hơn về Đa vũ trụ.  
-✅ **Chuẩn bị tinh thần cho Giai đoạn 6**, vì Secret Wars sẽ là bom tấn lớn nhất lịch sử Marvel!  
+✅ **Chuẩn bị tinh thần cho Avengers: Secret Wars** (dự kiến ra rạp ngày 17/12/2027), phần tiếp theo trực tiếp của Doomsday!  
 
 📢 **Bạn đã sẵn sàng bước vào thế giới Marvel chưa? Hãy chuẩn bị cho những hành trình siêu anh hùng đầy kịch tính phía trước nhé!** 🚀

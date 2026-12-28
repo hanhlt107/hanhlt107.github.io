@@ -3,9 +3,8 @@ _site
 .sass-cache
 .vagrant
 
-# node / wrangler (trading-proxy)
+# node
 node_modules/
-.wrangler/
 *.log
 
 # general

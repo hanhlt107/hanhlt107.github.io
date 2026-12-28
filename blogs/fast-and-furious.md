@@ -1,17 +1,16 @@
 ---
 layout: page
 title: Fast & Furious 
-subtitle: Tốc độ, tình anh em và những phi vụ nghẹt thở
+subtitle: Tóm tắt 10 phần phim và ngoại truyện Hobbs & Shaw
 ---
 
-### Giới thiệu: Gia đình là tất cả
-_Từ những con phố rực lửa ở Los Angeles đến các đại lộ xa hoa châu Âu, từ sa mạc Abu Dhabi đến băng sơn Nam Cực, Fast & Furious không chỉ là những cú drift cháy lốp hay pha hành động phi thực — đó là câu chuyện về gia đình, lòng trung thành và niềm tin giữa những con người cùng chiến tuyến._
+Phần đầu tiên, năm 2001, chỉ là chuyện một cảnh sát chìm trà trộn vào giới đua xe Los Angeles. Đến Fast Five, loạt phim chuyển hẳn sang những phi vụ trộm cướp, rồi sau đó là giải cứu thế giới.
 
-_Bộ saga cũng chuyển mình từ những cuộc đua đường phố đến những phi vụ giải cứu toàn cầu, nhưng sợi dây xuyên suốt chưa từng đứt: khi ngồi quanh bàn, họ là gia đình. Mỗi hành trình, mỗi cú vào số đều là một lời hứa về việc bảo vệ nhau đến cùng. Đây không chỉ là những bộ phim về xe hơi, mà là bản trường ca về tình anh em, về việc vượt qua mọi giới hạn để bảo vệ những người mình yêu thương, bất kể họ đến từ đâu hay mang dòng máu nào._
+Bài này đi theo thứ tự phát hành, ngoại truyện Hobbs & Shaw để cuối.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🏁 1. The Fast and the Furious (2001) – Khởi đầu của tình anh em
+### 1. The Fast and the Furious (2001) – Khởi đầu của tình anh em
 Ngay từ những giây phút mở đầu, không gian của tác phẩm được bao phủ bởi màn đêm sâu thẳm trên các cung đường vận tải ở Los Angeles, nơi một toán cướp bí ẩn điều khiển ba chiếc xe Honda Civic độ đèn neon đen tuyền, thực hiện một vụ cướp táo bạo như phim hành động khi ép sát và nhảy lên cabin một chiếc xe tải mui trần đang lao vút trên xa lộ để cướp đi lô hàng điện tử đắt giá. Sự việc chấn động này khiến FBI và cảnh sát Los Angeles phải bắt tay vào cuộc, và họ quyết định tung ra Brian O'Conner, một cảnh sát chìm trẻ tuổi, đầy tham vọng, người được cài cắm vào thế giới ngầm của những tay đua xe đường phố bất hợp pháp để tìm ra tung tích toán cướp. Brian lấy danh nghĩa là một nhân viên tiệm đồ chơi xe, ngày ngày tiếp cận quán ăn của Mia Toretto để lọt vào mắt xanh của anh trai cô, Dominic Toretto — một huyền thoại sống trong giới đua xe độ, người nắm giữ vương quốc ngầm của những đêm rực lửa xăng và tiếng động cơ gầm rú.
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/ZsJz2TJAPjw" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -24,7 +23,7 @@ Bộ phim đẩy lên cao trào đỉnh điểm khi Dominic và Brian dừng l�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🚦 2. Fast 2 Furious (2003) – Thử thách niềm tin
+### 2. Fast 2 Furious (2003) – Thử thách niềm tin
 Nối tiếp hành trình sau khi thả đi huyền thoại Dominic Toretto, Brian O’Conner lập tức bị sa thải khỏi sở cảnh sát Los Angeles và trở thành một kẻ đào tẩu bị truy nã gắt gao trên khắp nước Mỹ.
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/F_VIM03DXWI" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -39,7 +38,7 @@ Phi vụ kết thúc thắng lợi, Brian O’Conner và Roman Pearce chính th�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🗼 3. The Fast and the Furious: Tokyo Drift (2006) – Bài học trong khúc cua
+### 3. The Fast and the Furious: Tokyo Drift (2006) – Bài học trong khúc cua
 Ở Tokyo, Sean Boswell – một cậu học sinh trung học ngỗ ngược, có niềm đam mê tốc độ điên cuồng — liên tục gây ra những vụ tai nạn kinh hoàng, mà đỉnh điểm là màn đua xe tàn phá một khu đô thị mới để tranh giành một cô gái. Để cứu con trai khỏi án tù giam, người mẹ tuyệt vọng buộc phải tống khứ Sean sang Tokyo để sống cùng người cha nghiêm khắc, vốn là một quân nhân Mỹ đang giải ngũ tại một khu phố ổ chuột nghèo nàn. Tại ngôi trường mới, Sean lạc lõng giữa một nền văn hóa xa lạ cho đến khi gặp Twinkie — một tay buôn lậu vặt mang dòng máu Mỹ, người đã đưa cậu bước chân vào thế giới ngầm của giới quái xế Tokyo, ẩn giấu bên trong những bãi đỗ xe nhiều tầng ngầm dưới lòng đất.
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/p8HQ2JLlc4E" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -54,7 +53,7 @@ Bộ phim khép lại với một bất ngờ chấn động ở những giây c
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🔁 4. Fast & Furious (2009) – Trở về
+### 4. Fast & Furious (2009) – Trở về
 Mở đầu đầy phấn khích tại Cộng hòa Dominica, Dominic Toretto cùng người tình Letty Ortiz và băng nhóm mới — bao gồm cả Han Lue thời trẻ — thực hiện một vụ cướp tàu chở dầu kinh điển ngay trên đường cao tốc, nơi Dom phải lái chiếc Buick GNX lách qua bồn chứa dầu đang bốc cháy ngùn ngụt trong một màn trình diễn kỹ năng thượng thừa. Tuy nhiên, nhận thấy sự truy quét gắt gao của cảnh sát quốc tế đang đe dọa đến sự an toàn của những người thân yêu, Dom lẳng lặng rời đi trong đêm, để lại Letty cùng một xấp tiền với hy vọng cô sẽ có một cuộc đời bình yên. Trái ngang thay, không lâu sau đó tại Panama, Dom nhận được cuộc gọi định mệnh từ em gái Mia, báo tin dữ rằng Letty đã bị sát hại dã man trong một vụ tai nạn xe hơi đầy uẩn khúc tại Los Angeles. Cơn thịnh nộ tột cùng dẫn lối Dom trở lại Mỹ, nơi anh tìm thấy dấu vết của loại nhiên liệu nitromethane hiếm tại hiện trường, dẫn thẳng tới một tay môi giới xe độ tên là David Park.
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/YXZjANEY6bA" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -67,7 +66,7 @@ Bộ phim đẩy lên cao trào đầy cảm xúc khi tòa án tuyên án Dom 25
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 💰 5. Fast Five (2011) – Cú “đánh” để đời ở Rio
+### 5. Fast Five (2011) – Cú “đánh” để đời ở Rio
 Bộ phim bắt đầu với khoảnh khắc chiếc xe bus chở tù binh bị chặn lại giữa bình nguyên hoang vắng, Brian O’Conner và Mia Toretto thực hiện một cú áp sát điên rồ, lật nhào chiếc xe chở tù để giải cứu Dominic Toretto, chính thức biến cả ba thành những kẻ đào tẩu bị truy nã gắt gao nhất hành tinh. 
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/mw2AqdB5EVA" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -82,7 +81,7 @@ Tác phẩm khép lại đầy viên mãn và rực rỡ khi khối tài sản 1
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 👪 6. Fast & Furious 6 (2013) – Gia đình trên hết
+### 6. Fast & Furious 6 (2013) – Gia đình trên hết
 Sau thành công ở Rio, cả đội tưởng chừng đã có thể sống an phận với số tiền cướp được. Nhưng đặc vụ Luke Hobbs tìm đến tận nhà của Dominic Toretto, mang theo tập hồ sơ hiện trường vụ cướp để đổi lấy một thỏa thuận tối thượng: Dom phải tập hợp lại biệt đội quái xế của mình để giúp chính phủ triệt phá một băng đảng khủng bố công nghệ cao xuyên quốc gia, đổi lại toàn bộ gia đình anh sẽ nhận được một lệnh ân xá hoàn toàn để trở về Mỹ làm lại cuộc đời. Câu chuyện bứt tốc dịch chuyển đến thủ đô London, Anh Quốc, nơi Dom cùng Brian O’Conner, Han, Gisele, Roman và Tej tái ngộ để đối đầu với Owen Shaw — gã cựu thiếu tá đặc nhiệm khét tiếng mang tư duy quân đội lạnh lùng, kẻ chuyên sử dụng những chiếc xe lật (Flip Car) tự chế có thiết kế như mũi tên để húc văng và lật nhào mọi phương tiện bọc thép của cảnh sát Interpol. 
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/dKi5XoeTN0k" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -95,7 +94,7 @@ Trở lại ngôi nhà thân thương ở Los Angeles, ngôi nhà nơi mọi th�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🌅 7. Furious 7 (2015) – Lời tạm biệt trên đường chân trời
+### 7. Furious 7 (2015) – Lời tạm biệt trên đường chân trời
 Bi kịch lại ập đến khi Deckard Shaw – anh trai của Owen Shaw – cựu đặc nhiệm vô hình của MI6 và là một con quái vật chiến tranh thực sự, kẻ đơn thương độc mã đột nhập vào trụ sở DSS tại Atlanta, đánh bại đặc vụ Luke Hobbs trong một trận cận chiến nảy lửa bằng lựu đạn và thuốc nổ, khiến Hobbs bị thương nặng phải nhập viện cấp cứu, đồng thời đánh cắp toàn bộ hồ sơ của băng Toretto. Chỉ vài phút sau, một quả bom thư được gửi đến từ Tokyo đã kích nổ, thổi bay hoàn toàn ngôi nhà biểu tượng của dòng tộc Toretto thành một đống hoang tàn đổ nát ngay trước mắt Dominic Toretto, Brian O’Conner và Mia cùng đứa con nhỏ.
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/Skpu5HaVkOc" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -110,7 +109,7 @@ Bộ phim khép lại với những giây phút lấy đi nước mắt của h�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ❄️ 8. The Fate of the Furious (2017) – Khi Dom quay lưng
+### 8. The Fate of the Furious (2017) – Khi Dom quay lưng
 Câu chuyện bắt đầu tại thủ đô Havana, Cuba rực rỡ nắng vàng, nơi Dominic Toretto và Letty Ortiz đang tận hưởng tuần trăng mật muộn đầy hạnh phúc sau bao sóng gió. Sự bình yên ấy lập tức bị bóp nghẹt khi Dom tình cờ chạm trán Cipher — một nữ thiên tài khủng bách công nghệ ngầm, kẻ sở hữu mái tóc bện thừng lạnh lùng và một trí tuệ ma quỷ, kẻ đã đưa ra một đoạn video bí mật trên điện thoại buộc Dom phải phản bội lại toàn bộ những người anh em sinh tử của mình để phục tùng ả. 
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/JwMKRevYa_M" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -125,7 +124,7 @@ Bộ phim khép lại rực rỡ và ấm áp trên sân thượng của một t
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🧲 9. F9 (2021) – Anh em tương tàn
+### 9. F9 (2021) – Anh em tương tàn
 Dominic Toretto cùng Letty và cậu con trai nhỏ Brian sống bình yên bên mái nhà tranh, ẩn dật ngoài rìa thung lũng thì ba người anh em quen thuộc là Roman Pearce, Tej Parker và Ramsey  xuất hiện đột ngột mang theo một thông điệp cầu cứu khẩn cấp từ Đặc vụ Mr. Nobody, người mà chiếc chuyên cơ riêng vừa bị tấn công và rơi xuống vùng rừng núi giả định Montequinto sau khi áp giải nữ ác quỷ Cipher. Dù ban đầu từ chối dấn thân vào hiểm họa vì muốn bảo vệ con trai, Dom đã chết lặng khi xem đoạn clip hiện trường và nhận ra biểu tượng chữ thập của gia tộc Atreides, buộc anh phải một lần nữa thắt chặt dây an toàn tiến vào vùng đất dữ. 
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/FUK2kdPsBws" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -140,7 +139,7 @@ Kết phim khép lại đầy ấm áp và trọn vẹn tại Los Angeles, nơi 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ✖️ 10. Fast X (2023) – Món nợ quá khứ
+### 10. Fast X (2023) – Món nợ quá khứ
 Sự bình yên ngắn ngủi của gia đình Toretto lập tức bị bóp nghẹt và kéo tuột vào một trò chơi sinh tử tàn khốc nhất lịch sử qua phần phim Fast X (2023). Bóng ma quá khứ trỗi dậy lần này là Dante Reyes (Jason Statham / Jason Momoa) — gã con trai lập dị, điên loạn và mang tâm lý vặn vẹo của tên trùm tài phiệt Hernan Reyes, kẻ đã sống sót sau cú lật két sắt trên cây cầu Rio năm 2011 và dành suốt 12 năm qua để lên một kế hoạch trả thù tàn độc, không phải để giết Dominic Toretto mà là để khiến Dom phải đau đớn tột cùng khi nhìn từng người thân yêu phải máu chảy thịt rơi.
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/32RAq6JzY-w" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -153,7 +152,7 @@ Bộ phim khép lại với một loạt những nút thắt chấn động thá
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🛡️ 11. Hobbs & Shaw (2019) – Ngoại truyện
+### 11. Hobbs & Shaw (2019) – Ngoại truyện
 _Hai gã “khắc khẩu” mạnh như núi – Luke Hobbs và Deckard Shaw – tưởng chừng không đội trời chung, nay buộc phải hợp tác chống lại Brixton Lore, một ác nhân cải tạo sinh học có sức mạnh siêu phàm và âm mưu hủy diệt thế giới. Tốc độ vẫn đó, những pha hành động vẫn mãn nhãn, nhưng sắc thái chuyển sang buddy-cop hài hước, mở rộng vũ trụ Fast theo một cách đầy giải trí và mới lạ, tập trung vào những pha đối thoại dí dỏm và sự ăn ý bất ngờ giữa hai ngôi sao hành động._
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/HZ7PAyCDwEg" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -166,5 +165,7 @@ Bộ phim khép lại với hình ảnh Hobbs đưa con gái về thăm quê n�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### Lời kết
-_Cuối cùng, Fast & Furious không chỉ là chuyện thắng thua trên đường đua hay trong những phi vụ mạo hiểm. Đó là những cái ôm siết chặt giữa anh em, lời hứa trở về sau mỗi chuyến đi, và niềm tin bất diệt rằng: dù bão tố thế nào, dù đối mặt với kẻ thù ghê gớm ra sao, gia đình luôn là điểm đến cuối cùng, là nơi mỗi thành viên tìm thấy sức mạnh, tình yêu và sự bình yên. Từ những khởi đầu khiêm tốn trên đường phố Los Angeles, Fast & Furious đã trở thành một hiện tượng toàn cầu, một bản hùng ca về tốc độ, tình bạn và sức mạnh không thể phá vỡ của tình anh em._
+### Vài điều về thứ tự xem
+Tokyo Drift chiếu thứ ba nhưng câu chuyện lại diễn ra sau Fast & Furious 6. Vì vậy Han vẫn xuất hiện ở các phần 4, 5 và 6.
+
+Phần 11 tên là Fast Forever, dự kiến ra rạp năm 2028 và sẽ khép lại loạt phim chính.

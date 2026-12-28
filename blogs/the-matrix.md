@@ -1,17 +1,18 @@
 ---
 layout: page
 title: The Matrix
-subtitle: 🕶️ Khi con người tỉnh giấc khỏi giấc mơ ảo
+subtitle: Tóm tắt 4 phần phim
 effect: matrix
 ---
-_Ra mắt lần đầu năm 1999, **The Matrix** đã làm chấn động cả Hollywood với ý tưởng “thế giới giả lập” vượt thời đại. Bộ phim do chị em Wachowski đạo diễn, kết hợp võ thuật Hong Kong, hiệu ứng “bullet time” huyền thoại và những câu hỏi triết học sâu sắc về thực tại. Đây không chỉ là một bộ phim hành động khoa học viễn tưởng, mà còn là một tác phẩm mang tính biểu tượng, định hình lại cách kể chuyện và kỹ xảo điện ảnh trong thế kỷ 21._
 
-_Nhân vật trung tâm – **Neo** (Keanu Reeves) – từ một lập trình viên bình thường trong thế giới ảo, đã trở thành “The One” (Người được chọn) trong cuộc chiến giải phóng nhân loại khỏi sự kiểm soát của máy móc. Cùng với các nhân vật biểu tượng khác như Morpheus và Trinity, Neo dẫn dắt khán giả vào một hành trình khám phá bản chất của thực tại và tự do._
+Neo (Keanu Reeves) là lập trình viên ban ngày, hacker ban đêm, cho đến khi Morpheus cho anh biết thế giới anh đang sống chỉ là một chương trình máy tính. Loài người thật ra đang bị máy móc nuôi để lấy năng lượng.
+
+Phim đầu của chị em Wachowski ra mắt năm 1999. Hai phần sau chiếu cùng năm 2003, còn Resurrections ra năm 2021.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🕶️ 1. The Matrix (1999)
-_IMDb: ⭐ 8.7/10_
+### 1. The Matrix (1999)
+_IMDb: 8.7/10_
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/vKQi3bBA1y8?si=vD8OHjA7Q1eZamMp" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
@@ -31,8 +32,8 @@ Kết thúc phim, Neo gọi điện đến hệ thống máy móc, tuyên bố r
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🕶️ 2. The Matrix Reloaded (2003)
-_IMDb: ⭐ 7.2/10_
+### 2. The Matrix Reloaded (2003)
+_IMDb: 7.2/10_
 
 ![anh](/assets/img/the-matrix-2.webp)
 
@@ -50,8 +51,8 @@ Phim khép lại với bầu không khí u tối và đầy hoài nghi. Mặc d�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🕶️ 3. The Matrix Revolutions (2003)
-_IMDb: ⭐ 6.7/10_
+### 3. The Matrix Revolutions (2003)
+_IMDb: 6.7/10_
 
 ![anh](/assets/img/the-matrix-3.webp)
 
@@ -69,8 +70,8 @@ Kết quả là toàn bộ các bản sao của Smith bị tiêu diệt hoàn to
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🕶️ 4. The Matrix Resurrections (2021)
-_IMDb: ⭐ 5.7/10_
+### 4. The Matrix Resurrections (2021)
+_IMDb: 5.7/10_
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/9ix7TUGVYIo?feature=oembed" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
@@ -88,13 +89,5 @@ Bộ phim kết thúc với một thông điệp về sự tự do thực thụ.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🕶️ Kết
-_The Matrix không chỉ là một bộ phim hành động thông thường, mà còn là một huyền thoại văn hóa, một tác phẩm đã thay đổi cách chúng ta nhìn nhận về thực tại và tiềm năng của điện ảnh khoa học viễn tưởng:_
-
-* _Định nghĩa lại thể loại phim khoa học viễn tưởng: Với cốt truyện phức tạp, ý tưởng độc đáo về thế giới giả lập và những cảnh hành động đột phá, The Matrix đã nâng tầm thể loại này, mở ra một kỷ nguyên mới cho điện ảnh._
-
-* _Đặt ra những câu hỏi triết học sâu sắc: **Thực tại là gì?** Liệu những gì chúng ta cảm nhận có phải là sự thật? Bộ phim khuyến khích khán giả suy ngẫm về bản chất của ý thức, sự tự do và kiểm soát._
-
-* _Tạo ra biểu tượng thời trang (áo da, kính đen) và kỹ xảo “bullet time” đi vào lịch sử điện ảnh: Những hình ảnh và kỹ thuật quay độc đáo của phim đã trở thành biểu tượng, ảnh hưởng đến vô số tác phẩm sau này._
-
-_Dù series có những thăng trầm với các phần tiếp theo, Neo và Ma Trận mãi mãi là một trong những “giấc mơ điện ảnh” lớn nhất từng được tạo ra, một tác phẩm vượt thời gian vẫn còn nguyên giá trị và sức ảnh hưởng cho đến ngày nay._
+### Nên xem mấy phần
+Phần 1 có cái kết trọn vẹn, xem riêng cũng được. Reloaded và Revolutions thực chất là một câu chuyện cắt đôi, nên xem liền nhau. Resurrections do một mình Lana Wachowski đạo diễn và nhắc lại phim cũ rất nhiều, chỉ nên xem khi đã xem đủ ba phần trước.

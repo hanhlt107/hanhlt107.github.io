@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Mad Max
-subtitle: Khi thế giới rơi vào hỗn loạn
+subtitle: Tóm tắt 5 phim của George Miller
 ---
-Trong một thế giới mà tiếng gầm rú của động cơ là khúc ca sinh tồn, nơi bụi cát và sự tuyệt vọng bao trùm mọi nẻo đường, có một huyền thoại đã được khắc ghi bằng máu, thép và tiếng vọng của tự do: Mad Max. Hơn bốn thập kỷ qua, George Miller đã kiến tạo nên một vũ trụ hậu tận thế độc nhất vô nhị, không chỉ là những cuộc rượt đuổi không ngừng nghỉ mà còn là câu chuyện về bản năng sinh tồn, sự tha thứ và hy vọng mong manh giữa sự hỗn loạn. Hãy cùng chúng tôi dấn thân vào vùng đất hoang cằn cỗi này, khám phá hành trình của Mad Max – một người đàn ông đơn độc, bị ám ảnh bởi quá khứ, nhưng luôn tìm kiếm một tia sáng trong màn đêm bất tận.
+
+Phim Mad Max đầu tiên ra đời năm 1979 ở Úc với kinh phí rất thấp. Từ đó đến nay George Miller đã làm năm phim về cùng một vùng đất hoang, nơi người ta giết nhau vì xăng, nước và đạn. Mel Gibson đóng Max trong ba phần đầu, Tom Hardy đóng trong Fury Road.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -134,5 +135,5 @@ Bộ phim khép lại bằng một sự kết nối hoàn hảo và nghẹt th�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ Tổng kết
-_"Mad Max" không chỉ là loạt phim hành động đua xe cháy nổ, mà còn là biểu tượng của thể loại hậu tận thế – nơi con người phải giành giật sự sống trong một thế giới khắc nghiệt. Từ một phim độc lập nhỏ bé, Mad Max đã trở thành di sản điện ảnh, ảnh hưởng đến nhiều tác phẩm sau này như Fallout, Borderlands, hay The Walking Dead._
+### Nên xem theo thứ tự nào
+Các phần không nối chặt với nhau nên có thể xem riêng lẻ. Nếu chỉ chọn một thì xem Fury Road. Nếu xem cả Furiosa thì để phim này trước hay sau đều được, vì nó kết thúc đúng lúc Fury Road bắt đầu.

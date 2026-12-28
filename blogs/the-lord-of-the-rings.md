@@ -1,24 +1,16 @@
 ---
 layout: page
 title: Chúa tể của những chiếc nhẫn
-subtitle: 🌋 Bộ ba phim đã thay đổi lịch sử điện ảnh, đưa khán giả vào hành trình kỳ vĩ của tình bạn, lòng dũng cảm và hy sinh.
+subtitle: Tóm tắt bộ ba phim của Peter Jackson
 ---
 
-_Ra mắt từ năm 2001 đến 2003, **The Lord of the Rings** (Chúa tể của những chiếc nhẫn) do đạo diễn Peter Jackson thực hiện, dựa trên bộ tiểu thuyết bất hủ cùng tên của nhà văn vĩ đại J.R.R. Tolkien. Bộ ba phim này không chỉ là một thành công lớn về mặt thương mại mà còn được giới phê bình đánh giá cao, trở thành một hiện tượng văn hóa toàn cầu. Bộ ba phim gồm:_
+Peter Jackson chuyển thể bộ tiểu thuyết của J. R. R. Tolkien thành ba phim, ra rạp vào ba năm liên tiếp từ 2001 đến 2003.
 
-* _**The Fellowship of the Ring (2001)**: Khởi đầu một hành trình không thể nào quên, nơi chiếc nhẫn quyền năng được phát hiện và sứ mệnh hủy diệt nó bắt đầu._
-
-* _**The Two Towers (2002)**: Tiếp nối câu chuyện với những trận chiến lớn và sự phát triển phức tạp của các nhân vật khi họ đối mặt với bóng tối ngày càng gia tăng._
-
-* _**The Return of the King (2003)**: Hồi kết sử thi, nơi số phận của Trung Địa được định đoạt trong trận chiến cuối cùng giữa thiện và ác._
-
-_Câu chuyện chính xoay quanh cuộc chiến chống lại Chúa tể Bóng tối Sauron – kẻ tìm cách thống trị toàn bộ Trung Địa (Middle-earth) bằng Chiếc Nhẫn Quyền Năng (One Ring), một vật phẩm ma thuật chứa đựng một phần linh hồn và sức mạnh của hắn. Nhân vật chính là Frodo Baggins – một hobbit nhỏ bé, một cư dân hiền lành của Shire, nhưng mang trên vai trọng trách vĩ đại và đầy nguy hiểm: hủy diệt chiếc nhẫn trong ngọn núi Doom (Mount Doom), nơi duy nhất nó có thể bị phá hủy. Đồng hành cùng cậu là những người bạn trung thành như Samwise Gamgee, các chiến binh quả cảm như Aragorn – người thừa kế ngai vàng Gondor, Gandalf – phù thủy quyền năng, Legolas – cung thủ tiên, Gimli – chiến binh lùn, Boromir – chiến binh loài người, và những hobbit khác như Merry và Pippin. Họ đại diện cho những thế lực khác nhau trong thế giới huyền bí Trung Địa, cùng nhau đối mặt với hiểm nguy và sự cám dỗ của chiếc nhẫn._
-
-_Bộ phim không chỉ nổi bật nhờ cốt truyện giàu ý nghĩa nhân văn về tình bạn, lòng dũng cảm, sự hy sinh và cuộc chiến nội tâm giữa thiện và ác, mà còn tạo dấu ấn bằng kỹ xảo điện ảnh tiên phong, đặc biệt là kỹ thuật motion-capture cho nhân vật Gollum, âm nhạc bất hủ của Howard Shore đã trở thành một biểu tượng, và bối cảnh New Zealand hùng vĩ đã được biến hóa thành một Trung Địa sống động và chân thực._
+Frodo Baggins, một hobbit ở vùng Shire, thừa kế chiếc nhẫn mà Chúa tể Bóng tối Sauron đang tìm lại. Chỉ có một cách hủy nó là ném vào ngọn núi Doom, nằm ngay trên đất của Sauron. Đi cùng Frodo có Sam, Merry, Pippin, phù thủy Gandalf, Aragorn, Legolas, Gimli và Boromir.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⚔️ 1. The Lord of the Rings: The Fellowship of the Ring (2001)
+### 1. The Lord of the Rings: The Fellowship of the Ring (2001)
 * _IMDb 8.9/10_
 * _Doanh thu toàn cầu: ~898 triệu USD_
 
@@ -46,7 +38,7 @@ Liên minh đã tan rã, nhưng sứ mệnh cứu lấy Trung Địa chỉ mới
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⚔️ 2. The Lord of the Rings: The Two Towers (2002)
+### 2. The Lord of the Rings: The Two Towers (2002)
 
 * _IMDb 8.8/10_
 * _Doanh thu toàn cầu: ~947 triệu USD_
@@ -75,7 +67,7 @@ Trung Địa đang đứng trước ngưỡng cửa của cuộc đại chiến 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⚔️ 3. The Lord of the Rings: The Return of the King (2003)
+### 3. The Lord of the Rings: The Return of the King (2003)
 
 * _IMDb 9.0/10_
 * _Doanh thu toàn cầu: ~1.15 tỉ USD_
@@ -102,7 +94,7 @@ Tại cảng Grey Havens, Frodo cùng Gandalf và các Tiên tộc lên con thuy
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🏆 Thành tựu điện ảnh
+### Thành tựu điện ảnh
 
 * _Bộ ba phim **The Lord of the Rings** đã giành tổng cộng **17 giải Oscar** trên tổng số 30 đề cử, một thành tích vô tiền khoáng hậu đối với một loạt phim giả tưởng. Điều này khẳng định không chỉ chất lượng nghệ thuật mà còn cả sự ảnh hưởng sâu rộng của nó trong ngành công nghiệp điện ảnh._
 
@@ -112,7 +104,7 @@ Tại cảng Grey Havens, Frodo cùng Gandalf và các Tiên tộc lên con thuy
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ✨ Kết
-_**The Lord of the Rings** không chỉ là ba bộ phim, mà là một hành trình điện ảnh kỳ vĩ về tình bạn, niềm tin, sự hy sinh và cuộc chiến nội tâm giữa thiện và ác đã vượt qua mọi giới hạn. Với bối cảnh hùng tráng được quay tại New Zealand, kỹ xảo điện ảnh tiên phong đã tạo ra những sinh vật và trận chiến sống động, âm nhạc lay động lòng người của Howard Shore đã trở thành một phần không thể thiếu, và diễn xuất đỉnh cao từ dàn diễn viên tài năng, series này đã khắc tên mình vào lịch sử điện ảnh, trở thành chuẩn mực bất tử của thể loại fantasy và một trong những tác phẩm vĩ đại nhất mọi thời đại._
+### Xem bản nào
+Mỗi phim có bản chiếu rạp và bản mở rộng, bản mở rộng dài hơn khoảng 30 đến 50 phút. Xem lần đầu thì bản chiếu rạp là đủ.
 
-_Dù đã hơn 20 năm trôi qua kể từ khi bộ phim cuối cùng ra mắt, Trung Địa vẫn luôn sống động trong trái tim khán giả, nhắc nhở chúng ta rằng, ngay cả những điều nhỏ bé nhất cũng có thể tạo nên sự khác biệt lớn lao. Đây là một thông điệp mạnh mẽ về hy vọng, lòng kiên trì và khả năng của mỗi cá nhân để thay đổi dòng chảy của tương lai. Bộ ba phim **The Lord of the Rings** không chỉ đơn thuần là giải trí, mà còn là một bài học về cuộc sống, về ý nghĩa của sự lựa chọn và sức mạnh của tinh thần con người trước bóng tối._
+Ba phim The Hobbit (2012–2014) kể chuyện Bilbo tìm thấy chiếc nhẫn, diễn ra 60 năm trước. Bạn nên xem sau bộ ba này.

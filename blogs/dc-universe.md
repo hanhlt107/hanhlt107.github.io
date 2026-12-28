@@ -1,11 +1,12 @@
 ---
 layout: page
 title: DC Universe
-subtitle: Biểu tượng công lý và bóng tối
+subtitle: Thứ tự xem DCEU và ba phim đầu của DCU
 ---
-_Nếu Marvel có MCU, thì DC cũng sở hữu vũ trụ điện ảnh DCEU đầy màu sắc với những siêu anh hùng huyền thoại như Superman, Batman, Wonder Woman, Aquaman... Tuy nhiên, nhiều người mới bắt đầu thường bối rối không biết nên xem theo thứ tự công chiếu hay thứ tự dòng thời gian._
 
-_Bài viết này sẽ gợi ý cho bạn 17 phim DC theo dòng thời gian chuẩn nhất, vừa dễ theo dõi, vừa cảm nhận trọn vẹn sự phát triển của vũ trụ DC._
+DC có hai vũ trụ điện ảnh tách rời nhau. DCEU chạy từ Man of Steel (2013) đến Aquaman and the Lost Kingdom (2023), còn DCU của James Gunn bắt đầu lại từ đầu, với phim điện ảnh đầu tiên là Superman (2025).
+
+Bài này gồm 17 phim và series DCEU xếp theo mạch truyện, sau đó là 3 phim DCU đã chiếu tính đến tháng 12/2026. Phần tóm tắt có kể cả đoạn kết.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -22,7 +23,7 @@ Giữa lúc Diana bị lung lay dữ dội bởi sự ích kỷ của con ngư�
 
 Nhìn người mình yêu tan biến vào hư không, nỗi đau xé lòng hóa thành cơn thịnh nộ tột đỉnh, đánh thức dòng máu Zeus tối cao trong cơ thể Diana. Những tia sét của Ares phóng ra không còn làm cô gục ngã; Diana hấp thụ toàn bộ nguồn năng lượng đó, đứng hiên ngang giữa quầng lửa đỏ rực. Cô hiểu ra rằng, con người tuy đầy rẫy khuyết điểm, nhưng trong họ vẫn luôn tồn tại lòng vị tha và tình yêu thương xứng đáng được bảo vệ. Với tiếng thét vang vọng cả bầu trời, Diana phóng luồng năng lượng thần thánh thiêu rụi Ares thành tro bụi, chấm dứt triều đại của Thần Chiến tranh. Khi khói lửa tan đi, bình minh ló rạng trên gương mặt đầy nước mắt của Nữ thần chiến binh – người từ giây phút đó đã chọn ở lại thế giới loài người, lặng lẽ chiến đấu trong bóng đêm suốt một thế kỷ để bảo vệ ánh sáng công lý.
 
-_⭐ IMDb: **7.4/10**_
+_IMDb: **7.4/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -43,7 +44,7 @@ Không dùng đến gươm đao, Wonder Woman dùng chính chiếc Thòng lọng
 
 Thế giới thoát khỏi thảm họa trong gang tấc và bình yên trở lại. Giữa không khí Giáng sinh tuyết rơi trắng xóa của Washington, Diana bước đi giữa dòng người, tình cờ gặp lại người đàn ông từng bị linh hồn Steve mượn xác. Dù Steve đã đi xa, anh đã để lại cho cô một trái tim biết mở lòng và một niềm tin sắt đá vào vẻ đẹp của thế giới này. Nữ thần chiến binh khép lại quá khứ đau thương, mỉm cười ngước nhìn bầu trời rộng lớn, tiếp tục hành trình bảo vệ nhân loại bằng tình yêu và sự thật.
 
-_⭐ IMDb: **5.4/10**_
+_IMDb: **5.4/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -68,7 +69,7 @@ Kẻ thù gục xuống. Không gian đông cứng lại. Superman quỳ sụp x
 
 Bộ phim khép lại khi Clark Kent đeo lên mình cặp kính cận, mỉm cười bước vào tòa báo Daily Planet với tư cách là một phóng viên mới bên cạnh Lois Lane. Vị á thần bước đi giữa lòng nhân loại, sẵn sàng tung cánh bay vút lên bầu trời xanh bất cứ khi nào thế giới cần đến một biểu tượng của Hy vọng.
 
-_⭐ IMDb: **7.1/10**_
+_IMDb: **7.1/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -91,7 +92,7 @@ Cả hai cùng ngã xuống. Không gian tĩnh lặng đến đáng sợ. Batman
 
 Bộ phim khép lại với cái bắt tay giữa Bruce Wayne và Diana Prince. Nỗi đau mất mát đã làm hồi sinh niềm tin trong lòng Batman. Anh thề sẽ tập hợp những người có năng lực đặc biệt khác để thành lập một liên minh bảo vệ Trái Đất, vì anh biết một cuộc chiến lớn hơn đang đến gần. Và trong khung hình cuối cùng, trên nắp quan tài của Clark Kent, những hạt bụi nhỏ bắt đầu rung động và bay lên — một dấu hiệu thầm lặng rằng: **Hy vọng không bao giờ chết**.
 
-_⭐ IMDb: **6.4/10**_
+_IMDb: **6.4/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -128,7 +129,7 @@ Thế giới được cứu bởi những kẻ tồi tệ nhất. Amanda Waller 
 
 Bộ phim khép lại đầy kịch tính khi tiếng báo động của nhà tù Belle Reve rú vang. Một toán lính đặc nhiệm trang bị tận răng dùng thuốc nổ phá tan phòng giam của Harley Quinn. Giữa làn khói mờ ảo, gã hề Joker — kẻ tưởng chừng đã chết trong vụ rơi trực thăng trước đó — tháo bỏ chiếc mặt nạ, nở nụ cười điên dại quen thuộc và dang tay đón người tình: "Về nhà thôi em". Chuyến phiêu lưu của những kẻ điên rồ chỉ vừa mới bắt đầu.
 
-_⭐ IMDb: **5.9/10**_
+_IMDb: **5.9/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -157,7 +158,7 @@ Bầu trời Nga trở lại vẻ xanh trong, và hoa bắt đầu nở trên v�
 
 Bộ phim khép lại với hình ảnh năm vị anh hùng đứng trên đỉnh cao, quan sát thế giới mà họ đã thề sẽ bảo vệ. Một kỷ nguyên mới của các vị thần đã bắt đầu – một kỷ nguyên của hy vọng, sự gắn kết và công lý không bao giờ lùi bước.
 
-_⭐ IMDb: **6.1/10**_
+_IMDb: **6.1/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -194,7 +195,7 @@ Bộ phim khép lại với một chương vĩ thanh (Epilogue) đầy ám ảnh
 
 Bruce Wayne giật mình tỉnh giấc trong dinh thự ven hồ. Bên ngoài, trời đã sáng. Một vị khách không mời mà tới — Martian Manhunter (Thợ săn sao Hỏa) — bay xuống và cảnh báo Bruce rằng cuộc chiến thực sự với Darkseid chỉ mới bắt đầu. Batman đứng trên mỏm đá, nhìn về phía chân trời, kiên định chuẩn bị cho trận chiến cuối cùng của các vị thần.
 
-_⭐ IMDb: **8.0/10**_
+_IMDb: **8.0/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -215,7 +216,7 @@ Sau cuộc đấu tay đôi kịch liệt trên mặt biển, Arthur đã đánh
 
 Bộ phim khép lại với hình ảnh Arthur Curry đứng trên đỉnh cao nhất của Atlantis, giơ cao cây đinh ba giữa muôn vàn thần dân. Anh không còn là một kẻ lai tạp lạc lõng giữa hai thế giới, mà đã chính thức trở thành Aquaman – vị vua của biển cả, chiếc cầu nối hòa bình giữa đất liền và đại dương. Dưới ánh hoàng hôn vàng rực của Maine, cha anh – ông Tom Curry – cuối cùng cũng được đoàn tụ với người vợ mà ông đã chờ đợi suốt cả cuộc đời trên cầu tàu lộng gió.
 
-_⭐ IMDb: **6.8/10**_
+_IMDb: **6.8/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -240,7 +241,7 @@ Một trận bão sét giáng xuống. Năm đứa trẻ mồ côi lập tức l
 
 Họ giam giữ Thất đại Tội lỗi trở lại Vách đá Vĩnh hằng, trở thành những người bảo vệ mới của ma thuật. Billy hoàn toàn mở lòng với gia đình nuôi của mình, chấp nhận Philadelphia là nhà. Bộ phim khép lại bằng một màn "khoe khoang" đỉnh cao tại căn bếp trường học: để lấy lại danh dự cho Freddy trước lũ bạn bắt nạt, Billy xuất hiện trong bộ dạng Shazam, và bất ngờ hơn, cậu còn dẫn theo một người bạn đặc biệt bước vào, tay cầm khay thức ăn — đó chính là Superman (dù camera chỉ quay từ phần cổ trở xuống). Một cái kết rực rỡ, mở ra tương lai đầy hy vọng cho thế hệ anh hùng mới của Trái Đất.
 
-_⭐ IMDb: **7.0/10**_
+_IMDb: **7.0/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -269,7 +270,7 @@ Trận chiến cuối cùng bùng nổ như một bữa tiệc của bạo lực
 
 Bình minh ló rạng trên bến cảng Gotham. Montoya từ bỏ phù hiệu cảnh sát thối nát, cùng với Black Canary và Huntress thành lập nên biệt đội công lý đường phố chính thức mang tên Birds of Prey. Trong khi đó, Harley Quinn cùng cô học trò nhỏ Cassandra Cain ôm theo viên kim cương (sau khi đã được "thải" ra một cách tự nhiên), leo lên chiếc xe mui trần lao vút vào đại lộ. Harley Quinn đã hoàn toàn lột xác – không còn là cái đuôi của Joker, mà là một nữ hoàng hỗn mang tự định đoạt số phận của chính mình.
 
-_⭐ IMDb: **6.0/10**_
+_IMDb: **6.0/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -304,7 +305,7 @@ Bình minh ló rạng trên đảo quốc Corto Maltese tự do. Bloodsport dùn
 
 (Ở đoạn phim hậu vĩ thanh, Peacemaker được tiết lộ là vẫn còn sống sót sau phát bắn của Bloodsport và được thuộc hạ của Waller bí mật mang về để chuẩn bị cho một nhiệm vụ ngầm khác nhằm cứu thế giới).
 
-_⭐ IMDb: **7.2/10**_
+_IMDb: **7.2/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -339,7 +340,7 @@ Khi khói lửa tan đi, Peacemaker bế Harcourt đang hấp hối trên tay b�
 
 Bộ phim khép lại khi Adebayo bước ra ánh sáng, tổ chức họp báo vạch trần toàn bộ sự thật đen tối về Task Force X và tội ác của mẹ mình – Amanda Waller – trước công chúng. Chris trở về căn hộ di động bên bờ hồ thanh bình cùng chú đại bàng Eagly và gã bạn thân Vigilante. Gã ngồi dưới ánh hoàng hôn, từ từ ăn một miếng bánh, chấp nhận rằng cuộc chiến đã qua, nhưng bóng ma của người cha quá cố vẫn sẽ ngồi đó, im lặng nhìn gã từ trong tiềm thức. Peacemaker đã cứu thế giới, và quan trọng hơn, gã đã bắt đầu học cách cứu rỗi chính linh hồn mình.
 
-_⭐ IMDb: **8.3/10**_
+_IMDb: **8.3/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -378,7 +379,7 @@ Bộ phim khép lại với màn hậu vĩ thanh (Mid-credits) khiến cả rạ
 
 Khói bụi bỗng chốc cuộn lên dưới ánh trăng. Từ trong bóng tối, một bóng người cao lớn bước ra với chiếc áo choàng đỏ lộng gió và biểu tượng chữ "S" rực sáng trên ngực. Superman (Henry Cavill) lộ diện, nhìn thẳng vào mắt Black Adam và cất lời đầy ngạo nghễ: "Đã lâu rồi chưa có ai khiến thế giới lo lắng đến vậy, Adam. Chúng ta cần nói chuyện." Một cuộc chạm trán đỉnh cao giữa hai thực thể mạnh nhất vũ trụ mở ra trước mắt người xem.
 
-_⭐ IMDb: **6.2/10**_
+_IMDb: **6.2/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -405,7 +406,7 @@ Billy Batson mở mắt sống dậy, lột xác trở lại thành Shazam trong
 
 Bộ phim khép lại khi Gia đình Shazam trở về căn nhà thân thương, cùng nhau sửa sang lại mái nhà bị hỏng và chính thức đón nhận Anthea như một thành viên mới. Ở đoạn phim hậu vĩ thanh, hai đặc vụ của Amanda Waller là Emilia Harcourt và John Economos tìm gặp Shazam trong một khu rừng hoang vắng, gửi lời mời cậu gia nhập Hội công lý (Justice Society). Billy hào hứng đồng ý ngay lập tức vì tưởng mình được chung đội với Wonder Woman, nhưng lại xị mặt thất vọng khi biết hội này... không có Diana, mở ra những tiếng cười sảng khoái khép lại một chương truyện đầy màu sắc của thế hệ anh hùng trẻ tuổi.
 
-_⭐ IMDb: **6.0/10**_
+_IMDb: **6.0/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -436,7 +437,7 @@ Trở lại dòng thời gian hiện tại, phiên tòa kết thúc, cha của B
 
 Bộ phim khép lại với đoạn phim hậu vĩ thanh đầy hài hước: Barry Allen ngồi trong một quán bar, ra sức giải thích về đa vũ trụ và các dòng thời gian cho Aquaman (Jason Momoa). Nhưng gã vua biển cả lúc này đã say bí xị, ngã nhào xuống một vũng nước trên vỉa hè và đòi ngủ luôn tại đó, khép lại một chuyến du hành thời gian đầy điên rồ và mở ra những câu hỏi lớn cho tương lai của cả vũ trụ.
 
-_⭐ IMDb: **6.7/10**_
+_IMDb: **6.7/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -463,7 +464,7 @@ Palmera yên bình trở lại. Dù căn nhà cũ đã bị phá hủy và ngư�
 
 Bộ phim khép lại khi Jaime khoác lên mình bộ giáp xanh, nắm tay Jenny bay vút lên bầu trời hoàng hôn. Ở đoạn phim hậu vĩ thanh, bên trong căn hầm bí mật của Kord Industries, chiếc máy tính cổ bỗng chốc nhiễu sóng và phát ra một tín hiệu âm thanh chấn động: Ted Kord — Blue Beetle thế hệ thứ hai, người cha tưởng chừng đã chết của Jenny — vẫn còn sống sót ở một nơi nào đó ngoài vũ trụ xa xôi, mở ra một chương mới cho huyền thoại về những chú Bọ Hung Xanh bảo vệ công lý.
 
-_⭐ IMDb: **6.3/10**_
+_IMDb: **6.3/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -490,11 +491,69 @@ Bộ phim khép lại với một sự kiện lịch sử mang tính bước ngo
 
 Tiếng hét ấy vang vọng khắp các đại dương, khép lại một kỷ nguyên điện ảnh DC (DCEU) đầy bi tráng, thăng trầm nhưng ngập tràn những khoảnh khắc sử thi của các vị thần thời hiện đại.
 
-_⭐ IMDb: **5.6/10**_
+_IMDb: **5.6/10**_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ✨ Kết
-_Hành trình trong vũ trụ điện ảnh DC (DCEU) là một bản trường ca đầy màu sắc, nơi mỗi siêu anh hùng không chỉ là biểu tượng sức mạnh mà còn mang theo những nỗi đau, sự hy sinh và niềm tin vào công lý. Từ Man of Steel đặt nền móng với hình ảnh Superman đầy nội tâm, Wonder Woman khắc họa vẻ đẹp bất tử của chính nghĩa và lòng dũng cảm, cho đến Justice League khơi dậy tinh thần đoàn kết khi các anh hùng tập hợp chống lại hiểm họa chung, rồi The Flash mở ra cánh cửa đa vũ trụ đầy tiềm năng và phức tạp. DC luôn biết cách khiến người xem vừa mãn nhãn với những pha hành động hoành tráng, vừa suy ngẫm về các giá trị nhân văn sâu sắc._
+### Vũ trụ DC mới (DCU)
+_Sau khi DCEU khép lại, James Gunn và Peter Safran khởi động lại mọi thứ với vũ trụ DCU, mở màn bằng chương "Gods and Monsters". Dưới đây là các phim điện ảnh theo thứ tự công chiếu. Bên cạnh đó còn có các series Creature Commandos (2024), Peacemaker mùa 2 (2025) và Lanterns (2026)._
 
-_Dù vũ trụ này còn nhiều tranh cãi và chưa thật sự trọn vẹn, nhưng không thể phủ nhận rằng mỗi bộ phim đều đóng góp vào một bức tranh hùng tráng về những vị anh hùng và phản anh hùng, với những khoảnh khắc đáng nhớ và thông điệp ý nghĩa. Bạn sẽ cảm nhận được một DCEU liền mạch, đậm chất sử thi, và đầy những khoảnh khắc khiến trái tim fan hâm mộ rung động trong bài viết này, nơi những huyền thoại được kể lại một cách đầy đủ và chi tiết nhất._
+### 18. Siêu nhân – Superman (2025)
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/Ox8ZLF6cGM0" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+Không kể lại câu chuyện nguồn gốc quen thuộc, Superman (2025) giới thiệu một Clark Kent (David Corenswet) trẻ trung, giàu lòng trắc ẩn, đang phải học cách đứng dậy sau thất bại đầu tiên trong đời.
+
+Sau khi ngăn chặn quốc gia Boravia xâm lược nước láng giềng Jarhanpur, Superman bị một siêu nhân bí ẩn đánh bại và phải nhờ chú chó Krypto kéo về Pháo đài Cô độc. Đứng sau tất cả là tỷ phú Lex Luthor (Nicholas Hoult), kẻ bị lòng đố kỵ gặm nhấm. Hắn thả quái vật khổng lồ vào Metropolis để đánh lạc hướng, rồi đột nhập pháo đài, bắt Krypto và đánh cắp thông điệp mà cha mẹ ruột để lại cho Superman.
+
+Luthor công bố phần còn thiếu của thông điệp ấy, và cả thế giới sững sờ: cha mẹ Krypton muốn con trai mình thống trị Trái Đất. Dư luận quay lưng. Bị chính niềm tin của mình phản bội, Superman tự nộp mình cho chính phủ, để rồi rơi vào nhà tù của Luthor trong một vũ trụ bỏ túi, nơi hắn dùng Kryptonite rút cạn sức mạnh của anh.
+
+Lois Lane (Rachel Brosnahan) không bỏ cuộc. Cùng Mister Terrific, cô tìm cách đưa anh ra ngoài và trở về nông trại nhà Kent. Tại đây, người cha nuôi Jonathan nói với anh điều quan trọng nhất phim: chính những lựa chọn và hành động mới quyết định anh là ai, chứ không phải lời nhắn từ một hành tinh đã chết.
+
+Khi cánh cổng không gian của Luthor xé đôi Metropolis, Superman trở lại. Anh phát hiện kẻ từng đánh bại mình, Ultraman, là bản sao do Luthor tạo ra, và cùng Krypto đánh bại hắn. Trong lúc đó, Green Lantern, Hawkgirl và Metamorpho ngăn cuộc chiến ở Jarhanpur, còn Lois và Jimmy Olsen phơi bày toàn bộ âm mưu của Luthor trước công chúng.
+
+Cuối phim, Kara, cô em họ của Superman, say khướt ghé qua đón Krypto, còn anh nằm hồi phục trong pháo đài, xem lại những thước phim tuổi thơ bên cha mẹ nuôi thay vì thông điệp từ Krypton.
+
+_Doanh thu phòng vé toàn cầu: 618,7 triệu USD._
+
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
+
+### 19. Nữ siêu nhân – Supergirl (2026)
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/s1-pfiVMKAs" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+Nếu Superman lớn lên trong vòng tay yêu thương thì Kara Zor-El (Milly Alcock) lại trưởng thành trên một mảnh vỡ của Krypton, tận mắt nhìn những người thân quanh mình chết dần vì nhiễm phóng xạ Kryptonite. Supergirl (2026) là câu chuyện về cách cô học cách sống chung với nỗi đau đó.
+
+Đúng dịp sinh nhật tuổi 23, Kara lang thang từ hành tinh này sang hành tinh khác để tiệc tùng cùng chú chó Krypto, né tránh những cuộc gọi lo lắng của Superman. Cô gặp Ruthye, một cô bé có cả gia đình bị sát hại bởi Krem, thủ lĩnh băng cướp Brigands. Ruthye xin cô giúp trả thù, nhưng Kara từ chối.
+
+Mọi chuyện thay đổi khi Krem cướp tàu của Kara và bắn Krypto bằng phi tiêu tẩm độc. Chú chó chỉ còn ba ngày để sống, và thuốc giải nằm trên người Krem. Kara lên đường truy đuổi hắn, miễn cưỡng mang theo Ruthye. Dọc đường, họ khám phá ra tội ác ghê rợn của băng Brigands: bắt cóc những cô gái trẻ để ép làm vợ. Họ cũng chạm trán gã thợ săn tiền thưởng ngông cuồng Lobo (Jason Momoa).
+
+Kara gục ngã dưới ánh mặt trời xanh lục của hành tinh Barenton, còn Ruthye bị bắt. Khi hành tinh xoay về phía mặt trời vàng, cô khoác lên bộ đồ Supergirl, cùng Lobo đánh tan băng cướp và giải thoát những người bị giam giữ. Kara thuyết phục Ruthye buông kiếm, bởi trả thù sẽ không làm nỗi đau nguôi ngoai. Nhưng khi cô bé quay lưng bước đi, chính Kara nhặt thanh kiếm lên và kết liễu Krem, tự mình gánh lấy gánh nặng ấy.
+
+Krypto được cứu sống vào phút chót. Kara trở về Trái Đất gặp lại Superman, lần đầu tiên thừa nhận nơi đây là nhà.
+
+_Doanh thu phòng vé toàn cầu: 126,4 triệu USD._
+
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
+
+### 20. Gã mặt đất sét – Clayface (2026)
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/OGO4Mqvo3jI" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+Khác hẳn hai phim trước, Clayface (2026) là một bi kịch kinh dị thể xác lấy bối cảnh Gotham, diễn ra trước các sự kiện của Superman.
+
+Matt Hagen (Tom Rhys Harries) là một diễn viên từng đoạt giải Oscar đang ở đỉnh cao danh vọng. Sau một đêm bên nữ diễn viên Mia Torrez, anh bị trùm tội phạm Markos Szabo, bạn trai của cô, dùng dao rạch nát khuôn mặt. Cảnh sát Gotham thối nát làm ngơ, Mia lên truyền hình vu khống anh, và chỉ trong chớp mắt, Matt mất tất cả.
+
+Trong tuyệt vọng, anh tìm đến bác sĩ Caitlyn Corr, người đang thử nghiệm liệu pháp nanite có thể tái tạo da thịt. Khuôn mặt cũ trở lại, nhưng rồi tan chảy ngay trên thảm đỏ. Bất chấp lời can ngăn, Matt tự tiêm liều lớn hơn và phát hiện mình có thể hồi phục từ mọi vết thương, thậm chí biến thành bất kỳ ai.
+
+Khi biết người quản lý cũ và cả người bạn thân thuở nhỏ đã góp tay hủy hoại mình, Matt trượt dài vào con đường báo thù. Anh lần lượt sát hại từng kẻ phản bội, rồi thảm sát băng đảng của Szabo và kết liễu hắn. Rồi Caitlyn nhận ra người mà cô tưởng là vị hôn phu John thực chất là Matt giả dạng, còn John thật đã chết.
+
+Kinh hoàng, Caitlyn chống trả và kích hoạt cơ chế tự hủy của nanite, khiến Matt biến thành một khối quái vật khổng lồ rồi tan chảy xuống cống ngầm. Không ai tin lời cô kể. Nhưng dưới lòng Gotham, Matt vẫn còn sống. Anh dùng chính da thịt mình nặn nên một Caitlyn giả để diễn lại cảnh đoàn tụ không bao giờ có thật, trước khi gầm lên trong cơn thịnh nộ và đau đớn.
+
+_Doanh thu phòng vé toàn cầu: 138,4 triệu USD._
+
+_Phim tiếp theo của DCU là Man of Tomorrow, dự kiến ra rạp ngày 09/07/2027, nơi Superman và Lex Luthor buộc phải hợp tác để chống lại Brainiac._
+
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
+
+### Nên bắt đầu từ đâu
+Muốn theo dõi phim đang ra thì xem thẳng Superman (2025), không cần biết gì về DCEU.
+
+Còn nếu xem DCEU, Justice League có hai bản: bản chiếu rạp 2017 và bản của Zack Snyder năm 2021. Hai bản cùng một câu chuyện, chỉ cần xem một, và bản 2021 dài khoảng bốn tiếng nhưng đầy đủ hơn nhiều.

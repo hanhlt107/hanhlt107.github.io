@@ -1,21 +1,20 @@
 ---
 layout: page
 title: Star Wars
-subtitle: Huyền thoại Thiên hà xa xôi
+subtitle: Thứ tự xem phim và series theo dòng thời gian
 effect: stars
 ---
-### ⭐ Thứ Tự Xem Phim Star Wars Theo Dòng Thời Gian
-_Trong suốt nửa thế kỷ qua, 11 bộ phim Star Wars (Chiến tranh giữa các vì sao) đã ra mắt tại rạp và trở thành một phần không thể thiếu trong văn hóa đại chúng Mỹ. Loạt phim này được nhiều thế hệ người hâm mộ coi là một tượng đài của dòng phim khoa học viễn tưởng, không chỉ vì những câu chuyện hấp dẫn mà còn vì những đột phá về kỹ xảo và xây dựng thế giới._
 
-_**Star Wars** gồm ba phần gốc (Original Trilogy), các bộ phim tiền truyện (Prequel Trilogy), phần tiếp theo (Sequel Trilogy) và các phim độc lập (Anthology Films). Bạn có thể xem loạt phim theo thứ tự phát hành, bắt đầu với ba phim gốc, sau đó là các phim tiền truyện và kết thúc với các phần ngoại truyện. Tuy nhiên, cách xem theo thứ tự thời gian của cốt truyện sẽ giúp bạn hiểu rõ hơn về nguồn gốc các nhân vật, sự phát triển của câu chuyện, và những mối liên hệ phức tạp giữa các sự kiện. **Star Wars** không chỉ là loạt phim điện ảnh ăn khách nhất mọi thời đại, mà còn là một phần quan trọng của văn hóa đại chúng, ảnh hưởng sâu rộng đến nhiều thế hệ, tạo ra một vũ trụ giải trí rộng lớn bao gồm phim ảnh, truyền hình, trò chơi điện tử, truyện tranh và tiểu thuyết._
+### Thứ tự xem Star Wars theo dòng thời gian
+Star Wars có 12 phim điện ảnh người đóng cùng nhiều series, và thứ tự ra mắt lộn xộn so với câu chuyện: Tập 4 chiếu năm 1977, còn Tập 1 mãi đến 1999.
 
-_Dưới đây là **danh sách đầy đủ các phim điện ảnh và series** được sắp xếp theo **trình tự sự kiện trong vũ trụ Star Wars**. Mốc thời gian được tính dựa trên Trận Yavin — thời điểm Death Star đầu tiên bị phá hủy: **BBY** (Before the Battle of Yavin) nghĩa là "Trước Trận Yavin", và **ABY** (After the Battle of Yavin) nghĩa là "Sau Trận Yavin"._
+Danh sách dưới đây xếp phim và series theo thời gian trong truyện. Mốc tính là trận Yavin, khi Death Star đầu tiên bị phá hủy ở cuối Tập 4: BBY là số năm trước trận này, ABY là số năm sau đó.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 1. Star Wars: The Acolyte (132 BBY)
+### 1. Star Wars: The Acolyte (132 BBY)
 
-_The Acolyte là series người đóng lấy bối cảnh thời kỳ Cộng hòa Hoàng kim (The High Republic), khoảng một thế kỷ trước các sự kiện của _Hiểm họa bóng ma_. Đây là thời đại được xem là đỉnh cao quyền lực và thanh danh của Hội đồng Jedi, khi Cộng hòa Galactic trải rộng khắp thiên hà trong hòa bình và thịnh vượng. Tuy nhiên, bên dưới vẻ ngoài thái bình ấy, bóng tối của Sith đang âm thầm len lỏi trở lại sau hàng thế kỷ ẩn mình._
+_The Acolyte là series người đóng lấy bối cảnh thời kỳ Cộng hòa Hoàng kim (The High Republic), khoảng một thế kỷ trước các sự kiện của Hiểm họa bóng ma. Đây là thời đại được xem là đỉnh cao quyền lực và thanh danh của Hội đồng Jedi, khi Cộng hòa Galactic trải rộng khắp thiên hà trong hòa bình và thịnh vượng. Tuy nhiên, bên dưới vẻ ngoài thái bình ấy, bóng tối của Sith đang âm thầm len lỏi trở lại sau hàng thế kỷ ẩn mình._
 
 _**Vụ ám sát bí ẩn và cặp sinh đôi bị chia cắt:** Câu chuyện mở đầu bằng một vụ chấn động — nữ Master Jedi danh tiếng Indara bị một sát thủ bí ẩn dùng dao hạ gục ngay tại một quán rượu. Kẻ thủ ác là một cô gái trẻ sử dụng võ thuật và Thần lực một cách quỷ dị. Mọi manh mối đều chỉ về Osha — một cựu Padawan đã rời Hội để làm nghề sửa tàu không gian. Tuy nhiên, Master Sol (người thầy cũ của Osha) và đồ đệ Jecki Lon đã minh oan cho cô, phát hiện ra hung thủ thật sự chính là Mae — người chị em sinh đôi giống Osha như đúc, kẻ mà ai cũng nghĩ đã chết trong trận hỏa hoạn thảm khốc tại quê nhà Brendok 16 năm trước. Mae không hành động một mình; cô đang phục tùng một "Sư phụ" bí ẩn đeo mặt nạ, với nhiệm vụ phải giết chết 4 Jedi từng có mặt tại Brendok năm xưa mà không được dùng kiếm ánh sáng._
 
@@ -29,7 +28,7 @@ _**Những chi tiết cài cắm cho tương lai:** Dù câu chuyện kết thú
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 2. Chiến tranh giữa các vì sao: Tập 1 – Hiểm họa bóng ma – Star wars: Episode I – The phantom menace (32 BBY)
+### 2. Chiến tranh giữa các vì sao: Tập 1 – Hiểm họa bóng ma – Star wars: Episode I – The phantom menace (32 BBY)
 ![anh](/assets/img/star-wars-4.jpg)
 
 _Hiểm họa bóng ma bắt đầu với tình hình căng thẳng giữa Liên đoàn Thương mại (Trade Federation) và hành tinh Naboo. Hai hiệp sĩ Jedi, Jedi Qui-Gon Jinn (Liam Neeson) và Obi-Wan Kenobi (Ewan McGregor), được cử đến hành tinh Naboo để hòa giải cuộc xung đột. Khi hòa giải không thành công và Liên đoàn Thương mại phát động cuộc xâm lược Naboo, họ hộ tống nữ hoàng trẻ Padmé Amidala (Natalie Portman) trốn khỏi hành tinh để tìm kiếm sự giúp đỡ từ Thượng viện Galactic._
@@ -40,7 +39,7 @@ _Sau khi Anakin gia nhập nhóm, họ trở lại Naboo để chiến đấu v�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 3. Phim Chiến tranh giữa các vì sao: Tập 2 – Sự xâm lăng của người vô tính – Star wars: Episode II – Attack of the Clones (22 BBY)
+### 3. Phim Chiến tranh giữa các vì sao: Tập 2 – Sự xâm lăng của người vô tính – Star wars: Episode II – Attack of the Clones (22 BBY)
 ![anh](/assets/img/star-wars-5.jpg)
 
 _Sự xâm lăng của người vô tính là phim đầu tiên được quay hoàn toàn bằng hệ thống kỹ thuật số HD và cũng là phim đầu tiên phát hành toàn cầu cùng năm với bản gốc. Phim diễn ra 10 năm sau sự kiện Hiểm họa bóng ma, khi Đế chế Thiên hà đối mặt với tình trạng bất ổn chính trị do các hành tinh ly khai khỏi Cộng hòa Galactic, dẫn đến sự hình thành của Liên minh Ly khai._
@@ -51,19 +50,19 @@ _Anakin, Padmé và Obi-Wan sớm bị cuốn vào lãnh thổ của tổ chức
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 4. Star Wars: The Clone Wars & Tales of the Jedi (22–19 BBY)
+### 4. Star Wars: The Clone Wars & Tales of the Jedi (22–19 BBY)
 
-_Nằm gọn giữa _Tập 2_ và _Tập 3_, **The Clone Wars** là series hoạt hình kinh điển kéo dài bảy mùa, được xem là một trong những phần mở rộng được yêu thích và quan trọng bậc nhất của vũ trụ Star Wars. Series khắc họa toàn cảnh cuộc Đại chiến Vô tính (Clone Wars) — cuộc xung đột quy mô thiên hà giữa Cộng hòa Galactic với đội quân nhân bản và Liên minh Ly khai với đại quân droid, dưới sự giật dây ngầm của Darth Sidious nhằm đẩy cả hai phe vào hủy diệt lẫn nhau._
+_Nằm gọn giữa Tập 2 và Tập 3, **The Clone Wars** là series hoạt hình kinh điển kéo dài bảy mùa, được xem là một trong những phần mở rộng được yêu thích và quan trọng bậc nhất của vũ trụ Star Wars. Series khắc họa toàn cảnh cuộc Đại chiến Vô tính (Clone Wars) — cuộc xung đột quy mô thiên hà giữa Cộng hòa Galactic với đội quân nhân bản và Liên minh Ly khai với đại quân droid, dưới sự giật dây ngầm của Darth Sidious nhằm đẩy cả hai phe vào hủy diệt lẫn nhau._
 
 _Đây chính là nơi nhân vật được yêu mến **Ahsoka Tano** lần đầu xuất hiện, với vai trò học trò Padawan trẻ tuổi, bướng bỉnh nhưng đầy tài năng của Anakin Skywalker. Qua từng trận chiến, mối quan hệ thầy trò giữa Anakin và Ahsoka phát triển sâu sắc, đồng thời chúng ta được chứng kiến những góc khuất trong tâm hồn Anakin — những hạt mầm của sự sa ngã sau này. Series cũng khắc họa đậm nét Obi-Wan Kenobi, các chiến binh nhân bản như Đại úy Rex với cá tính riêng biệt, và sự trở lại đầy bất ngờ của Darth Maul. Một trong những bi kịch lớn nhất là việc Ahsoka bị Hội đồng Jedi nghi oan và quyết định rời bỏ tổ chức — một khoảnh khắc làm lung lay niềm tin của khán giả vào sự hoàn hảo của các Jedi._
 
-_Phần cuối của series chồng lấn trực tiếp với các sự kiện của _Tập 3_, bao gồm cả thời khắc kinh hoàng khi Đại Lệnh 66 được ban hành. Khán giả được chứng kiến những người lính nhân bản — vốn là đồng đội thân thiết — đột ngột quay lưng tàn sát các Jedi, và cuộc chạy trốn nghẹt thở của Ahsoka khỏi thảm sát, khép lại một chương đầy ám ảnh._
+_Phần cuối của series chồng lấn trực tiếp với các sự kiện của Tập 3, bao gồm cả thời khắc kinh hoàng khi Đại Lệnh 66 được ban hành. Khán giả được chứng kiến những người lính nhân bản — vốn là đồng đội thân thiết — đột ngột quay lưng tàn sát các Jedi, và cuộc chạy trốn nghẹt thở của Ahsoka khỏi thảm sát, khép lại một chương đầy ám ảnh._
 
 _Bên cạnh đó, **Tales of the Jedi** là tuyển tập hoạt hình ngắn gồm những lát cắt câu chuyện trải dài qua nhiều mốc thời gian (~36–19 BBY). Một nửa số tập đi sâu vào hành trình của Ahsoka Tano — từ khi cô còn là một đứa trẻ sơ sinh, được Anakin huấn luyện, cho đến những ngày tháng phải lẩn trốn các Thẩm tra viên sau Đại Lệnh 66. Nửa còn lại hé lộ quá khứ của Bá tước Dooku khi ông vẫn còn là một Jedi cao quý và là thầy của Qui-Gon Jinn, dần dần vỡ mộng với Cộng hòa và Hội đồng Jedi, để rồi từng bước trượt vào con đường tăm tối trở thành Chúa tể Sith._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 5. Chiến tranh giữa các vì sao: Tập 3 – Sự báo thù của người Sith – Star wars: Episode III – Revenge of the Sith (19 BBY)
+### 5. Chiến tranh giữa các vì sao: Tập 3 – Sự báo thù của người Sith – Star wars: Episode III – Revenge of the Sith (19 BBY)
 ![anh](/assets/img/star-wars-6.jpg)
 
 _Ba năm sau khi cuộc chiến tranh vô tính bắt đầu, các Jedi đang đối mặt với sự gia tăng sức mạnh của Liên minh Ly khai, với sự chỉ huy của Tướng Grievous, một chiến binh droid nguy hiểm. Obi-Wan Kenobi (Ewan McGregor), một trong những Jedi tài ba nhất, được cử đi tiêu diệt Tướng Grievous để kết thúc chiến tranh và khôi phục hòa bình cho Cộng hòa._
@@ -74,9 +73,9 @@ _Khi Padmé chết trong khi sinh con (sinh đôi Luke và Leia), Anakin bị s�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 6. Star Wars: The Bad Batch (19–17 BBY)
+### 6. Star Wars: The Bad Batch (19–17 BBY)
 
-_The Bad Batch là series hoạt hình nối tiếp trực tiếp _The Clone Wars_, theo chân **Clone Force 99** — một biệt đội lính nhân bản đột biến đặc biệt, biệt danh "Bad Batch". Khác với những người lính nhân bản tiêu chuẩn, mỗi thành viên trong nhóm sở hữu một đột biến gen mang lại khả năng phi thường riêng: Hunter với giác quan nhạy bén như thợ săn, Wrecker với sức mạnh cơ bắp khủng khiếp, Tech là thiên tài công nghệ, và Crosshair là tay thiện xạ lạnh lùng._
+_The Bad Batch là series hoạt hình nối tiếp trực tiếp The Clone Wars, theo chân **Clone Force 99** — một biệt đội lính nhân bản đột biến đặc biệt, biệt danh "Bad Batch". Khác với những người lính nhân bản tiêu chuẩn, mỗi thành viên trong nhóm sở hữu một đột biến gen mang lại khả năng phi thường riêng: Hunter với giác quan nhạy bén như thợ săn, Wrecker với sức mạnh cơ bắp khủng khiếp, Tech là thiên tài công nghệ, và Crosshair là tay thiện xạ lạnh lùng._
 
 _Câu chuyện bắt đầu ngay tại thời khắc bản lề của thiên hà: Đại Lệnh 66 được ban hành và Cộng hòa biến thành Đế chế Thiên hà tàn bạo. Nhờ đột biến gen, các thành viên Bad Batch phần lớn không bị chi phối bởi con chip kiểm soát buộc lính nhân bản phải tuân lệnh tận diệt các Jedi — điều này khiến họ trở thành những kẻ ngoài lề, bị Đế chế xem là mối đe dọa và truy lùng. Trên hành trình chạy trốn, họ cưu mang **Omega**, một cô bé nhân bản đặc biệt, và dần dần Omega trở thành trái tim của cả nhóm, mang đến cho những người lính chai sạn vì chiến tranh một lý do mới để sống và bảo vệ._
 
@@ -84,7 +83,7 @@ _Xuyên suốt series, Bad Batch lang thang khắp thiên hà, nhận những ph
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 7. Solo: Star wars ngoại truyện – Solo: A star wars story (13–10 BBY)
+### 7. Solo: Star wars ngoại truyện – Solo: A star wars story (13–10 BBY)
 ![anh](/assets/img/star-wars-10.jpg)
 
 _Solo: A Star wars story kể về hành trình của Han Solo (Alden Ehrenreich) trong những năm tháng đầu đời, trước khi trở thành huyền thoại trong Niềm hy vọng mới, khám phá nguồn gốc của một trong những nhân vật được yêu mến nhất thiên hà._
@@ -95,9 +94,9 @@ _Trong một phi vụ trộm khoáng sản Coaxium trên hành tinh Kessel, Han 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 8. Obi-Wan Kenobi (9 BBY)
+### 8. Obi-Wan Kenobi (9 BBY)
 
-_Obi-Wan Kenobi là series người đóng lấy bối cảnh khoảng 10 năm sau _Sự báo thù của người Sith_, đánh dấu sự trở lại của Ewan McGregor trong vai diễn biểu tượng. Sau thất bại cay đắng tại Mustafar và sự sụp đổ của Hội đồng Jedi, **Obi-Wan Kenobi** giờ đây sống ẩn dật dưới cái tên "Ben" trên hành tinh sa mạc Tatooine. Ông làm công việc lao động chân tay tầm thường, đánh mất phần nào kết nối với Thần lực, và mang trong mình nỗi day dứt khôn nguôi vì tin rằng mình đã thất bại trong việc dẫn dắt Anakin. Nhiệm vụ duy nhất của ông là âm thầm dõi theo và bảo vệ cậu bé Luke Skywalker đang lớn lên dưới sự chăm sóc của vợ chồng Owen và Beru Lars._
+_Obi-Wan Kenobi là series người đóng lấy bối cảnh khoảng 10 năm sau Sự báo thù của người Sith, đánh dấu sự trở lại của Ewan McGregor trong vai diễn biểu tượng. Sau thất bại cay đắng tại Mustafar và sự sụp đổ của Hội đồng Jedi, **Obi-Wan Kenobi** giờ đây sống ẩn dật dưới cái tên "Ben" trên hành tinh sa mạc Tatooine. Ông làm công việc lao động chân tay tầm thường, đánh mất phần nào kết nối với Thần lực, và mang trong mình nỗi day dứt khôn nguôi vì tin rằng mình đã thất bại trong việc dẫn dắt Anakin. Nhiệm vụ duy nhất của ông là âm thầm dõi theo và bảo vệ cậu bé Luke Skywalker đang lớn lên dưới sự chăm sóc của vợ chồng Owen và Beru Lars._
 
 _Cuộc sống ẩn dật của Obi-Wan bị đảo lộn khi cô bé **Công chúa Leia Organa** (lúc này mới 10 tuổi) bị bắt cóc trong một âm mưu nhằm dụ ông ra khỏi nơi ẩn náu. Vì lòng kính trọng dành cho gia đình Organa, Obi-Wan miễn cưỡng rời Tatooine, bước vào một thiên hà đã hoàn toàn nằm dưới gót sắt của Đế chế. Trên hành trình, ông phải đối mặt với các Thẩm tra viên (Inquisitor) — những kẻ săn Jedi tàn nhẫn, đặc biệt là **Reva (Third Sister)**, một nữ Thẩm tra viên đầy thù hận mang trong mình bí mật về thảm sát Đại Lệnh 66._
 
@@ -105,27 +104,27 @@ _Đỉnh điểm của series là cuộc tái ngộ định mệnh đầy ám �
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 9. Andor (5 BBY trở đi)
+### 9. Andor (5 BBY trở đi)
 
 _Andor là series người đóng được giới phê bình đánh giá là một trong những tác phẩm Star Wars xuất sắc và trưởng thành nhất từ trước đến nay, mang màu sắc chính trị, gián điệp và hiện thực sâu sắc. Khác với phần lớn Star Wars vốn tập trung vào Jedi và Thần lực, Andor kể một câu chuyện hoàn toàn "con người" — về những kẻ vô danh đã hy sinh thầm lặng để châm ngòi cho cuộc cách mạng. Phim theo chân **Cassian Andor** (Diego Luna), một kẻ tị nạn từ hành tinh Kenari, trong những năm tháng anh còn chỉ là một tên trộm vặt cay đắng, hoài nghi và chỉ lo cho bản thân._
 
 _Câu chuyện bắt đầu khi Cassian vô tình giết hai sĩ quan an ninh và trở thành kẻ bị truy nã. Anh được **Luthen Rael**, một thủ lĩnh nổi dậy bí mật hoạt động dưới vỏ bọc một thương nhân buôn đồ cổ, chiêu mộ. Từ đây, Cassian dần bị cuốn vào mạng lưới kháng chiến đang manh nha hình thành. Qua từng phi vụ — từ vụ cướp ngân khố Đế chế trên hành tinh Aldhani, đến quãng thời gian bị giam cầm tàn khốc trong nhà tù lao động Narkina 5 — Cassian chứng kiến tận mắt bộ máy áp bức lạnh lùng và tàn bạo của Đế chế, cũng như cái giá đắt mà những người dám chống lại phải trả._
 
-_Song song với hành trình của Cassian, series khắc họa nhiều tuyến nhân vật đa chiều: nữ Thượng nghị sĩ **Mon Mothma** phải bí mật rửa tiền tài trợ cho phe nổi dậy giữa vòng vây giám sát của Đế chế, đánh đổi cả hạnh phúc gia đình; sĩ quan tham vọng **Dedra Meero** của Cục An ninh Đế chế ráo riết truy lùng mầm mống phản loạn. Câu chuyện cho thấy cách một cuộc cách mạng được xây nên không phải từ phép màu, mà từ vô số hy sinh, phản bội, mất mát và những lựa chọn đạo đức nghiệt ngã. Cuối cùng, Cassian biến đổi từ một kẻ chỉ muốn sống sót thành một chiến binh sẵn sàng hiến dâng tất cả vì lý tưởng — dẫn thẳng tới sứ mệnh cảm tử của anh trong _Rogue One_._
+_Song song với hành trình của Cassian, series khắc họa nhiều tuyến nhân vật đa chiều: nữ Thượng nghị sĩ **Mon Mothma** phải bí mật rửa tiền tài trợ cho phe nổi dậy giữa vòng vây giám sát của Đế chế, đánh đổi cả hạnh phúc gia đình; sĩ quan tham vọng **Dedra Meero** của Cục An ninh Đế chế ráo riết truy lùng mầm mống phản loạn. Câu chuyện cho thấy cách một cuộc cách mạng được xây nên không phải từ phép màu, mà từ vô số hy sinh, phản bội, mất mát và những lựa chọn đạo đức nghiệt ngã. Cuối cùng, Cassian biến đổi từ một kẻ chỉ muốn sống sót thành một chiến binh sẵn sàng hiến dâng tất cả vì lý tưởng — dẫn thẳng tới sứ mệnh cảm tử của anh trong Rogue One._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 10. Star Wars Rebels (5–1 BBY)
+### 10. Star Wars Rebels (5–1 BBY)
 
-_Star Wars Rebels là series hoạt hình lấy bối cảnh khoảng 5 năm trước _Niềm hy vọng mới_, khi Đế chế đang ở đỉnh cao quyền lực và Liên minh Nổi dậy vẫn chưa chính thức hình thành. Series theo chân thủy thủ đoàn của con tàu **Ghost** — một nhóm phiến quân nhỏ bé nhưng gan dạ, thực hiện các chiến dịch du kích chống lại sự áp bức của Đế chế trên hành tinh Lothal và khắp thiên hà._
+_Star Wars Rebels là series hoạt hình lấy bối cảnh khoảng 5 năm trước Niềm hy vọng mới, khi Đế chế đang ở đỉnh cao quyền lực và Liên minh Nổi dậy vẫn chưa chính thức hình thành. Series theo chân thủy thủ đoàn của con tàu **Ghost** — một nhóm phiến quân nhỏ bé nhưng gan dạ, thực hiện các chiến dịch du kích chống lại sự áp bức của Đế chế trên hành tinh Lothal và khắp thiên hà._
 
 _Trung tâm câu chuyện là **Ezra Bridger**, một cậu bé mồ côi đường phố nhạy cảm với Thần lực, được nhận làm học trò bởi **Kanan Jarrus** — một Jedi may mắn sống sót qua Đại Lệnh 66 và phải che giấu thân phận. Bên cạnh họ là nữ phi công tài ba **Hera Syndulla** (người Twi'lek) chỉ huy con tàu, nữ chiến binh Mandalorian nghệ sĩ **Sabine Wren** với tài nghệ chất nổ và sơn vẽ, cùng người khổng lồ Lasat **Zeb** và chú droid lém lỉnh Chopper. Qua từng mùa, nhóm Ghost dần phát triển từ những kẻ quấy rối lẻ tẻ thành một mắt xích quan trọng trong mạng lưới kháng chiến đang lớn mạnh._
 
-_Series đặc biệt được yêu mến vì đã đưa nhiều nhân vật từ _The Clone Wars_ trở lại và phát triển họ sâu sắc hơn: **Ahsoka Tano** tái xuất với vai trò một thủ lĩnh nổi dậy bí ẩn, Darth Maul trở lại với những âm mưu đen tối, và đặc biệt là cuộc đối đầu định mệnh giữa Ahsoka với Darth Vader — người thầy Anakin năm xưa của cô. Rebels cũng khắc họa Đại Đô đốc **Thrawn**, một chiến lược gia thiên tài và lạnh lùng của Đế chế. Nhiều mối quan hệ và nhân vật cốt lõi của series người đóng _Ahsoka_ về sau — đặc biệt là số phận của Ezra Bridger và Thrawn cùng biến mất trong không gian — đều được đặt nền móng từ cái kết đầy cảm xúc của Rebels._
+_Series đặc biệt được yêu mến vì đã đưa nhiều nhân vật từ The Clone Wars trở lại và phát triển họ sâu sắc hơn: **Ahsoka Tano** tái xuất với vai trò một thủ lĩnh nổi dậy bí ẩn, Darth Maul trở lại với những âm mưu đen tối, và đặc biệt là cuộc đối đầu định mệnh giữa Ahsoka với Darth Vader — người thầy Anakin năm xưa của cô. Rebels cũng khắc họa Đại Đô đốc **Thrawn**, một chiến lược gia thiên tài và lạnh lùng của Đế chế. Nhiều mối quan hệ và nhân vật cốt lõi của series người đóng Ahsoka về sau — đặc biệt là số phận của Ezra Bridger và Thrawn cùng biến mất trong không gian — đều được đặt nền móng từ cái kết đầy cảm xúc của Rebels._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 11. Rogue One: Star wars ngoại truyện – Rogue One: A star wars story (0 BBY)
+### 11. Rogue One: Star wars ngoại truyện – Rogue One: A star wars story (0 BBY)
 ![anh](/assets/img/star-wars-8.jpg)
 
 _Lấy bối cảnh một tuần trước các sự kiện trong Niềm hy vọng mới (1977), phim tập trung vào nhân vật Jyn Erso (Felicity Jones), một cô gái có quá khứ đầy biến động. Cha của Jyn, Galen Erso (Mads Mikkelsen), là một nhà khoa học tài ba từng làm việc cho đế chế Galactic Empire. Để bảo vệ con gái không rơi vào tay kẻ xấu và ngăn chặn việc bị buộc phải chế tạo vũ khí hủy diệt, ông đã hợp tác với đế chế một cách miễn cưỡng và bỏ rơi Jyn khi cô còn nhỏ, để cô tự mình sinh tồn trong thiên hà._
@@ -134,7 +133,7 @@ _13 năm sau, Jyn được Liên minh Nổi dậy (Rebel Alliance) chiêu mộ �
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 12. Phim Chiến tranh giữa các vì sao (tập 4): Niềm hy vọng mới – Star wars: Episode IV – A new hope (0 BBY)
+### 12. Phim Chiến tranh giữa các vì sao (tập 4): Niềm hy vọng mới – Star wars: Episode IV – A new hope (0 BBY)
 ![anh](/assets/img/star-wars-1.jpg)
 
 _**Chiến tranh giữa các vì sao** (tập 4): Niềm hy vọng mới là phim điện ảnh sử thi không gian do George Lucas làm đạo diễn kiêm biên kịch. Đây là bộ phim đầu tiên trong bộ ba tác phẩm gốc (Original Trilogy) và là bộ phim đầu tiên của nhượng quyền **Star Wars**, mở ra một vũ trụ điện ảnh hoàn toàn mới và đặt nền móng cho một trong những series phim vĩ đại nhất mọi thời đại._
@@ -145,7 +144,7 @@ _Họ chiến đấu với các lực lượng của đế chế, tìm cách ph�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 13. Chiến tranh các vì sao 5: Đế chế phản công – Star wars: Episode V – The empire strikes back (3 ABY)
+### 13. Chiến tranh các vì sao 5: Đế chế phản công – Star wars: Episode V – The empire strikes back (3 ABY)
 ![anh](/assets/img/star-wars-2.jpg)
 
 _Chiến tranh giữa các vì sao V: Đế chế phản công lấy bối cảnh ba năm sau sự kiện của A New Hope, khi Liên minh Nổi dậy đang phải đối mặt với áp lực ngày càng tăng từ Đế chế Thiên hà. Đế chế, dưới sự cai trị tàn bạo của Hoàng đế Palpatine và bàn tay sắt của Darth Vader, ráo riết truy lùng những tàn dư của Liên minh Nổi dậy trên khắp thiên hà._
@@ -158,7 +157,7 @@ _Dù rơi vào tình thế hiểm nghèo, Liên minh Nổi dậy vẫn chưa t�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 14. Phim Chiến tranh giữa các vì sao: Sự trở lại của Jedi – Star wars: Episode VI – Return of the Jedi (4 ABY)
+### 14. Phim Chiến tranh giữa các vì sao: Sự trở lại của Jedi – Star wars: Episode VI – Return of the Jedi (4 ABY)
 ![anh](/assets/img/star-wars-3.jpg)
 
 _Sự trở lại của Jedi bắt đầu khi Luke Skywalker (Mark Hamill) cùng với Leia Organa (Carrie Fisher), Lando Calrissian (Billy Dee Williams) và Chewbacca, lên kế hoạch táo bạo để giải cứu Han Solo (Harrison Ford) khỏi sự giam cầm của Jabba the Hutt trên hành tinh Tatooine. Sau một trận chiến khó khăn và đầy kịch tính tại Carkoon, nơi Han Solo suýt bị ăn thịt bởi Sarlacc, họ thành công giải thoát Han và tiêu diệt Jabba cùng băng đảng tội phạm của hắn._
@@ -171,9 +170,9 @@ _Trong trận chiến cuối cùng trên Endor, nhóm của Han và Leia, cùng 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 15. The Mandalorian (9–11 ABY)
+### 15. The Mandalorian (9–11 ABY)
 
-_The Mandalorian là series người đóng đầu tiên của thương hiệu, ra mắt trên Disney+ năm 2019 và nhanh chóng trở thành hiện tượng văn hóa toàn cầu, mở ra kỷ nguyên mới cho Star Wars trên màn ảnh nhỏ. Phim lấy bối cảnh khoảng 5 năm sau _Sự trở lại của Jedi_, trong thời kỳ hỗn loạn khi Đế chế đã sụp đổ nhưng Cộng hòa Mới còn non trẻ và chưa thể vươn tới những vùng rìa xa xôi của thiên hà — nơi luật pháp gần như không tồn tại, đầy rẫy tội phạm, tàn dư Đế chế và thợ săn tiền thưởng._
+_The Mandalorian là series người đóng đầu tiên của thương hiệu, ra mắt trên Disney+ năm 2019 và nhanh chóng trở thành hiện tượng văn hóa toàn cầu, mở ra kỷ nguyên mới cho Star Wars trên màn ảnh nhỏ. Phim lấy bối cảnh khoảng 5 năm sau Sự trở lại của Jedi, trong thời kỳ hỗn loạn khi Đế chế đã sụp đổ nhưng Cộng hòa Mới còn non trẻ và chưa thể vươn tới những vùng rìa xa xôi của thiên hà — nơi luật pháp gần như không tồn tại, đầy rẫy tội phạm, tàn dư Đế chế và thợ săn tiền thưởng._
 
 _Câu chuyện theo chân **Din Djarin** (Pedro Pascal), một thợ săn tiền thưởng Mandalorian cô độc, kín tiếng, luôn giấu mặt sau lớp mũ giáp beskar theo đúng tín điều "Đây là Đạo" (This is the Way). Cuộc đời anh thay đổi hoàn toàn khi nhận một hợp đồng béo bở và phát hiện ra "món hàng" cần áp giải lại là **Grogu** ("Baby Yoda") — một sinh vật nhỏ bé 50 tuổi cùng loài bí ẩn với Yoda, sở hữu sức mạnh Thần lực phi thường. Không nỡ giao đứa trẻ cho những kẻ thuộc tàn dư Đế chế muốn thí nghiệm trên nó, Din Djarin phản bội hội thợ săn và bắt đầu hành trình chạy trốn, bảo vệ Grogu._
 
@@ -181,19 +180,19 @@ _Xuyên suốt các mùa, mối quan hệ cha-con đầy cảm động giữa Di
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 16. The Book of Boba Fett (9–11 ABY)
+### 16. The Book of Boba Fett (9–11 ABY)
 
-_The Book of Boba Fett là series ngoại truyện của _The Mandalorian_, hé lộ số phận của một trong những thợ săn tiền thưởng huyền thoại và bí ẩn nhất thiên hà — **Boba Fett**. Bị tưởng là đã chết khi rơi vào miệng quái vật Sarlacc trong _Sự trở lại của Jedi_, series tiết lộ cách hắn sống sót một cách ngoạn mục: tự đào thoát khỏi bụng con quái vật, rồi bị tộc người Tusken Raiders bắt giữ._
+_The Book of Boba Fett là series ngoại truyện của The Mandalorian, hé lộ số phận của một trong những thợ săn tiền thưởng huyền thoại và bí ẩn nhất thiên hà — **Boba Fett**. Bị tưởng là đã chết khi rơi vào miệng quái vật Sarlacc trong Sự trở lại của Jedi, series tiết lộ cách hắn sống sót một cách ngoạn mục: tự đào thoát khỏi bụng con quái vật, rồi bị tộc người Tusken Raiders bắt giữ._
 
 _Phần lớn series được kể qua hai dòng thời gian đan xen. Trong những hồi tưởng, ta chứng kiến Boba Fett dần thay đổi: từ một tù nhân của tộc Tusken, hắn được họ tôi luyện, học cách sinh tồn trên sa mạc, và dần được chấp nhận như một thành viên của bộ tộc. Bi kịch xảy ra khi bộ tộc Tusken cưu mang hắn bị một băng đảng tàn sát, khơi dậy trong Boba khát vọng tìm một chỗ đứng và sức mạnh thực sự. Ở dòng thời gian hiện tại, sau khi đoạt lại bộ giáp của mình, Boba Fett cùng nữ sát thủ cộng sự trung thành **Fennec Shand** quyết định chiếm lấy lãnh địa tội phạm cũ của Jabba the Hutt tại Tatooine._
 
-_Khác với những trùm tội phạm tàn bạo trước đây, Boba Fett muốn cai trị bằng sự tôn trọng thay vì nỗi sợ hãi. Tuy nhiên, tham vọng đó vấp phải sự chống đối từ băng đảng Pyke hùng mạnh, dẫn đến một cuộc chiến giành quyền kiểm soát Tatooine. Series cũng đan xen mật thiết với mạch truyện chính của _The Mandalorian_ — Din Djarin và Grogu xuất hiện trở lại để sát cánh cùng Boba Fett — khiến hai phần câu chuyện hòa làm một, trải dài khoảng thời gian 9–11 ABY._
+_Khác với những trùm tội phạm tàn bạo trước đây, Boba Fett muốn cai trị bằng sự tôn trọng thay vì nỗi sợ hãi. Tuy nhiên, tham vọng đó vấp phải sự chống đối từ băng đảng Pyke hùng mạnh, dẫn đến một cuộc chiến giành quyền kiểm soát Tatooine. Series cũng đan xen mật thiết với mạch truyện chính của The Mandalorian — Din Djarin và Grogu xuất hiện trở lại để sát cánh cùng Boba Fett — khiến hai phần câu chuyện hòa làm một, trải dài khoảng thời gian 9–11 ABY._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 17. Skeleton Crew (9–11 ABY)
+### 17. Skeleton Crew (9–11 ABY)
 
-_Skeleton Crew là series người đóng mang phong cách phiêu lưu cổ điển, diễn ra cùng thời với _The Mandalorian_ trong kỷ nguyên Cộng hòa Mới, nhưng lại tiếp cận vũ trụ Star Wars từ một góc nhìn hoàn toàn mới mẻ và trẻ trung. Lấy cảm hứng từ những bộ phim phiêu lưu thiếu niên kinh điển thập niên 1980, series gợi nhớ tinh thần của _The Goonies_ hay _E.T._ đặt trong bối cảnh thiên hà xa xôi._
+_Skeleton Crew là series người đóng mang phong cách phiêu lưu cổ điển, diễn ra cùng thời với The Mandalorian trong kỷ nguyên Cộng hòa Mới, nhưng lại tiếp cận vũ trụ Star Wars từ một góc nhìn hoàn toàn mới mẻ và trẻ trung. Lấy cảm hứng từ những bộ phim phiêu lưu thiếu niên kinh điển thập niên 1980, series gợi nhớ tinh thần của The Goonies hay E.T. đặt trong bối cảnh thiên hà xa xôi._
 
 _Câu chuyện theo chân một nhóm bốn đứa trẻ sống trên hành tinh At Attin — một thế giới ngoại ô yên bình, biệt lập đến mức gần như bị thiên hà lãng quên. Trong lúc khám phá khu rừng gần nhà, bọn trẻ tình cờ phát hiện một con tàu vũ trụ bí ẩn bị chôn vùi dưới lòng đất. Khi vô tình kích hoạt con tàu, chúng bị phóng đi xa hàng ngàn năm ánh sáng, lạc lối giữa một thiên hà rộng lớn đầy rẫy hải tặc, thợ săn tiền thưởng và những hiểm nguy mà chúng chưa từng tưởng tượng nổi._
 
@@ -201,27 +200,40 @@ _Để tìm đường trở về nhà, nhóm trẻ phải dựa vào sự giúp 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 18. Ahsoka (11–12 ABY)
+### 18. Ahsoka (11–12 ABY)
 
-_Ahsoka là series người đóng tiếp nối trực tiếp các series hoạt hình _The Clone Wars_ và _Rebels_, đưa những nhân vật hoạt hình được yêu mến lên màn ảnh người đóng lần đầu tiên. Diễn ra song song và sau các sự kiện của _The Mandalorian_ mùa 3, phim theo chân nữ Jedi **Ahsoka Tano** (Rosario Dawson) — cựu học trò của Anakin Skywalker, người đã rời bỏ Hội đồng Jedi và đi theo con đường riêng của mình._
+_Ahsoka là series người đóng tiếp nối trực tiếp các series hoạt hình The Clone Wars và Rebels, đưa những nhân vật hoạt hình được yêu mến lên màn ảnh người đóng lần đầu tiên. Diễn ra song song và sau các sự kiện của The Mandalorian mùa 3, phim theo chân nữ Jedi **Ahsoka Tano** (Rosario Dawson) — cựu học trò của Anakin Skywalker, người đã rời bỏ Hội đồng Jedi và đi theo con đường riêng của mình._
 
-_Câu chuyện xoay quanh một hiểm họa lớn: phe tàn dư trung thành với Đế chế đang âm mưu tìm kiếm và đưa **Đại Đô đốc Thrawn** — chiến lược gia thiên tài đã biến mất cùng Ezra Bridger ở cuối series _Rebels_ — trở về từ một thiên hà xa xôi. Nếu Thrawn quay lại, ông ta có thể tập hợp tàn quân và châm ngòi cho một cuộc chiến tranh mới, đe dọa nền Cộng hòa Mới còn non yếu. Ahsoka cùng nữ chiến binh Mandalorian **Sabine Wren** (giờ là học trò của cô) và nữ tướng phi công **Hera Syndulla** dấn thân vào hành trình ngăn chặn âm mưu này, đồng thời nuôi hy vọng tìm lại người bạn cũ Ezra Bridger đang mất tích._
+_Câu chuyện xoay quanh một hiểm họa lớn: phe tàn dư trung thành với Đế chế đang âm mưu tìm kiếm và đưa **Đại Đô đốc Thrawn** — chiến lược gia thiên tài đã biến mất cùng Ezra Bridger ở cuối series Rebels — trở về từ một thiên hà xa xôi. Nếu Thrawn quay lại, ông ta có thể tập hợp tàn quân và châm ngòi cho một cuộc chiến tranh mới, đe dọa nền Cộng hòa Mới còn non yếu. Ahsoka cùng nữ chiến binh Mandalorian **Sabine Wren** (giờ là học trò của cô) và nữ tướng phi công **Hera Syndulla** dấn thân vào hành trình ngăn chặn âm mưu này, đồng thời nuôi hy vọng tìm lại người bạn cũ Ezra Bridger đang mất tích._
 
 _Series khắc họa sâu sắc nội tâm Ahsoka — sự giằng xé giữa di sản của người thầy Anakin đã sa ngã thành Darth Vader và con đường ánh sáng cô lựa chọn. Một trong những điểm nhấn cảm xúc nhất là cuộc hội ngộ giữa Ahsoka với linh hồn Anakin trong "Thế giới giữa các Thế giới" (World Between Worlds), nơi cô phải đối diện với quá khứ và chấp nhận chính mình. Đối đầu với họ là các nữ phù thủy Nightsister, kẻ phản diện Baylan Skoll (một cựu Jedi đầy bí ẩn) cùng học trò Shin Hati, và tất nhiên là chính Thrawn lạnh lùng, mưu lược. Ahsoka tiếp tục mở rộng dòng thời gian hậu Đế chế, đặt nền móng cho những xung đột lớn hơn sẽ định hình tương lai thiên hà._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 19. Star Wars Resistance (34–35 ABY)
+### 19. The Mandalorian and Grogu (2026) (sau The Mandalorian mùa 3)
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/IHWlvwu8t1w" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+_The Mandalorian and Grogu (2026) là bộ phim điện ảnh Star Wars đầu tiên ra rạp sau The Rise of Skywalker, tiếp nối trực tiếp hành trình của hai cha con được yêu mến nhất màn ảnh nhỏ. Lúc này, **Din Djarin** (Pedro Pascal) và **Grogu** làm việc cho Cộng hòa Mới, săn lùng những lãnh chúa còn sót lại của Đế chế._
+
+_Chỉ huy Ward giao cho Din nhiệm vụ truy tìm một lãnh chúa bí ẩn mang tên Coin. Manh mối nằm trong tay cặp song sinh Hutt, những kẻ kế thừa đế chế tội phạm của Jabba, và cái giá là đưa **Rotta**, con trai của Jabba, trở về. Nhưng khi đến mặt trăng Shakari, Din phát hiện Rotta không hề muốn được giải cứu: cậu đang là một đấu sĩ nổi tiếng, khao khát thoát khỏi cái bóng của cha mình. Sau trận đấu sinh tử với bầy quái vật trên đấu trường, sự thật mới lộ ra. Cặp song sinh chỉ muốn Rotta phải chết, còn ông chủ đấu trường Janu chính là Coin._
+
+_Vì chọn bảo vệ Rotta thay vì giữ giao kèo, Din bị thợ săn tiền thưởng Embo bắt về Nal Hutta, bị tháo mũ giáp và ném xuống hang Dragonsnake. Anh thoát ra được nhưng trúng nọc độc chí mạng. Ở đây, vai trò của hai cha con đảo ngược một cách đầy xúc động: Din ở lại chặn hậu để Grogu chạy thoát, còn cậu bé nhất quyết không bỏ cha, ở bên chăm sóc và cứu sống anh. Hai cha con quay lại đột kích cung điện, Grogu dùng Thần lực cứu Rotta, còn cặp song sinh phải trả giá trong chính cái hang chúng tạo ra._
+
+_Cuối phim, Din dạy Grogu tập lái con tàu Razor Crest mới. Doanh thu toàn cầu của phim là 345,8 triệu USD._
+
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
+
+### 20. Star Wars Resistance (34–35 ABY)
 
 _Star Wars Resistance là series hoạt hình mang phong cách hình ảnh anime đặc trưng, đóng vai trò cầu nối dẫn dắt tới các sự kiện của bộ ba phim tiếp theo. Câu chuyện diễn ra trong giai đoạn căng thẳng khi **First Order** — tổ chức độc tài trỗi dậy từ tàn dư của Đế chế cũ — đang âm thầm tích lũy sức mạnh và bành trướng ảnh hưởng khắp thiên hà, trong khi Cộng hòa Mới vẫn chủ quan xem nhẹ mối đe dọa này._
 
 _Trung tâm câu chuyện là **Kazuda "Kaz" Xiono**, một phi công trẻ tài năng nhưng còn non nớt, được chính Poe Dameron tuyển mộ làm điệp viên cho phe Kháng chiến. Kaz nhận nhiệm vụ bí mật tới Colossus — một trạm tiếp nhiên liệu khổng lồ nổi trên mặt biển của hành tinh Castilon — với vỏ bọc là một thợ máy, để do thám và thu thập thông tin về các hoạt động ngày càng đáng ngờ của First Order trong khu vực._
 
-_Tại Colossus, Kaz kết bạn với nhiều nhân vật đa dạng từ khắp thiên hà, dần khám phá ra những âm mưu nguy hiểm khi First Order siết chặt gọng kìm. Theo thời gian, trạm Colossus từ một nơi trung lập buộc phải chọn phe, trở thành một mắt xích trong cuộc kháng chiến. Các mùa phim của Resistance trải dài qua chính các sự kiện của bộ ba phim tiếp theo, khắc họa cách những con người bình thường bị cuốn vào cuộc xung đột lịch sử giữa Kháng chiến và First Order, đồng thời cho thấy phản ứng của thiên hà trước những biến cố lớn trong _Thần lực thức tỉnh_ và _Jedi cuối cùng_._
+_Tại Colossus, Kaz kết bạn với nhiều nhân vật đa dạng từ khắp thiên hà, dần khám phá ra những âm mưu nguy hiểm khi First Order siết chặt gọng kìm. Theo thời gian, trạm Colossus từ một nơi trung lập buộc phải chọn phe, trở thành một mắt xích trong cuộc kháng chiến. Các mùa phim của Resistance trải dài qua chính các sự kiện của bộ ba phim tiếp theo, khắc họa cách những con người bình thường bị cuốn vào cuộc xung đột lịch sử giữa Kháng chiến và First Order, đồng thời cho thấy phản ứng của thiên hà trước những biến cố lớn trong Thần lực thức tỉnh và Jedi cuối cùng._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 20. Phim Chiến tranh giữa các vì sao: Thần lực thức tỉnh – Star wars: Episode VII – The force awakens (34 ABY)
+### 21. Phim Chiến tranh giữa các vì sao: Thần lực thức tỉnh – Star wars: Episode VII – The force awakens (34 ABY)
 ![anh](/assets/img/star-wars-7.jpg)
 
 _Thần lực thức tỉnh là phần phim thứ bảy trong loạt phim Star Wars và là khởi đầu của bộ ba phim tiếp theo (Sequel Trilogy) trong saga Star Wars. Phim diễn ra 30 năm sau các sự kiện của Sự trở lại của Jedi, khi Liên minh Kháng chiến đã phát triển thành Cộng hòa Mới, nhưng một mối đe dọa mới đã trỗi dậy._
@@ -232,7 +244,7 @@ _Sau khi Kylo Ren giết chết Han Solo trong một khoảnh khắc đầy bi k
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 21. Phim Star wars: Jedi cuối cùng – Star wars: Episode VIII – The last Jedi (34 ABY)
+### 22. Phim Star wars: Jedi cuối cùng – Star wars: Episode VIII – The last Jedi (34 ABY)
 ![anh](/assets/img/star-wars-9.jpg)
 
 _Star Wars: Jedi cuối cùng tiếp nối câu chuyện đầy kịch tính từ phần 7, nơi Liên minh Kháng chiến đang gặp khó khăn sau cuộc tấn công vào căn cứ của First Order. Rey (Daisy Ridley), cô gái có thân thế bí ẩn và khả năng sử dụng Thần lực mạnh mẽ, tìm đến hành tinh ẩn dật Ahch-To để tìm kiếm Luke Skywalker (Mark Hamill), hiệp sĩ Jedi huyền thoại đã tự lưu đày mình sau khi học trò cũ của ông, Ben Solo (Kylo Ren), sa ngã. Trong quá trình tập luyện để làm chủ Thần lực, Rey không chỉ học được về quá khứ của Jedi mà còn phát hiện ra mình có một mối liên kết tinh thần kỳ lạ với Kylo Ren (Adam Driver), một sợi dây Thần lực chia sẻ giúp họ giao tiếp và hiểu nhau hơn, làm dấy lên những câu hỏi về ranh giới giữa ánh sáng và bóng tối._
@@ -241,7 +253,7 @@ _Cùng lúc đó, Finn (John Boyega), Rose Tico (Kelly Marie Tran) và Poe Damer
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ 22. Xem phim Star wars: Sự trỗi dậy của Skywalker – Star wars: Episode IX – The rise of Skywalker (35 ABY)
+### 23. Xem phim Star wars: Sự trỗi dậy của Skywalker – Star wars: Episode IX – The rise of Skywalker (35 ABY)
 ![anh](/assets/img/star-wars-11.jpg)
 
 _Star wars: Episode IX – The Rise of Skywalker (2019) là phần cuối cùng trong bộ ba phim tiếp theo của Star Wars và là chương kết cho saga Skywalker kéo dài hơn 40 năm, mang đến một hồi kết đầy cảm xúc và sử thi cho toàn bộ câu chuyện._
@@ -252,11 +264,11 @@ _Rey và những người bạn trung thành của cô, Finn (John Boyega), Poe 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-_Đáng chú ý, bộ phim điện ảnh **The Mandalorian & Grogu** dự kiến ra rạp năm 2026, đánh dấu sự trở lại của vũ trụ Star Wars trên màn ảnh rộng sau _The Rise of Skywalker_. Ngoài ra còn có **Star Wars: Visions** — tuyển tập phim ngắn hoạt hình do nhiều xưởng phim hàng đầu thực hiện, mang phong cách nghệ thuật độc đáo và không gắn với dòng thời gian chính thống._
+_Đáng chú ý, series hoạt hình **Maul – Shadow Lord** đã ra mắt mùa đầu vào tháng 4/2026, kể về Maul dưới thời Đế chế, sau các sự kiện của The Clone Wars. Sắp tới, **Ahsoka** mùa 2 dự kiến phát hành ngày 20/01/2027 và phim điện ảnh **Star Wars: Starfighter** dự kiến ra rạp tháng 5/2027. Ngoài ra còn có **Star Wars: Visions** — tuyển tập phim ngắn hoạt hình do nhiều xưởng phim hàng đầu thực hiện, mang phong cách nghệ thuật độc đáo và không gắn với dòng thời gian chính thống._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ Các chủng tộc & sinh vật nổi tiếng trong vũ trụ Star Wars
+### Các chủng tộc & sinh vật nổi tiếng trong vũ trụ Star Wars
 _Một trong những điều làm nên sức sống của **Star Wars** chính là thiên hà đa dạng với vô số chủng tộc và sinh vật ngoài hành tinh, mỗi loài mang một nền văn hóa, ngôn ngữ và đặc điểm riêng biệt. Dưới đây là những chủng tộc tiêu biểu mà người hâm mộ yêu thích nhất._
 
 - **Wookiee** _(người Wookiee)_: Những sinh vật cao lớn, phủ đầy lông, đến từ hành tinh rừng rậm Kashyyyk. Họ nổi tiếng với sức mạnh phi thường và tuổi thọ có thể lên tới hơn 400 năm. Dù vẻ ngoài hoang dã, người Wookiee lại rất giỏi công nghệ và chế tạo vũ khí riêng như cung nỏ (bowcaster). Họ giao tiếp bằng ngôn ngữ Shyriiwook gồm những tiếng gầm gừ. Đại diện nổi tiếng nhất chính là **Chewbacca**, bạn đồng hành trung thành của Han Solo, gắn bó qua truyền thống "Món nợ Sinh mệnh" (Life Debt).
@@ -271,7 +283,7 @@ _Một trong những điều làm nên sức sống của **Star Wars** chính l
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ Các phe phái & tổ chức quan trọng
+### Các phe phái & tổ chức quan trọng
 _Câu chuyện **Star Wars** xoay quanh cuộc chiến bất tận giữa Ánh sáng và Bóng tối, được thể hiện qua các phe phái và tổ chức quyền lực trải dài khắp thiên hà._
 
 - **Jedi** _(Hiệp sĩ Jedi)_: Hội kín các chiến binh tu hành theo phe Ánh sáng của Thần lực, dùng thanh kiếm ánh sáng để bảo vệ hòa bình và công lý cho Cộng hòa Galactic. Họ tuân theo những quy tắc nghiêm ngặt, kiềm chế cảm xúc để tránh sa ngã về Bóng tối.
@@ -283,7 +295,7 @@ _Câu chuyện **Star Wars** xoay quanh cuộc chiến bất tận giữa Ánh s
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ Khái niệm & vật phẩm biểu tượng
+### Khái niệm & vật phẩm biểu tượng
 _Vũ trụ **Star Wars** được xây dựng trên những khái niệm và vật phẩm đã trở thành biểu tượng văn hóa đại chúng toàn cầu._
 
 - **Thần lực (The Force)**: Một nguồn năng lượng bí ẩn kết nối mọi sinh vật sống trong thiên hà. Thần lực có hai mặt: Ánh sáng (Light Side) đại diện cho hòa bình, sự bình thản; và Bóng tối (Dark Side) đại diện cho giận dữ, thù hận và quyền lực. Những người nhạy cảm với Thần lực có thể điều khiển vật thể, đọc suy nghĩ và tiên tri.
@@ -295,7 +307,7 @@ _Vũ trụ **Star Wars** được xây dựng trên những khái niệm và v�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ Các hành tinh nổi bật
+### Các hành tinh nổi bật
 _Hành trình của **Star Wars** đưa người xem chu du qua vô số thế giới kỳ vĩ, mỗi hành tinh đều mang dấu ấn riêng và gắn liền với những sự kiện quan trọng._
 
 - **Tatooine**: Hành tinh sa mạc với hai mặt trời, quê hương của cả Anakin và Luke Skywalker. Đây cũng là lãnh địa của Jabba the Hutt và tộc người Tusken Raiders.
@@ -309,5 +321,7 @@ _Hành trình của **Star Wars** đưa người xem chu du qua vô số thế g
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⭐ Kết:
-_**Star Wars** không chỉ là một bộ phim giải trí đơn thuần, mà là một huyền thoại sống của văn hóa đại chúng, một saga đã định hình tuổi thơ của hàng triệu người và tiếp tục truyền cảm hứng cho các thế hệ mới. Hơn 40 năm qua, câu chuyện về gia tộc **Skywalker** đã truyền cảm hứng cho hàng triệu người trên toàn cầu, mở ra cả một vũ trụ điện ảnh, truyền hình, trò chơi điện tử, truyện tranh, tiểu thuyết và một cộng đồng fan hâm mộ khổng lồ. Đó là hành trình vĩ đại về gia đình, tình yêu, niềm tin, sự hy sinh và cuộc chiến bất tận giữa Ánh sáng và Bóng tối, nơi những anh hùng được sinh ra từ những hoàn cảnh khó khăn nhất và đối mặt với những thử thách lớn nhất. Một di sản điện ảnh mà dù thời gian trôi qua, ánh sáng của nó vẫn còn tỏa rực rỡ trong trái tim người hâm mộ, không ngừng mở rộng và khám phá những chân trời mới trong một thiên hà xa xôi._
+### Nên xem theo thứ tự nào
+Danh sách trên xếp theo thời gian trong truyện. Nếu xem lần đầu, nhiều người khuyên bắt đầu theo thứ tự phát hành, tức là từ Tập 4, 5, 6 rồi mới quay lại Tập 1, 2, 3, để giữ được bất ngờ về thân thế của Luke ở Tập 5.
+
+Các series không bắt buộc. Nếu chỉ chọn một thì xem Andor rồi đến Rogue One, hai phần này nối thẳng vào Tập 4.

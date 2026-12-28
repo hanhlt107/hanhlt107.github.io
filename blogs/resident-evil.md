@@ -1,15 +1,16 @@
 ---
 layout: page
 title: Vùng đất dữ
-subtitle: Khi bóng tối luôn rình rập quanh ta
+subtitle: Tóm tắt các phim điện ảnh và hoạt hình
 ---
-_Bộ phim Vùng đất quỷ dữ (Resident Evil) đầu tiên ra mắt trên PlayStation vào năm 1996 và đã trở thành một hiện tượng toàn cầu về phim kinh dị sinh tồn. Vùng đất quỷ dữ dựa trên game sống còn kinh dị của Capcom và loạt video game Resident Evil, đã nhanh chóng chiếm được cảm tình của người hâm mộ trên toàn thế giới với cốt truyện hấp dẫn, lối chơi căng thẳng và không khí rùng rợn._
 
-_Trong loạt phim điện ảnh Resident Evil, đạo diễn Paul W.S. Anderson đã khéo léo chuyển thể thế giới game lên màn ảnh rộng, với vợ ông, nữ diễn viên Milla Jovovich, đảm nhận vai nữ chính Alice – một nhân vật biểu tượng xuyên suốt series. Các nhân vật quen thuộc từ trò chơi cũng xuất hiện, dù đôi khi có những thay đổi nhỏ về ngoại hình, bao gồm Jill Valentine, Chris và Claire Redfield, Leon Kennedy, Ada Wong và Albert Wesker. Câu chuyện của cả game và phim đều xoay quanh tập đoàn Umbrella ác độc và những thí nghiệm virus chết người của họ, thứ đã biến nhân loại thành những xác sống khát máu và tạo ra những quái vật kinh hoàng._
+Resident Evil bắt đầu từ trò chơi của Capcom năm 1996. Phim ăn theo thì có nhiều nhánh, dễ nhầm nếu chỉ nhìn tên:
 
-_Dưới đây là các bộ phim Resident Evil theo thứ tự phát hành, từ phần đầu tiên năm 2002 đến phần cuối cùng của loạt phim live-action, cũng như các tác phẩm hoạt hình 3D và phiên bản reboot gần đây, mang đến cái nhìn toàn diện về hành trình đối đầu với đại dịch T-virus: Resident Evil (2002), Resident Evil: Apocalypse (2004), Resident Evil: Extinction (2007), Resident Evil: Afterlife (2010), Resident Evil: Retribution (2012), Resident Evil: The Final Chapter (2016)._
+- Sáu phim người đóng có Milla Jovovich trong vai Alice, từ Resident Evil (2002) đến The Final Chapter (2016). Alice không có trong game.
+- Các phim hoạt hình 3D Degeneration, Damnation, Vendetta và Death Island, cùng bối cảnh với game, có Leon, Chris, Claire và Jill.
+- Welcome to Raccoon City (2021) và Resident Evil (2026), hai lần làm lại, không liên quan đến nhau.
 
-_Ngoài các bộ phim live-action, thương hiệu này còn mở rộng với bộ phim reboot "Welcome to Raccoon City" và series Netflix, mang đến những góc nhìn mới mẻ về câu chuyện. Bên cạnh đó, các phim hoạt hình 3D do Capcom sản xuất, diễn ra trong cùng vũ trụ với các trò chơi, đã làm hài lòng người hâm mộ với những tình tiết gay cấn, các pha hành động mãn nhãn và sự trở lại của những nhân vật được yêu thích như Leon S. Kennedy, Chris Redfield và Jill Valentine. Các bộ phim này bao gồm: Resident Evil: Degeneration (2008), Resident Evil: Infinite Darkness, Resident Evil: Damnation (2012), Resident Evil: Vendetta (2017) và Resident Evil: Death Island (2023). Phần này quy tụ đầy đủ các nhân vật, đặc biệt là sự trở lại của Jill, làm hài lòng các fan lâu năm và tạo nên một bức tranh đa chiều về thế giới Resident Evil._
+Bài xếp theo năm phát hành.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -48,7 +49,7 @@ Nhưng cái chết đối với Alice chỉ là sự khởi đầu của một c
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
 ### 3. Vùng đất dữ: Tuyệt diệt – Resident Evil: Extinction (2007)
-<iframe width="100%" height="315" src="https://www.youtube.com/embed/vLkC338SiN0?autohide=1&autoplay=0&controls=1&disablekb=0&hd=1&loop=0&rel=1&showinfo=0&showsearch=0&wmode=transparent&enablejsapi=1" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/eDMjVARsCOk?autohide=1&autoplay=0&controls=1&disablekb=0&hd=1&loop=0&rel=1&showinfo=0&showsearch=0&wmode=transparent&enablejsapi=1" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Sau các sự kiện của phần hai (Apocalypse), T-virus đã không dừng lại ở Raccoon City mà lan rộng trên toàn cầu, biến bề mặt Trái đất thành một vùng đất chết khô cằn và hoang tàn. Tập đoàn Umbrella vẫn tiếp tục các thí nghiệm bệnh hoạn từ dưới lòng đất, trong khi số ít những người sống sót phải di chuyển thành đoàn trên những chiếc xe bọc thép để tìm kiếm nguồn sống.
 
@@ -188,9 +189,26 @@ Jill Valentine, người vẫn mang trong mình những ám ảnh tâm lý sâu 
 
 Cuộc đối đầu cuối cùng diễn ra trên đỉnh đảo, giữa những bức tường đá lạnh lẽo. Trận chiến không chỉ là sự phối hợp vũ khí hạng nặng, mà là màn trình diễn của sự gắn kết. Leon với kỹ năng điều khiển súng ống điêu luyện, Chris và Jill tạo thành một cặp bài trùng ăn ý như những ngày đầu ở biệt thự Spencer, còn Claire và Rebecca dốc toàn lực để giải mã cấu trúc virus ngay giữa làn đạn. Khi kẻ phản diện hợp nhất với virus và biến thành một thực thể quái dị khổng lồ, cả nhóm đã cùng nhau tạo nên một bản anh hùng ca: họ không còn là những đặc vụ riêng lẻ, họ là một gia đình đã nếm trải quá nhiều mất mát.
 
-Sau những pha hành động nghẹt thở, những cú va chạm trực diện với tử thần, họ đã phá vỡ được lớp vỏ bất tử của kẻ thù. Khi quả bom cuối cùng nổ tung trên đảo, xóa sổ phòng thí nghiệm tàn bạo, họ cùng nhau rời khỏi vùng đất đó trong ánh bình minh. Những vết sẹo từ các trận chiến trước đó không bao giờ phai mờ, nhưng chính sự gắn kết trên Đảo Tử Thần đã giúp họ tìm thấy một chút bình yên giữa thế giới đầy rẫy bất ổn. Cuộc chiến vẫn còn đó, ngoài kia vẫn còn những kẻ nuôi mộng bá quyền, nhưng giờ đây, những người hùng của chúng ta đã hiểu rằng: chừng nào họ còn kề vai sát cánh, thì dù cho đó là địa ngục, họ vẫn sẽ tìm thấy con đường trở về. ctw 
+Sau những pha hành động nghẹt thở, những cú va chạm trực diện với tử thần, họ đã phá vỡ được lớp vỏ bất tử của kẻ thù. Khi quả bom cuối cùng nổ tung trên đảo, xóa sổ phòng thí nghiệm tàn bạo, họ cùng nhau rời khỏi vùng đất đó trong ánh bình minh. Những vết sẹo từ các trận chiến trước đó không bao giờ phai mờ, nhưng chính sự gắn kết trên Đảo Tử Thần đã giúp họ tìm thấy một chút bình yên giữa thế giới đầy rẫy bất ổn. Cuộc chiến vẫn còn đó, ngoài kia vẫn còn những kẻ nuôi mộng bá quyền, nhưng giờ đây, những người hùng của chúng ta đã hiểu rằng: chừng nào họ còn kề vai sát cánh, thì dù cho đó là địa ngục, họ vẫn sẽ tìm thấy con đường trở về. 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### Lời kết
-_Kể từ lần đầu ra mắt vào năm 1996, Resident Evil đã vươn lên trở thành một hiện tượng toàn cầu và biểu tượng của dòng game kinh dị sinh tồn. Không chỉ giới hạn trong thế giới trò chơi, thương hiệu này còn chinh phục màn ảnh rộng, với bộ phim chuyển thể Resident Evil (2002) mở ra một kỷ nguyên mới cho thể loại kinh dị, mang đến những trải nghiệm điện ảnh độc đáo. Suốt hơn hai thập kỷ, các phần phim tiếp nối không ngừng ra mắt, luôn nằm trong danh sách được mong đợi nhất và góp phần khẳng định Resident Evil là một huyền thoại trong thế giới game lẫn điện ảnh, một biểu tượng của sự kinh dị và sinh tồn không ngừng._
+### 12. Resident Evil (2026)
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/mNd1gb19A-c" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+Không Alice, không những người hùng quen thuộc từ trò chơi, Resident Evil (2026) của đạo diễn Zach Cregger kể lại thảm họa Raccoon City qua đôi mắt của một người hoàn toàn bình thường.
+
+Bryan, một nhân viên giao hàng y tế, nhận chuyến hàng phút chót đến Bệnh viện Đa khoa Raccoon City giữa vùng núi Colorado. Trên đường đi, trong lúc cãi nhau qua điện thoại với bạn gái Michelle về việc cô mang thai, anh đâm phải một người phụ nữ lao ra giữa đường. Chỉ ít phút sau, viên cảnh sát đến giúp đã chết, còn "nạn nhân" quay sang tấn công anh.
+
+Chạy trốn đến một nông trại, Bryan đối mặt với chó đột biến và cặp vợ chồng nhiễm bệnh. Khi bị bắn hạ, cơ thể họ không chết mà mọc xúc tu, hòa vào nhau thành một khối thịt sống không ngừng nuốt thêm nạn nhân. Trong đường hầm tối, anh bị một bé gái nhiễm bệnh cắn. Hai đặc vụ Umbrella là Paul và Maxine cứu anh và hé lộ sự thật: gói hàng anh mang theo là chất ổn định, mảnh ghép cuối cùng để điều chế thuốc giải cho đại dịch do chính tập đoàn này gây ra.
+
+Paul và Maxine lần lượt bỏ mạng, để lại Bryan một mình băng qua cống ngầm đầy chuột đột biến và những hành lang bệnh viện kinh hoàng. Vết cắn ngày một nặng, anh ghi lại lời từ biệt đẫm nước mắt gửi Michelle rồi tiếp tục tiến lên, dùng viên đạn cuối cùng để cắt đuôi con quái vật khổng lồ bám theo mình.
+
+Anh đã giao được gói hàng. Nhưng ngay khi các nhà khoa học bắt tay điều chế, cơ thể Bryan không còn cầm cự nổi. Trong lúc anh tuyệt vọng van xin thuốc giải, những xúc tu trồi ra từ chính người anh tàn sát từng người trong phòng thí nghiệm, và lọ thuốc cứu cả thành phố rơi khỏi sân thượng. Khi trực thăng của Vệ binh Quốc gia kéo đến, Bryan đã không còn là người.
+
+_Doanh thu phòng vé toàn cầu: 426,2 triệu USD, cao nhất trong các phim Resident Evil._
+
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
+
+### Chọn phim nào
+Sáu phim của Alice nên xem theo thứ tự. Người chơi game thường hợp với nhánh hoạt hình hơn. Còn nếu chỉ muốn một phim kinh dị xem độc lập thì chọn bản 2026, không cần biết gì trước đó.

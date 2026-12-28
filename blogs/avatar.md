@@ -1,15 +1,16 @@
 ---
 layout: page
 title: Avatar
-subtitle: Hành trình bất tử trên Pandora
+subtitle: Tóm tắt ba phim đã chiếu
 ---
-_**Avatar**, ra mắt năm 2009 dưới tay đạo diễn James Cameron, đã mở ra một kỷ nguyên mới cho điện ảnh với thế giới Pandora rộng lớn, giàu cảm xúc và kỹ xảo 3D đổi game. Phần tiếp theo, The Way of Water (2022), đưa khán giả thám hiểm đại dương sâu thẳm và gia đình Sully – một câu chuyện về tình thân ngập nước và sinh tồn. Cả hai đều là những phim ăn khách nhất lịch sử, đồng doanh thu gần 6 tỷ USD toàn cầu._
+
+James Cameron làm Avatar năm 2009, rồi mất 13 năm mới ra phần hai. Phần ba, Fire and Ash, chiếu cuối năm 2025. Ba phim kể liền một mạch về gia đình Jake Sully nên cần xem đúng thứ tự.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🐉 1. Avatar (2009)
-* _IMDb: ⭐ 7.9/10_
-* _Doanh thu phòng vé: 💰 ~2,92 tỷ USD (cao nhất mọi thời đại)_
+### 1. Avatar (2009)
+* _IMDb: 7.9/10_
+* _Doanh thu phòng vé: ~2,92 tỷ USD (cao nhất mọi thời đại)_
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/5PSNL1qE6VY?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=vi&autohide=2&wmode=transparent" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
@@ -29,10 +30,10 @@ _Chiến tranh kết thúc, loài người tham lam bị trục xuất về hàn
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🌊 2. Avatar: The Way of Water (2022)
-* _IMDb: ⭐ 7.6/10_
+### 2. Avatar: The Way of Water (2022)
+* _IMDb: 7.6/10_
 
-* _Doanh thu phòng vé: 💰 ~2,32 tỷ USD (top 3 mọi thời đại)_
+* _Doanh thu phòng vé: ~2,32 tỷ USD (top 4 mọi thời đại)_
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/o5F8MOz_IDw?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=vi&autohide=2&wmode=transparent" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
@@ -48,22 +49,28 @@ _Dù Quaritch được Spider âm thầm cứu mạng vào phút chót, cậu b�
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🔥 3. Avatar: Fire and Ash
+### 3. Avatar: Fire and Ash (2025)
+* _Doanh thu phòng vé: ~1,49 tỷ USD_
+
+* _Giải thưởng: Oscar cho Kỹ xảo hình ảnh xuất sắc nhất_
+
 ![anh](/assets/img/avatar-3.jpg)
 
-_Sau nỗi đau mất đi người con cả Neteyam tại vùng biển Metkayina, gia đình Jake Sully một lần nữa phải đối mặt với thực tế tàn khốc: chạy trốn không phải là cách để bảo vệ những người họ yêu thương. Dự kiến ra mắt vào năm 2025, phần ba của sử thi mang tên Avatar: Fire and Ash (Lửa và Tro tàn) sẽ đẩy Jake, Neytiri và các con vào một chương mới đen tối, khốc liệt hơn bao giờ hết, nơi ranh giới giữa thiện và ác không còn đơn giản là giữa "Người Trời" và người bản địa._
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/nb_fFj_0rq8" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-_Nỗi căm hận từ cái chết của Neteyam đã để lại một vết thương lòng sâu sắc, khiến Neytiri dần rơi vào bóng tối của sự thù hận, trong khi Jake phải chật vật giữ cho gia đình và các liên minh không bị rạn nứt. Đúng lúc này, họ chạm trán với một thế lực mới đầy đáng sợ trên Pandora: Tộc người Tro tàn (Ash People). Không giống như người rừng Omaticaya ôn hòa hay người biển Metkayina bao dung, bộ tộc Na'vi vùng núi lửa này có làn da xám xịt như tro tàn, mang trong mình sự giận dữ, tàn bạo và tôn thờ sức mạnh hủy diệt của lửa. Được dẫn dắt bởi thủ lĩnh Varang đầy uy quyền và cực đoan, tộc Tro tàn không nhìn nhận Jake Sully như một anh hùng, mà coi anh là kẻ ngoại lai mang đến tai ương và chiến tranh cho hành tinh này._
+_Không lâu sau cái chết của người con cả Neteyam, gia đình Sully chìm trong tang tóc giữa bộ tộc Metkayina. Nỗi đau đẩy Neytiri vào lòng căm hận loài người ngày một sâu, và cậu bé Spider bỗng trở thành cái gai trong mắt cô. Khi chiếc mặt nạ dưỡng khí của Spider suýt cạn năng lượng giữa đêm, Jake và Neytiri quyết định đưa cậu về sống cùng các nhà khoa học để giữ an toàn. Cả gia đình lên đường cùng một đoàn thuyền buôn bay lượn trên bầu trời Pandora._
 
-_Sự trỗi dậy của tộc Tro tàn tạo nên một thế cờ chính trị vô cùng phức tạp. Nhận chìm trong lòng hận thù với nhân loại, bộ tộc này sẵn sàng đơn phương phát động những cuộc thảm sát tàn khốc, đẩy Pandora vào một cuộc nội chiến đẫm máu giữa chính người Na'vi với nhau. Đáng sợ hơn, Đại tá Miles Quaritch — kẻ vừa thoát chết dưới đáy biển sâu — đã tìm đến vùng đất lửa. Lợi dụng sự cực đoan của tộc Tro tàn, Quaritch thiết lập một liên minh quỷ quyệt, mượn sức mạnh hung hãn của họ kết hợp với công nghệ tối tân của tập đoàn RDA nhằm mục đích tận diệt gia đình Sully và những bộ tộc chống đối._
+_Giữa đường, họ bị tộc Mangkwan, hay còn gọi là Tộc Tro Tàn, tập kích. Dưới sự dẫn dắt của nữ thủ lĩnh Varang tàn bạo, những người Na'vi này cướp bóc, phóng hỏa và khiến gia đình Sully ly tán. Giữa rừng sâu, Spider ngã gục vì hết dưỡng khí. Trong tuyệt vọng, Kiri kết nối với thiên nhiên và truyền vào cơ thể cậu những sợi nấm kỳ diệu, giúp Spider trở thành con người đầu tiên có thể hít thở bầu không khí Pandora. Phép màu ấy cũng là một mối họa: nếu loài người sao chép được nó, họ sẽ chiếm lấy hành tinh này mãi mãi._
 
-_Giữa bão lửa chiến tranh, thế hệ trẻ nhà Sully buộc phải tự trưởng thành trong máu và nước mắt. Cậu em thứ Lo'ak giờ đây phải gánh vác kỳ vọng của người anh quá cố, học cách kiềm chế sự bốc đồng để trở thành một chiến binh thực thụ bên cạnh chú cá voi Payakan. Trong khi đó, Spider phải đối mặt với sự giằng xé nội tâm dữ dội sau khi bí mật cứu mạng cha ruột của mình, khiến mối quan hệ giữa cậu và gia đình nuôi Sully đứng bên bờ vực đổ vỡ. Đáng chú ý nhất là Kiri, cô bé ngày càng nhận thức rõ hơn về sức mạnh tâm linh thao túng thiên nhiên dị thường của mình. Giữa một hành tinh đang bị băm vằn bởi lửa và tro tàn, Kiri chính là chiếc chìa khóa tối quan trọng, nỗ lực kết nối với nữ thần Eywa để tìm lại sự cân bằng vốn có._
+_Nhìn thấy cơ hội, Đại tá Quaritch dâng súng và súng phun lửa cho tộc Mangkwan, lập nên một liên minh quỷ quyệt với Varang. Hắn kéo quân đến làng Metkayina, buộc Jake phải tự nộp mình để tránh cảnh đổ máu. Trong khi Jake chờ ngày hành quyết và Spider bị đem ra làm vật thí nghiệm, Neytiri một mình đột nhập căn cứ RDA để giải cứu cả hai. Sau cuộc đào thoát, Jake đứng trước lựa chọn đau đớn nhất đời mình: giết Spider để bảo vệ Pandora. Nhưng anh không thể xuống tay, và ôm chầm lấy cậu như một người cha._
 
-_Cuộc đối đầu cuối cùng không còn giới hạn ở những mũi tên thô sơ chống lại súng đạn, mà là một trận chiến tổng lực quét qua cả bầu trời, mặt đất và những dòng nham thạch nóng chảy. Jake Sully và Neytiri phải dốc toàn lực để bảo toàn mạng sống cho các con, đồng thời tìm cách thức tỉnh những người Na'vi đang bị che mờ mắt bởi hận thù. Giữa đống đổ nát và khói bụi của tro tàn, gia đình Sully nhận ra rằng: ngọn lửa có thể thiêu rụi mọi thứ, nhưng từ trong đống tro tàn đó, một sự sống mới, một sự đoàn kết thực sự của toàn thể Pandora mới có cơ hội được tái sinh._
+_Đứng trước cuộc thảm sát Tulkun sắp diễn ra, Lo'ak đưa Payakan cùng một con Tulkun mang đầy thương tích khác đến trước hội đồng, thuyết phục loài vật vốn yêu chuộng hòa bình này đứng lên chiến đấu. Jake một lần nữa cưỡi Toruk, tập hợp các bộ tộc Na'vi cho trận quyết chiến. Khi Quaritch và tộc Mangkwan xuất hiện, cục diện đảo chiều. Ronal, nữ tộc trưởng Metkayina, trọng thương và qua đời ngay khi vừa sinh con, còn Neytiri bị bắt sau khi đỡ đứa bé chào đời._
+
+_Đúng lúc tuyệt vọng nhất, Kiri, với sự giúp sức của Spider và Tuk, cuối cùng cũng chạm tới Eywa. Nữ thần đáp lời, muôn loài Pandora đồng loạt trỗi dậy đánh tan lực lượng RDA. Trên những tảng đá lơ lửng giữa luồng từ trường dữ dội, Jake và Quaritch lao vào nhau, nhưng rồi buộc phải hợp sức để cứu Spider khỏi rơi xuống vực. Khi gia đình Sully đến nơi, Quaritch lặng lẽ gieo mình khỏi tảng đá._
+
+_Sau trận chiến, bên những cây linh hồn dưới đáy biển, Spider được gặp lại những người Na'vi đã khuất, được Kiri giới thiệu với mẹ mình là Grace, và chính thức được đón nhận làm một người con của Pandora._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🎬 Kết
-_**Avatar** không chỉ đơn thuần là một tác phẩm điện ảnh, mà là một hiện tượng văn hóa, một chuẩn mực mới về cách kể chuyện và công nghệ hình ảnh. James Cameron đã kiến tạo nên một Pandora sống động đến từng chi tiết, nơi mỗi cảnh quan, mỗi sinh vật đều mang một vẻ đẹp kỳ ảo và ý nghĩa sâu sắc. Câu chuyện về cuộc chiến giữa lòng tham của con người và sự hài hòa của thiên nhiên không chỉ là một thông điệp mạnh mẽ về môi trường mà còn là lời nhắc nhở về giá trị của sự kết nối, tình yêu thương và sự hy sinh. Với mỗi phần phim._
-
-_**Avatar** tiếp tục mở rộng biên giới của trí tưởng tượng, mời gọi khán giả đắm chìm vào một thế giới mà họ không chỉ muốn xem, mà còn muốn sống trong đó, chiến đấu vì nó. Đây thực sự là một series xứng đáng được trải nghiệm trên màn ảnh rộng, một kiệt tác điện ảnh trường tồn và có sức ảnh hưởng sâu rộng._
+### Xem tiếp gì
+Avatar 4 và Avatar 5 dự kiến ra rạp năm 2029 và 2031. Trong lúc chờ, nếu lâu rồi chưa xem lại thì nên xem The Way of Water trước Fire and Ash, vì phần ba bắt đầu ngay sau cái chết của Neteyam.

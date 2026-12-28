@@ -1,13 +1,16 @@
 ---
 layout: page
 title: Game of Thrones
-subtitle: 📢 Bạn chưa xem Game of Thrones? Đây là bản tóm tắt trọn bộ 8 mùa dành cho bạn
+subtitle: Tóm tắt trọn bộ 8 mùa
 ---
-_**“Game of Thrones”** là một loạt phim truyền hình giả tưởng nổi tiếng được đặt trong thế giới Westeros. Westeros là một lục địa phân chia thành nhiều vương quốc và đại gia tộc. Bộ phim tập trung vào cuộc chiến quyền lực giữa các gia tộc để kiểm soát ngai vàng – ngai vị vương quốc._
+
+Game of Thrones kể về các gia tộc ở lục địa Westeros tranh nhau Ngai Sắt, trong khi một mối nguy lớn hơn đang đến từ phía bắc Bức Tường. Phim dựa trên bộ tiểu thuyết A Song of Ice and Fire của George R. R. Martin, chiếu trên HBO từ 2011 đến 2019.
+
+Bài tóm tắt cả 8 mùa và có tiết lộ nội dung.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⚔️ Season 1 – Khởi đầu cuộc chơi quyền lực (2011) 
+### Season 1 – Khởi đầu cuộc chơi quyền lực (2011) 
 Bắt đầu từ vùng viễn Bắc lạnh lẽo, nơi những bóng ma trắng xóa (White Walkers) tưởng chừng chỉ có trong truyền thuyết bất ngờ trỗi dậy sát hại những người lính Tuần Đêm (Night's Watch), Mùa đầu tiên mở ra thế giới Westeros với những cuộc đấu đá quyền lực và âm mưu chính trị khốc liệt, giới thiệu các gia tộc chính và những mối quan hệ phức tạp giữa họ.
 
 ![anh](/assets/img/game-of-thrones-season-1.jpg)
@@ -22,13 +25,13 @@ Căng thẳng bùng nổ khi Vua Robert tử nạn trong một chuyến đi săn
 
 Khi tro tàn tan đi, Daenerys Targaryen bước ra từ ngọn lửa, hoàn toàn nguyên vẹn và trên vai là ba chú rồng con vừa mới nở — sinh vật huyền thoại lần đầu tiên xuất hiện trở lại sau hàng trăm năm. Tiếng rồng gầm xé toạc màn đêm như một lời tuyên bố rằng một thế lực mới đã trỗi dậy, sẵn sàng thiêu rụi mọi âm mưu để giành lại ngai vàng, trong khi ở phương Bắc, quân đội của Robb Stark hô vang khẩu hiệu "Vua của phương Bắc", chính thức đưa Westeros vào một kỷ nguyên đầy máu và lửa.
 
-_⭐ IMDb 9.1/10_
+_IMDb 9.1/10_
 
 _**Emmy:** 2 chiến thắng (Tyrion – Peter Dinklage & Main Title Design) từ 13 đề cử, trong đó có Outstanding Drama Series_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 👑 Season 2 – Cuộc chiến Ngũ vương (2012) 
+### Season 2 – Cuộc chiến Ngũ vương (2012) 
 Sau cái chết của Robert Baratheon và Eddard Stark, Westeros rơi vào hỗn loạn khi năm người cùng tự xưng vương: Joffrey Baratheon (Lannister) ngồi trên Ngai Sắt; Stannis Baratheon, em trai của Robert, tuyên bố mình là người thừa kế hợp pháp; Renly Baratheon, em trai út, cũng tự xưng vương với sự ủng hộ của gia tộc Tyrell; Robb Stark, "Vua Phương Bắc", nổi dậy để trả thù cho cha mình; và Balon Greyjoy, lãnh chúa của quần đảo Sắt, tuyên bố độc lập._
 
 ![anh](/assets/img/game-of-thrones-season-2.jpg)
@@ -45,13 +48,13 @@ Bước ngoặt đầu tiên nổ ra khi Robb Stark cử người bạn từ thu
 
 Trong bóng tối toàn diện khi Ramsay Snow — đứa con hoang của Roose Bolton — dẫn quân đến tái chiếm Winterfell, lật lọng thảm sát toàn bộ quân Sắt và thiêu rụi thành trì cổ kính, buộc Bran và Rickon phải dấn thân vào cuộc hành trình trốn chạy lên viễn Bắc. Tại King's Landing, Tywin Lannister tiếp quản vị trí Bàn tay của Vua, đẩy Tyrion mang vết sẹo lớn ra rìa quyền lực, trong khi Joffrey hủy hôn với Sansa Stark để đính hôn với Margaery Tyrell. Phía sau Bức Tường Thành, Jon Snow buộc phải ra tay giết chết người chỉ huy của mình theo kế hoạch ngầm để thâm nhập vào hàng ngũ tộc Man Tộc. Khung cảnh cuối cùng lấy đi hơi thở của khán giả khi ba hồi tù và của Đội Tuần Đêm rú vang giữa trận bão tuyết mịt mù, báo hiệu sự xuất hiện của hàng vạn thây ma mục rữa cùng các thủ lĩnh Bóng Ma Trắng cưỡi ngựa xương, mắt rực lên ánh xanh ma mị đang rầm rộ hành quân xuống phương Nam, chính thức tuyên cáo rằng mùa đông đã thực sự tới.
 
-_⭐ IMDb 8.9/10_
+_IMDb 8.9/10_
 
 _**Emmy:** Không tóm lược cụ thể từng mùa, nhưng tổng Emmy cao ngất trời. Mùa 2 đặc biệt được chú ý với đề cử Đạo diễn xuất sắc và Kịch bản xuất sắc cho tập "Blackwater", cho thấy sự công nhận về chất lượng sản xuất và câu chuyện._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 💔 Season 3 – Hôn lễ Đỏ và máu nhuộm Westeros (2013) 
+### Season 3 – Hôn lễ Đỏ và máu nhuộm Westeros (2013) 
 _Mùa phim gây chấn động với “Red Wedding” – đám cưới đẫm máu ám ảnh khán giả, một sự kiện tàn khốc đã thay đổi hoàn toàn cục diện chính trị của Westeros và khẳng định sự tàn nhẫn của cuộc chiến giành Ngai Sắt._
 
 ![anh](/assets/img/game-of-thrones-season-3.jpg)
@@ -66,11 +69,11 @@ Trái ngược với sự trỗi dậy rực rỡ của Daenerys, phương Bắc
 
 Mẹ anh, Catelyn Stark, gào thét tuyệt vọng trong bất lực trước khi bị cắt cổ họng, máu nhuộm đỏ cả sàn đại sảnh. Toàn bộ quân đội phương Bắc bên ngoài thành bị thảm sát không còn một manh giáp. Đau đớn hơn cả, cô bé Arya Stark cùng Chó Săn vừa đặt chân đến cổng thành thì chứng kiến cảnh tượng kinh hoàng khi quân Frey bêu đầu Robb Stark gắn lên xác con sói tuyết Grey Wind diễu hành trong tiếng cười man rợ, buộc Chó Săn phải đánh ngất Arya để kéo cô trốn chạy vào màn đêm hoang vu. Mùa phim khép lại với bầu không khí tang tóc bao trùm toàn bộ phương Bắc khi Gia tộc Stark hoàn toàn sụp đổ, Roose Bolton tiếp quản Winterfell, Tywin Lannister ngạo nghễ tuyên bố chiến thắng từ Ngai Sắt, trong khi ở viễn Bắc, cậu bé Bran Stark cùng Hodor vượt qua Bức Tường Thành để đi tìm Quạ Ba Mắt, và ở thế giới bên kia, Mẹ Rồng Daenerys được hàng vạn cánh tay nô lệ nâng niu dưới bầu trời tự do rực nắng, mở ra một thời đại hỗn mang mới khi vương triều Stark đã chính thức lùi vào tro tàn của lịch sử.
 
-_⭐ IMDb 9.0/10_
+_IMDb 9.0/10_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ☠️ Season 4 – Cái chết của Vua Joffrey và sự trả giá (2014) 
+### Season 4 – Cái chết của Vua Joffrey và sự trả giá (2014) 
 Sau thảm kịch Đám Cưới Đỏ, vương triều Lannister tưởng chừng đã hoàn toàn làm chủ Westeros, nhưng những kẻ gieo rắc nợ máu sẽ phải trả giá bằng những cách thảm khốc nhất. Đây là mùa phim của sự trừng phạt, những cuộc đối đầu đỉnh cao và sự sụp đổ của những tượng đài quyền lực dường như không thể lay chuyển.
 
 ![anh](/assets/img/game-of-thrones-season-4.webp)
@@ -85,13 +88,13 @@ Tại vùng thung lũng Arryn, Sansa Stark dưới sự bảo trợ của "Ngón
 
 Ở phương Đông, Daenerys Targaryen chính thức tiếp quản thành phố Meereen và bắt đầu học cách trị vì như một Nữ vương. Tuy nhiên, cô phải đối mặt với thực tế nghiệt ngã khi những đứa con rồng của mình ngày càng lớn và trở nên hung dữ, giết hại những người dân vô tội. Với trái tim tan nát, Daenerys buộc phải xích hai đứa con Viserion và Rhaegal xuống hầm tối, trong khi đứa con lớn nhất Drogon đã bay mất tích. Cô cũng phát hiện ra sự phản bội năm xưa của người cố vấn trung thành Jorah Mormont và quyết định trục xuất anh vĩnh viễn khỏi hàng ngũ của mình. Mùa phim khép lại với hình ảnh những người anh em nhà Stark tản mác khắp mọi ngả đường thế giới, trong khi những tàn dư của quá khứ sụp đổ và một mùa đông chết chóc đang ngày càng tiến gần hơn đến lục địa Westeros đang kiệt quệ vì nội chiến.
 
-_⭐ IMDb 9.3/10_
+_IMDb 9.3/10_
 
 _**Emmy:** Tổng Emmy tăng mạnh; "Battle of the Bastards" mùa sau thắng tới 6 Emmy cho một tập phim_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🕯️ Season 5 – Đêm dài của sự phản bội (2015) 
+### Season 5 – Đêm dài của sự phản bội (2015) 
 Sự sụp đổ của Tywin Lannister đã để lại một khoảng trống quyền lực mênh mông, đẩy Lục địa Westeros vào những chuỗi ngày đen tối, hỗn loạn và bế tắc cùng cực. Đây là mùa phim mà các thế lực cũ bắt đầu suy tàn từ bên trong, trong khi những cuồng giáo hắc ám và các mối đe dọa từ thế giới siêu nhiên trỗi dậy mạnh mẽ hơn bao giờ hết.
 
 ![anh](/assets/img/game-of-thrones-season-5.jpg)
@@ -110,13 +113,13 @@ Trở về Castle Black, lòng nhân từ của Jon bị xem là sự phản b�
 
 Trong khi đó, tại Braavos, Arya Stark trải qua khóa huấn luyện khắc nghiệt tại Nhà Hắc Bạch để trở thành "Không Ai Cả", nhưng vì tự ý dùng chiếc mặt nạ để sát hại kẻ thù trong danh sách của mình là Meryn Trant, cô đã bị vị thầy bí ẩn trừng phạt bằng cách khiến đôi mắt cô hoàn toàn mù lòa, khép lại một mùa phim ngập tràn đau thương, ly tán và tuyệt vọng trên khắp hai lục địa.
 
-_⭐ IMDb 8.9/10_
+_IMDb 8.9/10_
 
 _**Emmy:** 2015 là năm chiến thắng rực rỡ – 12 Emmy một mùa, là kỷ lục_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🔥 Season 6 – Tái sinh và trả thù (2016) 
+### Season 6 – Tái sinh và trả thù (2016) 
 _Mùa phim đỉnh cao với sự trở lại đầy kịch tính của Jon Snow và những trận chiến hoành tráng, thay đổi hoàn toàn cục diện quyền lực ở Westeros._
 
 ![anh](/assets/img/game-of-thrones-season-6.webp)
@@ -133,13 +136,13 @@ Song song với niềm vui ở phương Bắc, một thảm kịch kinh hoàng k
 
 Tại Winterfell, thông qua ảo ảnh quá khứ của cậu bé Bran Stark (lúc này đã trở thành Quạ Ba Mắt sau khi Hodor hy sinh thân mình chặn cửa thây ma), sự thật chấn động về thân thế của Jon Snow được hé lộ — anh không phải con hoang của Ned Stark, mà là con trai của Rhaegar Targaryen và Lyanna Stark, người mang trong mình dòng máu của cả Băng và Lửa. Tại Hồng Thành, Cersei Lannister bước lên Ngai Sắt, tự xưng là Nữ vương với trái tim hoàn toàn băng giá. Và ở cảnh quay cuối cùng, một hình ảnh sử thi vĩ đại mở ra trên biển lớn khi Daenerys Targaryen dẫn đầu hạm đội hàng ngàn chiến binh, cùng ba con rồng khổng lồ rống ga xé toạc bầu trời, rầm rộ căng buồm vượt đại dương tiến về Westeros, sẵn sàng thiêu rụi mọi kẻ thù để giành lại ngai vàng của cha ông.
 
-_⭐ IMDb 9.1/10_
+_IMDb 9.1/10_
 
 _**Emmy:** tiếp tục thắng lớn, củng cố vị thế series thành công nhất Emmy_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🧟‍♂️ Season 7 – Bóng Trắng tiến đến (2017) 
+### Season 7 – Bóng Trắng tiến đến (2017) 
 _Nguy cơ từ Bóng Trắng (White Walkers) và Night King trở nên rõ ràng hơn bao giờ hết, khi mùa đông thực sự đến và các mối đe dọa siêu nhiên ngày càng gia tăng, buộc các phe phái thù địch phải xem xét lại ưu tiên của mình._
 
 ![anh](/assets/img/game-of-thrones-season-7.webp)
@@ -154,11 +157,11 @@ Trận chạm trán tại hố rồng King's Landing ở tập cuối diễn ra 
 
 Trên con thuyền tiến về phương Bắc, Jon Snow và Daenerys chính thức buông bỏ mọi khoảng cách để lao vào nhau trong một đêm tình nồng cháy, Khung cảnh cuối cùng lấy đi hơi thở của hàng triệu khán giả khi Dạ Vương cưỡi trên lưng con rồng thây ma Viserion áp sát Castle Black, con quái thú há mồm phun ra những luồng lửa xanh hắc ám với nhiệt lượng kinh hoàng, san phẳng hoàn toàn một đoạn Bức Tường Thành kiên cố bằng băng vốn sừng sững suốt hàng ngàn năm, mở toang cánh cửa để hàng vạn thây ma rầm rộ tràn xuống phương Nam, chính thức mở màn cho ngày tận thế của toàn bộ nhân loại.
 
-_⭐ IMDb 9.2/10_
+_IMDb 9.2/10_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🐉 Season 8 – Kết thúc tranh cãi (2019) 
+### Season 8 – Kết thúc tranh cãi (2019) 
 _Hồi kết gây tranh cãi cho loạt phim đình đám, nơi những kỳ vọng của người hâm mộ bị thử thách và các số phận của các nhân vật chính được định đoạt một cách bất ngờ._
 
 ![anh](/assets/img/game-of-thrones-season-8.jpg)
@@ -181,11 +184,13 @@ Mùa phim và toàn bộ hành trình 8 năm khép lại bằng một trật t�
 
 - Jon Snow, vì tội giết vua, bị đày trở lại Đội Tuần Đêm. Anh dẫn dắt Man Tộc vượt qua Bức Tường Thành, trở về với vùng đất tự do vốn thuộc về anh, chính thức khép lại một thiên sử thi về Băng và Lửa trong sự trầm mặc của lịch sử.
 
-_⭐ IMDb 6.3/10_
+_IMDb 6.3/10_
 
 _**Emmy:** Mùa cuối thắng 12 Emmy – kỷ lục cho một mùa phim kịch bản_
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🎭 Kết luận
-_Game of Thrones là một bức tranh đầy máu và nước mắt, một sử thi giả tưởng vĩ đại đã định hình lại thể loại truyền hình và thu hút hàng triệu khán giả trên toàn cầu. Đây là nơi không có anh hùng hoàn hảo, chỉ có kẻ sống sót, nơi lòng trung thành bị thử thách, quyền lực bị tha hóa, và đạo đức bị đẩy đến giới hạn. Dù mùa cuối cùng gây ra nhiều tranh cãi và khiến một bộ phận fan thất vọng vì cách giải quyết cốt truyện và số phận nhân vật, nhưng không thể phủ nhận rằng hành trình 8 mùa của nó vẫn là một tượng đài không thể thay thế trong lịch sử truyền hình, để lại dấu ấn sâu sắc về nghệ thuật kể chuyện, xây dựng thế giới và diễn xuất đỉnh cao._
+### Sau khi xem xong
+Mùa 8 gây tranh cãi nhiều nhất, điểm IMDb cũng thấp hẳn so với các mùa trước, nhiều người chê phần kết đi quá nhanh.
+
+Nếu còn muốn ở lại Westeros, bạn có thể xem House of the Dragon, kể về nội chiến trong nhà Targaryen gần hai thế kỷ trước thời Daenerys.

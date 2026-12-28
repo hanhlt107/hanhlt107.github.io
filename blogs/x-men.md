@@ -1,11 +1,12 @@
 ---
 layout: page
 title: X-Men
-subtitle: Dị nhân và cuộc chiến giữa định mệnh
+subtitle: Tóm tắt 14 phim từ First Class đến Deadpool & Wolverine
 ---
-_Trong một thế giới phức tạp và đầy rẫy định kiến, nơi con người và dị nhân – những cá nhân sinh ra với sức mạnh phi thường do đột biến gen – cùng tồn tại, những cá thể đặc biệt này luôn bị kẹt giữa nỗi sợ hãi, sự kỳ thị của xã hội và khát vọng cháy bỏng được thừa nhận, được sống một cách bình đẳng. Chính trong bối cảnh đó, nhóm X-Men đã ra đời – không chỉ là một nhóm siêu anh hùng biểu tượng của Marvel, mà còn là nền tảng cho sự phát triển của cả dòng phim siêu anh hùng hiện đại, mang đến những câu chuyện sâu sắc và ý nghĩa._
 
-_Từ những ngày đầu tiên, X-Men không chỉ đơn thuần là câu chuyện về người tốt chống lại kẻ xấu. Đây còn là một ẩn dụ sâu sắc về sự khác biệt, về nỗi đau của những kẻ bị xã hội ruồng bỏ vì bản chất của mình, và hành trình không ngừng nghỉ để tìm kiếm bản ngã, vị trí trong thế giới của mỗi dị nhân. Loạt phim đã khai thác các chủ đề về phân biệt chủng tộc, kỳ thị xã hội và đấu tranh cho quyền bình đẳng, khiến nó trở nên vượt thời gian và có sức ảnh hưởng mạnh mẽ đến văn hóa đại chúng._
+Loạt phim X-Men của hãng Fox bắt đầu từ năm 2000, xoay quanh những người sinh ra với đột biến gen và cuộc tranh cãi kéo dài giữa Giáo sư X, người muốn chung sống với loài người, và Magneto, người không tin vào điều đó.
+
+Các phim không ra theo trình tự câu chuyện, và Days of Future Past còn viết lại dòng thời gian. Bài này xếp nhóm phim thời trẻ của Giáo sư X và Magneto lên trước.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -263,7 +264,5 @@ Sau khi thế giới được cứu và TVA nhận ra âm mưu của Paradox, Wa
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⚔️ Kết luận
-_Loạt phim X-Men, kéo dài hơn hai thập kỷ, không chỉ là một series siêu anh hùng đơn thuần mà còn là một câu chuyện sâu sắc về sự khác biệt, chấp nhận và đấu tranh cho quyền bình đẳng. Từ những ngày đầu giới thiệu các dị nhân với thế giới điện ảnh, qua những phần phim khám phá nguồn gốc phức tạp của các nhân vật như Wolverine và những cuộc xung đột tư tưởng giữa Giáo sư X và Magneto, cho đến những tác phẩm đột phá như "Days of Future Past" và "Logan", X-Men đã luôn vượt ra ngoài khuôn khổ của một bộ phim giải trí._
-
-_Bộ phim đã trở thành một biểu tượng văn hóa, một ẩn dụ mạnh mẽ cho các vấn đề xã hội như phân biệt chủng tộc, kỳ thị giới tính và định kiến xã hội. Mỗi dị nhân, với sức mạnh độc đáo của mình, đại diện cho một nhóm thiểu số bị hiểu lầm và sợ hãi, mang đến cho khán giả một thông điệp nhân văn sâu sắc về lòng khoan dung, sự đa dạng và tầm quan trọng của việc bảo vệ những người yếu thế. Dù có những thăng trầm về chất lượng và sự phức tạp trong dòng thời gian, X-Men vẫn để lại một di sản điện ảnh đồ sộ, mở đường cho thể loại siêu anh hùng phát triển mạnh mẽ và chứng minh rằng những câu chuyện về người hùng có thể vừa hoành tráng, vừa mang ý nghĩa sâu sắc và chạm đến trái tim người xem._
+### Xem tiếp gì
+Sau khi Disney mua lại Fox, X-Men chuyển về Marvel Studios. Deadpool & Wolverine là phim nối hai bên, và nhiều dị nhân cũ đã trở lại trong Avengers: Doomsday (2026). Phần tóm tắt hai phim này có ở bài [Xem Phim Marvel]({% link blogs/mavel.md %}).

@@ -1,20 +1,19 @@
 ---
 layout: page
 title: The Maze Runner
-subtitle: Hành trình sinh tồn trong mê cung chết chóc
+subtitle: Tóm tắt bộ ba phim
 ---
-_Ra mắt lần đầu năm 2014, **The Maze Runner** nhanh chóng trở thành hiện tượng trong dòng phim chuyển thể từ tiểu thuyết tuổi teen (YA dystopia), sánh vai cùng The Hunger Games và Divergent. Đây là một series phim đã thu hút hàng triệu khán giả trẻ nhờ cốt truyện bí ẩn và đầy kịch tính._
 
-_Với bối cảnh u ám, những mê cung khổng lồ đầy quái vật Grievers, cùng câu chuyện về niềm tin, sự phản bội và cuộc chiến sinh tồn của những thanh thiếu niên bị giam cầm, series này đã để lại nhiều dấu ấn mạnh mẽ trong lòng khán giả trẻ. Phim đặt ra những câu hỏi về đạo đức, sự kiểm soát và ý nghĩa của tự do trong một thế giới đang bị hủy hoại._
+Thomas tỉnh dậy trong một chiếc thang máy, không nhớ gì ngoài tên mình. Trên mặt đất là một nhóm con trai sống giữa bốn bức tường khổng lồ, bên ngoài là mê cung thay đổi mỗi đêm.
 
-_Tổng cộng 3 phần phim, dựa trên bộ ba tiểu thuyết của James Dashner: **The Maze Runner (2014)**, **Maze Runner: The Scorch Trials (2015)**, và **Maze Runner: The Death Cure (2018)**. Mỗi phần phim đều mở rộng thế giới và làm sâu sắc thêm câu chuyện về những bí mật đen tối đằng sau tổ chức WCKD._
+Bộ ba phim chuyển thể từ tiểu thuyết của James Dashner, gồm The Maze Runner (2014), The Scorch Trials (2015) và The Death Cure (2018).
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🏃 1. The Maze Runner (2014)
-* _**IMDb:** ⭐ 6.8/10_
+### 1. The Maze Runner (2014)
+* _**IMDb:** 6.8/10_
 
-* _**Doanh thu phòng vé:** 💰 348 triệu USD toàn cầu_
+* _**Doanh thu phòng vé:** 348 triệu USD toàn cầu_
 
 <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/64-iSYVmMVY?wmode=opaque&feature=oembed" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
@@ -34,10 +33,10 @@ Sau trận chiến ác liệt cuối cùng với những con Griever, những ng
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🔥 2. Maze Runner: The Scorch Trials (2015)
-_**IMDb:** ⭐ 6.3/10_
+### 2. Maze Runner: The Scorch Trials (2015)
+_**IMDb:** 6.3/10_
 
-_**Doanh thu phòng vé:** 💰 312 triệu USD toàn cầu_
+_**Doanh thu phòng vé:** 312 triệu USD toàn cầu_
 
 ![anh](/assets/img/the-maze-runner-2.jpg)
 
@@ -53,10 +52,10 @@ Cuối cùng, nhóm của Thomas tìm được "Cánh tay phải" (The Right Arm
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 💉 3. Maze Runner: The Death Cure (2018)
-_**IMDb:** ⭐ 6.2/10_
+### 3. Maze Runner: The Death Cure (2018)
+_**IMDb:** 6.2/10_
 
-_**Doanh thu phòng vé:** 💰 288 triệu USD toàn cầu_
+_**Doanh thu phòng vé:** 288 triệu USD toàn cầu_
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/4-BTxXm8KSg?feature=oembed" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
@@ -76,13 +75,5 @@ Thomas, Minho và những người sống sót thoát được ra khỏi thành 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 📝 Kết luận 
-_The Maze Runner, dù không đạt được tầm ảnh hưởng toàn cầu như những người "tiền nhiệm" The Hunger Games hay Divergent, nhưng lại có sức hút riêng biệt và một vị trí vững chắc trong lòng những người hâm mộ thể loại YA dystopia nhờ những yếu tố độc đáo sau:_
-
-* _Bối cảnh mê cung và thế giới hậu tận thế độc đáo: Từ Mê Cung đầy bí ẩn và chết chóc đến Vùng Đất Cháy hoang tàn, series đã tạo ra một thế giới chân thực và đầy rẫy hiểm nguy, nơi mỗi ngóc ngách đều ẩn chứa bất ngờ và thử thách._
-
-* _Câu chuyện tuổi trẻ chống lại số phận, đan xen tình bạn – phản bội: Phim tập trung vào hành trình trưởng thành của Thomas và nhóm bạn, những người bị buộc phải đối mặt với những lựa chọn khó khăn, sự mất mát và những cú sốc về lòng tin, làm nổi bật sự kiên cường và tinh thần đoàn kết của tuổi trẻ._
-
-* _Nhiều cảnh hành động nghẹt thở, pha chút kinh dị và hồi hộp: Từ những cuộc rượt đuổi trong mê cung, những trận chiến khốc liệt với Cranks, đến các pha hành động căng thẳng trong Last City, bộ phim luôn giữ được sự kịch tính và hấp dẫn._
-
-_Dù khép lại chưa thực sự trọn vẹn và còn nhiều tranh cãi về kết thúc, bộ ba phim The Maze Runner vẫn để lại trong lòng fan YA một chuyến phiêu lưu đáng nhớ và đầy cảm xúc: từ mê cung, sa mạc cho tới thành phố cuối cùng, một hành trình khám phá bản thân và đấu tranh cho tự do._
+### Trước khi xem
+Mê cung chỉ có ở phần một. Hai phần sau chuyển sang chạy trốn và chống lại tổ chức WCKD, nên không khí khác hẳn. Phim cũng thay đổi nhiều so với sách, nhất là từ phần hai.

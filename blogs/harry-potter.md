@@ -1,13 +1,14 @@
 ---
 layout: page
 title:  Harry Potter
-subtitle: ⚡ Từ “cậu bé sống sót” đến biểu tượng văn hóa toàn cầu
+subtitle: Tóm tắt 8 phần phim
 ---
-_Trong suốt 10 năm (2001–2011), 8 phần phim **Harry Potter** đã chinh phục hàng tỷ khán giả, trở thành tượng đài điện ảnh thế giới. Hành trình của Harry không chỉ là cuộc chiến chống lại Chúa tể Hắc ám Voldemort, mà còn là câu chuyện trưởng thành, tình bạn và sự lựa chọn giữa ánh sáng và bóng tối._
+
+Tám phim Harry Potter ra rạp từ 2001 đến 2011, chuyển thể bảy cuốn sách của J. K. Rowling, trong đó cuốn cuối được chia làm hai phần. Bài đi theo đúng thứ tự phát hành, cũng là thứ tự từng năm học của Harry.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 📚 1. Harry Potter and the Philosopher’s Stone (2001)
+### 1. Harry Potter and the Philosopher’s Stone (2001)
 _Đây là bộ phim đầu tiên trong loạt phim Harry Potter, mang đến cho chúng ta cái nhìn tổng quát về ba nhân vật chính Harry (Daniel Radcliffe), Hermione Granger (Emma Watson) và Ron Weasley (Rupert Grint). Đây cũng là bước khám phá đầu tiên của khán giả vào thế giới phù thủy qua lăng kính Muggle (người bình thường không có phép thuật)_
 
 ![anh](/assets/img/harry-potter-1.jpg)
@@ -32,11 +33,11 @@ Trận chiến nổ ra, Quirrell định bóp cổ Harry nhưng bàn tay gã l�
 
 Bộ phim khép lại với bữa tiệc cuối năm rực rỡ, nơi nhà Gryffindor nhận được những điểm thưởng muộn màng nhờ sự dũng cảm của nhóm bạn và cả sự kiên định của Neville Longbottom, chính thức vượt qua nhà Slytherin để giành Cúp Nhà. Harry tạm biệt Hogwarts để trở về nhà Dursley trong kỳ nghỉ hè, nhưng lần này với một tâm thế hoàn toàn khác: cậu không còn là đứa trẻ gầm cầu thang tội nghiệp, mà là một phù thủy thực thụ đã tìm thấy ngôi nhà thực sự của mình.
 
-_⭐ Phim có điểm iMDb ~7.7/10, với doanh thu phòng vé toàn cầu 1.03 tỉ USD._
+_Phim có điểm iMDb ~7.7/10, với doanh thu phòng vé toàn cầu 1.03 tỉ USD._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🦉 2. Harry Potter and the Chamber of Secrets (2002)
+### 2. Harry Potter and the Chamber of Secrets (2002)
 _Harry Potter và căn phòng bí mật là bộ phim thứ hai được phát hành trong loạt phim. Đây cũng là năm học thứ hai của Harry tại trường Hogwarts. Harry khám phá ra sự thật về quá khứ của trường từ những con nhện khổng lồ và bóng ma Voldemort thời trẻ. Tác phẩm cũng mang đến cho chúng ta chân dung của giáo sư Gilderoy Lockhart (Kenneth Branagh) và yêu tinh Dobby._
 
 ![anh](/assets/img/harry-potter-2.jpg)
@@ -57,11 +58,11 @@ Dù chiến thắng, một chiếc răng nanh tẩm độc của Tử Xà đã c
 
 Bộ phim khép lại bằng một bầu không khí xúc động và ấm áp khi toàn bộ học sinh bị hóa đá được chữa khỏi. Thầy Dumbledore trở lại cương vị hiệu trưởng, trao tặng cúp khen thưởng cho Harry và Ron. Bằng một mưu mẹo thông minh, Harry lừa Lucius Malfoy tặng cho Dobby một chiếc tất giấu trong cuốn nhật ký, chính thức giải phóng gia tinh Dobby khỏi kiếp nô lệ. Khung cảnh cuối cùng lấy đi nước mắt và nụ cười của khán giả khi Hermione chạy ùa vào đại sảnh đường ôm chầm lấy bạn bè, và toàn trường đứng dậy vỗ tay vang dội hoan nghênh sự trở lại của bác Hagrid, khép lại một chương hồi đầy nghẹt thở nhưng tràn ngập ánh sáng của tình bạn và lòng kiên định.
 
-_⭐ Phim có điểm iMDb ~7.4/10, doanh thu khoảng 883 triệu USD toàn cầu._
+_Phim có điểm iMDb ~7.4/10, doanh thu khoảng 883 triệu USD toàn cầu._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🐀 3. Harry Potter and the Prisoner of Azkaban (2004)
+### 3. Harry Potter and the Prisoner of Azkaban (2004)
 _Harry Potter và tù nhân Azkaban là phần phim thứ ba trong loạt phim gốc và trùng với năm học thứ ba của Harry tại trường Hogwarts. Đây là bộ phim đầu tiên khán giả bắt đầu nhìn thấy mặt tối của thế giới phù thủy. Những nhân vật như tù nhân vượt ngục Sirius Black (Gary Oldman), Peter Pettigrew (Timothy Spall), giáo sư người sói dạy phòng chống nghệ thuật hắc ám mới Remus Lupin (David Thewlis) và những giám ngục hút linh hồn đáng sợ của Azkaban lần lượt xuất hiện._
 
 ![anh](/assets/img/harry-potter-3.jpg)
@@ -80,11 +81,11 @@ Sirius Black bị bắt và giam giữ trên tháp cao chờ hành quyết. Tron
 
 Bộ phim khép lại bằng một nốt nhạc tự do đầy cảm xúc. Harry và Hermione cưỡi Buckbeak bay lên tháp cao, giải thoát cho Sirius Black. Trước khi cưỡi Bằng mã bay vút vào bầu trời đêm tự do, Sirius ôm chặt Harry, dặn dò cậu rằng những người yêu thương chúng ta sẽ không bao giờ thực sự rời bỏ chúng ta, họ luôn sống trong trái tim này. Phần phim kết thúc với hình ảnh Harry nhận được món quà là cây chổi thần nhanh nhất thế giới Firebolt từ người cha đỡ đầu ẩn danh, cậu leo lên chổi và bay vút thẳng vào màn hình trong một tiếng cười sảng khoái, đánh dấu một cột mốc trưởng thành, sẵn sàng đối mặt với những giông bão tàn khốc hơn đang chờ đợi phía trước.
 
-_⭐ Phim có điểm iMDb ~7.9/10, với doanh thu khoảng 808 triệu USD toàn cầu._
+_Phim có điểm iMDb ~7.9/10, với doanh thu khoảng 808 triệu USD toàn cầu._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🏆 4. Harry Potter and the Goblet of Fire (2005)
+### 4. Harry Potter and the Goblet of Fire (2005)
 _Harry Potter và chiếc cốc lửa là bộ phim thứ tư trong loạt phim gốc và là năm học thứ tư đầy sóng gió của Harry tại trường Hogwarts, nơi thế giới phù thủy không còn gói gọn trong những bức tường lâu đài Hogwarts mà mở rộng ra toàn cầu với những cuộc tranh tài khốc liệt và sự trỗi dậy kinh hoàng của bóng tối._
 
 ![anh](/assets/img/harry-potter-4.webp)
@@ -113,11 +114,11 @@ Trong bầu không khí tang tóc, đau thương bao trùm toàn bộ Hogwarts k
 
 Trong buổi lễ tưởng niệm Cedric đẫm nước mắt, thầy Dumbledore dõng dạc tuyên bố trước toàn trường về sự trở lại của Voldemort, bất chấp sự bế tắc và chối bỏ của Bộ Pháp thuật. Harry tạm biệt những người bạn quốc tế, khép lại một mùa hè đầy bóng tối, sẵn sàng bước vào một chương mới khi cuộc chiến sinh tử chính thức bắt đầu.
 
-_⭐ Phim có điểm iMDb ~7.7/10, với doanh thu phòng vé khoảng 897 triệu USD toàn cầu._
+_Phim có điểm iMDb ~7.7/10, với doanh thu phòng vé khoảng 897 triệu USD toàn cầu._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🦅 5. Harry Potter and the Order of the Phoenix (2007)
+### 5. Harry Potter and the Order of the Phoenix (2007)
 _Harry Potter và Hội Phượng hoàng là phần thứ năm trong loạt Harry Potter và bối cảnh diễn ra năm 1995. Harry bắt đầu năm thứ năm ở trường Hogwarts và cậu cùng Hermione thành lập hội phượng hoàng._
 
 ![anh](/assets/img/harry-potter-5.jpg)
@@ -138,11 +139,11 @@ Tại đây, Chúa tể Voldemort bất ngờ xuất hiện, nhưng ngay lập t
 
 Bộ trưởng Fudge và các Thần Sáng ập vào đại sảnh đúng lúc Voldemort biến mất, buộc Bộ Pháp thuật phải thừa nhận sự thật trước toàn thế giới sau một năm dài lừa dối. Thầy Dumbledore trở lại cương vị Hiệu trưởng, mụ Umbridge bị trục xuất. Trên chuyến tàu trở về, Harry nhìn ra khung cảnh bao la, dù trái tim vẫn rỉ máu vì cái chết của cha đỡ đầu, cậu đã tìm lại được sự thanh thản khi biết rằng: dù Voldemort có quân đội đông đảo đến đâu, thứ gã không bao giờ có chính là tình bạn và tình yêu thương — vũ khí tối thượng sẽ giúp họ chiến thắng trong cuộc chiến tổng lực sắp tới.
 
-_⭐ Phim có điểm iMDb ~7.5/10, doanh thu khoảng 942 triệu USD toàn cầu._
+_Phim có điểm iMDb ~7.5/10, doanh thu khoảng 942 triệu USD toàn cầu._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🐍 6. Harry Potter and the Half-Blood Prince (2009)
+### 6. Harry Potter and the Half-Blood Prince (2009)
 _Harry Potter và hoàng tử lai là bộ phim thứ sáu được phát hành. Khi Harry bước vào năm thứ sáu tại trường phù thủy và phép thuật Hogwarts, cậu bắt đầu thực sự trưởng thành sau khi đối mặt với nhiều cái chết hơn. Đây là phần phim lột trần quá khứ của Chúa tể Hắc ám và chuẩn bị cho hồi kết toàn diện của cuộc chiến._
 
 ![anh](/assets/img/harry-potter-6.jpg)
@@ -165,11 +166,11 @@ Snape bước lên tầng tháp, đối mặt với vị Hiệu trưởng già n
 
 Toàn thể giáo sư và học sinh Hogwarts đứng quanh xác thầy Dumbledore, đồng loạt giơ cao những cây đũa thần thắp sáng bầu trời đêm đẩy lùi Dấu hiệu Hắc ám. Ngày hôm sau, Harry đau đớn phát hiện ra chiếc mề đay mà thầy Dumbledore đổi bằng mạng sống thực chất là đồ giả, được tráo bởi một kẻ có ký danh R.A.B. Đứng trên đỉnh tháp lộng gió bên cạnh Ron và Hermione, Harry tuyên bố cậu sẽ không trở lại Hogwarts vào năm sau nữa, mà sẽ lên đường tìm kiếm và tiêu diệt tất cả các Trường sinh Linh giá còn lại. Ron và Hermione nắm chặt tay cậu, cam kết sẽ sát cánh cùng cậu đến tận giây phút cuối cùng, mở đường cho chương hồi đen tối và vĩ đại nhất của cuộc chiến tổng lực.
 
-_⭐ Phim có điểm iMDb ~7.6/10, với doanh thu phòng vé khoảng 934 triệu USD toàn cầu._
+_Phim có điểm iMDb ~7.6/10, với doanh thu phòng vé khoảng 934 triệu USD toàn cầu._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⚔️ 7. Harry Potter and the Deathly Hallows – Part 1 (2010)
+### 7. Harry Potter and the Deathly Hallows – Part 1 (2010)
 _Trong phần này, Harry, Hermione và Ron bắt đầu bước vào thế giới thực để tìm và tiêu diệt Trường sinh linh giá thay vì đến trường Hogwarts học. Không còn lâu đài Hogwarts bảo vệ, bộ ba Harry, Ron và Hermione phải dấn thân vào một cuộc trốn chạy tuyệt vọng và săn lùng các Trường sinh Linh giá giữa một thế giới đã hoàn toàn bị Voldemort thâu tóm._
 
 ![anh](/assets/img/harry-potter-7.jpg)
@@ -193,11 +194,11 @@ Trong quá trìn săn lùng các Trường sinh Linh giá bộ ba bị nhóm b�
 
 Bộ phim để lại một khoảng lặng xé lòng khi Dobby chết trong vòng tay Harry bên bờ biển lộng gió. Harry đã tự tay đào mộ cho người bạn nhỏ của mình mà không dùng đến phép thuật. Phim khép lại bằng một hình ảnh kinh hoàng: Chúa tể Voldemort đột nhập vào ngôi mộ trắng của thầy Dumbledore, lấy đi Cây đũa phép Cơm nguội và phóng một luồng sét rạch nát bầu trời đêm, báo hiệu cho cuộc thảm sát cuối cùng ở phần 2.
 
-_⭐ Phim có điểm iMDb ~7.7/10, doanh thu khoảng 977 tỉ USD toàn cầu._
+_Phim có điểm iMDb ~7.7/10, doanh thu khoảng 977 triệu USD toàn cầu._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⚡ 8. Harry Potter and the Deathly Hallows – Part 2 (2011)
+### 8. Harry Potter and the Deathly Hallows – Part 2 (2011)
 Chương kết đại lộ và vĩ đại nhất của toàn bộ thiên sử thi, Harry Potter and the Deathly Hallows – Part 2 (2011), đưa khán giả thẳng vào trung tâm của cuộc chiến tổng lực. Không còn là những cuộc trốn chạy, mỗi bước đi giờ đây đều đổi bằng máu và sự hy sinh để chấm dứt triều đại hắc ám của Chúa tể Voldemort.
 
 ![anh](/assets/img/harry-potter-8.jpg)
@@ -222,9 +223,9 @@ Neville vung kiếm chặt đứt đầu con rắn Nagini, tiêu diệt Trườn
 
 Bộ phim khép lại bằng hai khung cảnh mang tính biểu tượng: Harry bẻ gãy cây đũa phép Cơm nguội vô địch và ném xuống vực sâu, từ bỏ quyền lực tối thượng để chọn cuộc sống bình yên. 19 năm sau, tại sân ga 9 ¾, Harry, Ginny, Ron và Hermione lúc này đã trưởng thành, hạnh phúc tiễn những đứa con của mình lên tàu tốc hành Hogwarts. Đứa con trai của Harry mang cái tên Albus Severus Potter — đặt theo tên của hai vị hiệu trưởng vĩ đại nhất, khép lại một hành trình huyền thoại về lòng dũng cảm, tình yêu thương và sự hy sinh vĩnh cửu.
 
-_⭐ Phim có điểm iMDb ~8.1/10, doanh thu khoảng 1.34 tỉ USD toàn cầu._
+_Phim có điểm iMDb ~8.1/10, doanh thu khoảng 1.34 tỉ USD toàn cầu._
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🎬 Kết
-_Harry Potter không chỉ là một loạt phim, mà còn là chuyến hành trình tuổi thơ của hàng triệu người. Từ những ngày đầu phép thuật lung linh đến những trận chiến khốc liệt cuối cùng, bộ phim đã khắc họa hành trình trưởng thành, tình bạn và lòng dũng cảm. Dù bạn xem đi xem lại bao nhiêu lần, thế giới phù thủy này vẫn luôn mở rộng vòng tay chào đón._
+### Series mới của HBO
+HBO đã bắt đầu chiếu series Harry Potter với dàn diễn viên mới từ ngày 25/12/2026. Mùa đầu có 8 tập, chuyển thể Hòn đá Phù thủy. Mùa 2, dựa trên Phòng chứa Bí mật, cũng đã được xác nhận.

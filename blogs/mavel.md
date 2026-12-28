@@ -1,24 +1,23 @@
 ---
 layout: page
 title: Xem Phim Marvel
-subtitle: 📢 Hướng Dẫn Xem Phim Marvel Đúng Thứ Tự
+subtitle: Thứ tự xem và tóm tắt từng phim trong MCU
 ---
 
-### ✨ Bạn Nên Xem Phim Marvel Theo Thứ Tự Nào?
-Bạn là một fan cứng của **Marvel** nhưng không biết nên xem phim theo thứ tự nào để hiểu trọn vẹn cốt truyện? Hay bạn mới bắt đầu bước vào **Vũ trụ Điện ảnh Marvel (MCU)** và muốn khám phá từ đầu?
+### Nên xem phim Marvel theo thứ tự nào?
+MCU tới giờ đã gần 40 phim, và thứ tự ra rạp không trùng với thứ tự câu chuyện. Captain Marvel chiếu năm 2019 nhưng lấy bối cảnh thập niên 1990, còn Black Widow chiếu năm 2021 lại diễn ra ngay sau Civil War.
 
-💡 Đừng lo! Bài viết này sẽ giúp bạn xem **toàn bộ phim Marvel theo đúng dòng thời gian** để có trải nghiệm **hoàn hảo nhất!**
+Danh sách dưới đây chia theo từng giai đoạn và ưu tiên mạch truyện hơn năm phát hành. Mỗi phim có phần tóm tắt kể cả đoạn kết, nên phim nào chưa xem thì bạn chỉ cần nhìn tên rồi lướt qua.
 
->🔥 Lưu ý: Danh sách này được cập nhật đến tháng 12/2026 - đủ để bạn nắm bắt trọn vẹn câu chuyện trước khi bước vào những phần phim mới!
+Bài cập nhật đến tháng 12/2026.
 
 <div style="border: 1px solid #e6e6e6; margin:64px 0"></div>
 
-### 🎞 Thứ Tự Xem Phim Marvel Theo Dòng Thời Gian
-💡 _Dưới đây là thứ tự xem giúp bạn khám phá MCU theo dòng thời gian chính xác nhất, đảm bảo trải nghiệm trọn vẹn và liền mạch!_
+### Danh sách phim
 
-#### 🔥 Giai Đoạn 1: Sự Khởi Đầu Của Siêu Anh Hùng
+### Giai Đoạn 1: Sự Khởi Đầu Của Siêu Anh Hùng
 
-🛡️ **1. Captain America: The First Avenger (2011)**  
+**1. Captain America: The First Avenger (2011)**  
 
 ![anh](/assets/img/captain-american-2011.jpg)
 
@@ -48,7 +47,7 @@ Nick Fury — giám đốc của S.H.I.E.L.D. — bước đến bên cậu, gi�
 
 _Phim có điểm iMDb 6,9/10, với doanh thu phòng vé toàn cầu 370,6 triệu USD._
 
-🚀 **2. Captain Marvel (2019)**
+**2. Captain Marvel (2019)**
 
 ![anh](/assets/img/captain-marvel-2019.jpg)
 
@@ -74,7 +73,7 @@ Post-credits: Lấy bối cảnh sau sự kiện Infinity War, các Avengers cò
 
 _Điểm iMDb của phim là 6,8/10, doanh thu phòng vé là 1,128 tỷ USD._
 
-🤖 **3. Iron Man (2008)**
+**3. Iron Man (2008)**
 
 ![anh](/assets/img/iron-man-2008.jpeg)
 
@@ -112,7 +111,7 @@ Post-credits: Tony Stark trở về nhà và thấy một người đàn ông b�
 
 ```Xét về xem phim Marvel theo thứ tự, đây là bộ phim thứ 3 nhưng là phim được sản xuất đầu tiên. Bạn sẽ không phải thất vọng vì đây được coi là 1 trong 10 phim hay nhất năm 2008.```
 
-🤖 **4. Iron Man 2 (2010)**
+**4. Iron Man 2 (2010)**
 
 ![anh](/assets/img/iron-man-2010.jpg)
 
@@ -145,7 +144,7 @@ Post-credits: Đặc vụ Phil Coulson lái xe đến một vùng hoang mạc �
 
 _7/10 là điểm iMDb của phim. Doanh thu của phim là 623,9 triệu USD._
 
-💚 **5. The Incredible Hulk**
+**5. The Incredible Hulk**
 
 ![anh](/assets/img/hulk-2008.jpg)
 
@@ -181,7 +180,7 @@ Cảnh kết phim mang tính lịch sử: Đại tướng Ross đang ngồi uố
 
 Phân cảnh này chính thức liên kết Hulk vào dự án The Avengers (2012), mở toang cánh cửa cho sự giao thoa vĩ đại của các siêu anh hùng Marvel.
 
-🔨 **6. Thor (2011)** 
+**6. Thor (2011)** 
 
 ![anh](/assets/img/thor-2011.jpg)
 
@@ -215,7 +214,7 @@ Bộ phim khép lại với bầu không khí trầm buồn tại Asgard. Vươn
 
 Post-credits: Giáo sư Erik Selvig được đưa vào một căn cứ ngầm bí mật của S.H.I.E.L.D. Tại đây, Giám đốc Nick Fury mở một chiếc vali bọc thép, để lộ khối Tesseract (Khối Rubik Vũ trụ) đang tỏa ra thứ ánh sáng xanh lam huyền bí và nhờ ông nghiên cứu nó. Ống kính máy quay lia sang một bên, hình ảnh Loki hiện lên trong tấm gương phản chiếu. Gã mỉm cười xảo quyệt và thì thầm vào tai Selvig: "Nó rất đáng để xem xét đấy", hé lộ việc Loki vẫn còn sống và đang âm thầm thao túng Trái Đất, mở toang cánh cửa dẫn thẳng đến sự kiện đại chiến trong The Avengers (2012).
 
-💥 **7. The Avengers (2012)**
+**7. The Avengers (2012)**
 
 ![anh](/assets/img/avengers-2012.jpeg)
 
@@ -263,9 +262,9 @@ Post-credits:
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/eOrNdBpGMv8" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-### ⚡ Giai Đoạn 2: Các Anh Hùng Đối Đầu Thế Lực Mới
+### Giai Đoạn 2: Các Anh Hùng Đối Đầu Thế Lực Mới
 
-🤖 **1. Iron Man 3 (2013)**
+**1. Iron Man 3 (2013)**
 
 ![anh](/assets/img/iron-man-2013.jpg)
 
@@ -301,7 +300,7 @@ Post-credits: Toàn bộ câu chuyện phim từ đầu đến giờ hóa ra là
 
 _Điểm iMDb: 7,1/10. Doanh thu: 1,215 tỷ USD._
 
-🔨 **2. Thor: The Dark World (2013)**
+**2. Thor: The Dark World (2013)**
 
 ![anh](/assets/img/thor-2013.jpg)
 
@@ -342,7 +341,7 @@ Post-credits:
 
 _Điểm iMDb: 6,8/10. Doanh thu: 644,8 triệu USD._
 
-🛡️ **3. Captain America: The Winter Soldier (2014)** 
+**3. Captain America: The Winter Soldier (2014)** 
 
 ![anh](/assets/img/captain-america-2014.jpeg)
 
@@ -373,7 +372,7 @@ Post-credits:
 
 - Bucky Barnes mặc thường phục, đi đến bảo tàng Smithsonian và đứng nhìn sững sờ trước bức chân dung và thông tin về chính mình năm xưa trong đội Howling Commandos, xác nhận rằng anh đang đi tìm lại danh tính đã mất.
 
-🚀 **4. Guardians of the Galaxy (2014)**
+**4. Guardians of the Galaxy (2014)**
 
 ![anh](/assets/img/galaxy-2014.jpeg)
 
@@ -409,7 +408,7 @@ Bộ phim khép lại khi tiền án của cả nhóm được xóa sạch. Họ
 
 ```Bom tấn này được coi là một dự án táo bạo của Marvel vì đưa lên màn ảnh những siêu anh hùng ít được biết tới nhất trong truyện tranh. Thế nhưng, phim lại đạt được nhiều thành công vang dội và một lần nữa khẳng định tên tuổi của Vũ trụ điện ảnh Marvel tại Hollywood.```
 
-🚀 **5. Guardians of the Galaxy Vol. 2 (2017)**
+**5. Guardians of the Galaxy Vol. 2 (2017)**
 
 ![anh](/assets/img/galaxy-2017.jpeg)
 
@@ -458,7 +457,7 @@ Post-credits:
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/2cv2ueYnKjg" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-💥 **6. Avengers: Age of Ultron (2015)** 
+**6. Avengers: Age of Ultron (2015)** 
 
 ![anh](/assets/img/avengers-2015.jpeg)
 
@@ -494,7 +493,7 @@ Post-credits: Chúa tể Thanos đeo chiếc Găng tay Vô cực (vẫn chưa c�
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/tmeOjFno6Do" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-🐜 **7. Ant-Man (2015)**
+**7. Ant-Man (2015)**
 
 ![anh](/assets/img/ant-man-2015.jpeg)
 
@@ -545,9 +544,9 @@ Post-credits:
 
 - Captain America (Steve Rogers) và Falcon (Sam Wilson) đang ở trong một nhà kho bí mật, nơi họ tìm thấy Bucky Barnes (Winter Soldier) đang bị kẹt cánh tay sắt vào một chiếc ê-tô khổng lồ. Vì Hiệp định Sokovia, họ không thể gọi cho Tony Stark để giúp đỡ. Falcon liền nói: "Tôi biết một gã có thể giúp chúng ta", báo hiệu sự gia nhập của Ant-Man vào phe Captain America.
 
-### 🦸‍♂️ Giai Đoạn 3: Cuộc Chiến Vô Cực
+### Giai Đoạn 3: Cuộc Chiến Vô Cực
 
-⚔️ **1. Captain America: Civil War (2016)**
+**1. Captain America: Civil War (2016)**
 
 ![anh](/assets/img/captain-america-2016.jpeg)
 
@@ -596,7 +595,7 @@ Post-credits:
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/dKrVegVI0Us" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-🌈 **2. Black Widow (2021)**
+**2. Black Widow (2021)**
 
 ![anh](/assets/img/black-widow-2021.jpg)
 
@@ -630,7 +629,7 @@ Bộ phim khép lại khi quân đội Mỹ ập đến. Natasha thuyết phục
 
 Post-credits: Lấy bối cảnh ở hiện tại (sau sự kiện Avengers: Endgame), Yelena Belova đứng lặng lẽ trước ngôi mộ của Natasha Romanoff giữa một khu rừng yên bình. Cô hôn lên tấm bia mộ khắc chữ "Người chị, Người con, Người anh hùng". Lúc này, nữ bá tước bí ẩn Valentina Allegra de Fontaine bước đến, đưa cho Yelena một chiếc máy tính bảng có hình ảnh của Clint Barton (Hawkeye) và nói dối rằng: "Đây là mục tiêu tiếp theo của cô. Kẻ đã gây ra cái chết của chị gái cô", mở đường trực tiếp cho sự xuất hiện của Yelena trong loạt phim Hawkeye (2021) để đòi nợ máu.
 
-🕸️ **3. Spider-Man: Homecoming (2017)** 
+**3. Spider-Man: Homecoming (2017)** 
 
 ![anh](/assets/img/spider-2017.jpg)
 
@@ -672,7 +671,7 @@ Post-credits: Đội trưởng Mỹ Captain America xuất hiện trong một vi
 
 _Điểm iMDb: 7,4/10. Doanh thu: 880,2 triệu USD._
 
-🌀 **4. Doctor Strange (2016)**
+**4. Doctor Strange (2016)**
 
 ![anh](/assets/img/doctor-strange-2016.jpg)
 
@@ -701,7 +700,7 @@ Post-credits:
 
 - Mordo tìm đến Pangborn và tước đoạt pháp thuật của ông ta, tuyên bố sẽ săn lùng tất cả các phù thủy, thiết lập vai trò phản diện cho tương lai.
 
-🐆 **5. Black Panther (2018)**
+**5. Black Panther (2018)**
 
 _Sau khi cha qua đời trong Captain America: Civil War, T’Challa (Chadwick Boseman) quay trở lại Wakanda để lên ngôi vua. Song anh nhanh chóng phát hiện ra rằng các cổ vật của Wakanda đang bị đánh cắp._
 
@@ -746,7 +745,7 @@ Post-credits:
 
 _Điểm iMDb: 7,3/10. Doanh thu: 1,348 tỷ USD._
 
-🔨 **6. Thor: Ragnarok (2017)**
+**6. Thor: Ragnarok (2017)**
 
 ![anh](/assets/img/thor-2017.jpg)
 
@@ -787,7 +786,7 @@ Post-credits:
 
 - Tại hành tinh Sakaar, gã Grandmaster chui ra từ một bãi rác đổ nát, đối mặt với đám dân nghèo đang nổi loạn và cố gắng dùng sự hài hước lập dị của mình để tuyên bố một trận hòa đầy ngượng ngùng.
 
-💀 **7. Avengers: Infinity War (2018)**
+**7. Avengers: Infinity War (2018)**
 
 _Đây là phim điện ảnh thứ 21 trong loạt phim của Marvel. Mặc dù vấp phải một số chỉ trích từ giới chuyên môn, song Avengers: Cuộc chiến vô cực là phim siêu anh hùng đầu tiên đạt doanh thu toàn cầu trên 2 tỷ USD._
 
@@ -858,7 +857,7 @@ Post-credits: Tia Hy Vọng Cuối Cùng
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/6ZfuNTqbHE8" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-🐜 **8. Ant-Man and the Wasp (2018)** 
+**8. Ant-Man and the Wasp (2018)** 
 
 ![anh](/assets/img/ant-man-1018.jpg)
 
@@ -915,7 +914,7 @@ Post-credits:
 
 _Điểm iMDb của phim: 7/10. Doanh thu là 622,7 triệu USD._
 
-🔥 **9. Avengers: Endgame (2019)**
+**9. Avengers: Endgame (2019)**
 
 ![anh](/assets/img/avengers-2019.jpg)
 
@@ -953,9 +952,9 @@ Phim kết thúc bằng hình ảnh Steve già nua trao lại chiếc khiên cho
 
 _Điểm iMDb của phim: 8,4/10. Doanh thu là 2,798 tỷ USD._
 
-### 🌍 Giai Đoạn 4: Đa Vũ Trụ Mở Rộng
+### Giai Đoạn 4: Đa Vũ Trụ Mở Rộng
 
-🕸️ **1. Spider-Man: Far From Home (2019)** 
+**1. Spider-Man: Far From Home (2019)** 
 
 ![anh](/assets/img/spider-2019.jpg)
 
@@ -1006,7 +1005,7 @@ Trong cảnh quay cuối cùng, Nick Fury thật lộ diện là đang đi ngh�
 
 _Điểm iMDb của phim: 7,4/10. Doanh thu là 1,132 tỷ USD._
 
-🥋 **2. Shang-Chi and the Legend of the Ten Rings (2021)**
+**2. Shang-Chi and the Legend of the Ten Rings (2021)**
 
 ![anh](/assets/img/shang-chi-2021.jpg)
 
@@ -1049,7 +1048,7 @@ Post-credits:
 
 _Điểm iMDb của phim: 7,6/10. Doanh thu là 431,9 triệu USD._
 
-🛸 **3. Eternals (2021)**
+**3. Eternals (2021)**
 
 ![anh](/assets/img/eternals-2021.jpg)
 
@@ -1090,7 +1089,7 @@ Post-credits:
 
 _Điểm iMDb của phim: 6,8/10. Doanh thu là 384,3 triệu USD._
 
-🕸️ **4. Spider-Man: No Way Home (2021)**
+**4. Spider-Man: No Way Home (2021)**
 
 ![anh](/assets/img/spider-2021.jpg)
 
@@ -1143,7 +1142,7 @@ _Điểm iMDb của phim: 9,1/10._
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/JfVOs4VSpmA" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-🌀 **5. Doctor Strange in the Multiverse of Madness (2022)**
+**5. Doctor Strange in the Multiverse of Madness (2022)**
 
 ![anh](/assets/img/doctor-strange-2022.jpeg)
 
@@ -1176,7 +1175,7 @@ Doctor Strange đang đi dạo phố thì bất ngờ ôm ngực đau đớn, co
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/aWzlQ2N6qqg" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-⚡ **6. Thor: Love and Thunder (2022)**
+**6. Thor: Love and Thunder (2022)**
 
 ![anh](/assets/img/thor-2022.jpeg)
 
@@ -1211,7 +1210,7 @@ Post-credits:
 
 - Jane Foster tỉnh dậy tại cổng Valhalla, nơi cô gặp Heimdall — người chào đón cô vào nơi an nghỉ dành cho các chiến binh vĩ đại.
 
-👑 **7. Black Panther: Wakanda Forever (2022)** 
+**7. Black Panther: Wakanda Forever (2022)** 
 
 ![anh](/assets/img/black-panther-2022.jpeg)
 
@@ -1242,9 +1241,9 @@ Bộ phim khép lại với sự ổn định trở lại của Wakanda:
 Mid-credits:
 Shuri đã chính thức chấp nhận di sản của anh trai mình. Trong khi đó, Nakia dẫn Toussaint đến gặp Shuri, đánh dấu sự xuất hiện của thế hệ kế cận đầy tiềm năng của vương quốc Wakanda. Bộ phim kết thúc với thông điệp về việc cuộc sống vẫn tiếp diễn, dù những người thân yêu đã đi xa.
 
-### 🚀 Giai Đoạn 5: Đế Chế Mới & Cuộc Chiến Đa Vũ Trụ
+### Giai Đoạn 5: Đế Chế Mới & Cuộc Chiến Đa Vũ Trụ
 
-🐜 **1. Ant-Man and the Wasp: Quantumania (2023)**
+**1. Ant-Man and the Wasp: Quantumania (2023)**
 
 ![anh](/assets/img/ant-man-2023.jpeg)
 
@@ -1275,7 +1274,7 @@ Post-credits:
 
 - Loki và Mobius: Loki và Mobius (từ series Loki) đang theo dõi một biến thể khác của Kang là Victor Timely đang diễn thuyết tại một hội chợ công nghệ đầu thế kỷ 20, gợi mở ra các sự kiện trong Loki Mùa 2.
 
-🚀 **2. Guardians of the Galaxy Vol. 3 (2023)**
+**2. Guardians of the Galaxy Vol. 3 (2023)**
 
 _Đây là bộ phim thứ 32 trong Vũ trụ Điện ảnh Marvel. Nội dung của Vệ binh dải ngân hà 3 xoay quanh cuộc đời của Rocket và hành trình cứu sống Rocket trong 48 giờ sau khi bị Adam Warlock tấn công._
 
@@ -1315,7 +1314,7 @@ After-credits: Peter Quill dùng bữa sáng cùng ông ngoại tại Trái Đ�
 
 _Guardians of the Galaxy 3 nhận được đánh giá tích cực từ khán giả và các nhà phê bình. Bộ phim cũng đã thu về tổng số 120 triệu đô la trên toàn thế giới sau khi công chiếu._
 
-🕵️ **3. The Marvels (2023)**
+**3. The Marvels (2023)**
 
 ![anh](/assets/img/the-marvels-2023.jpg)
 
@@ -1342,7 +1341,7 @@ Monica Rambeau tỉnh dậy ở một vũ trụ song song, nơi cô được g�
 Post-credits:
 Bộ phim kết thúc với việc Kamala Khan chủ động tìm đến Kate Bishop (Hawkeye) tại căn hộ của cô, giống như cách Nick Fury từng tìm đến Tony Stark, và ngỏ ý muốn thành lập một đội siêu anh hùng mới. Điều này chính thức xác nhận việc xây dựng biệt đội anh hùng trẻ tuổi trong tương lai.
 
-⚔️ **4. Deadpool & Wolverine (2024)**
+**4. Deadpool & Wolverine (2024)**
 
 ![anh](/assets/img/deadpool-wolverine-2024.jpg)
 
@@ -1358,15 +1357,15 @@ Tại đây, họ bị bắt cùng Johnny Storm (Chris Evans) và đưa đến t
 
 Họ được một nhóm kháng chiến cứu giúp, gồm Laura, Elektra, Blade và Gambit. Chính Laura đã thuyết phục Logan, người luôn day dứt vì cái chết của các đồng đội X-Men, đứng dậy chiến đấu thêm một lần nữa. Nhờ chiếc mũ của Juggernaut, cả nhóm khống chế được năng lực của Cassandra, và ả mở cánh cổng cho Wade cùng Logan trở về.
 
-Thế nhưng, Cassandra bám theo họ với âm mưu chiếm Time Ripper để xóa sổ mọi dòng thời gian, chỉ chừa lại Cõi Hư Không. Sau màn hỗn chiến với cả một đội quân biến thể Deadpool, Wade và Logan buộc phải phá hủy cỗ máy, dù biết người làm việc đó sẽ mất mạng. Cả hai cùng nắm tay gánh lấy nguồn năng lượng khủng khiếp, tiêu diệt Cassandra và kỳ diệu thay, cùng sống sót.
+Cassandra bám theo họ với âm mưu chiếm Time Ripper để xóa sổ mọi dòng thời gian, chỉ chừa lại Cõi Hư Không. Sau màn hỗn chiến với cả một đội quân biến thể Deadpool, Wade và Logan buộc phải phá hủy cỗ máy, dù biết người làm việc đó sẽ mất mạng. Cả hai cùng nắm tay gánh lấy nguồn năng lượng khủng khiếp, tiêu diệt Cassandra và kỳ diệu thay, cùng sống sót.
 
-Bộ phim khép lại trong một bữa tiệc ấm cúng bên bạn bè. Paradox bị bắt, vũ trụ của Wade được cứu, Logan ở lại bắt đầu cuộc đời mới bên Laura, còn Wade được khích lệ để hàn gắn với Vanessa.
+Paradox bị bắt, vũ trụ của Wade được cứu, Logan ở lại bắt đầu cuộc đời mới bên Laura, còn Wade được khích lệ để hàn gắn với Vanessa.
 
 _Doanh thu phòng vé toàn cầu của phim là 1,338 tỷ USD._
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/73_1biulkYk" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-🦅 **5. Captain America: Brave New World (2025)**
+**5. Captain America: Brave New World (2025)**
 
 ![anh](/assets/img/captain-america-2025.jpg)
 
@@ -1380,9 +1379,9 @@ Bất ngờ, giai điệu bài hát "Mr. Blue" vang lên. Isaiah Bradley (Carl L
 
 Sự thật dần phơi bày. Ross mắc bệnh tim giai đoạn cuối và sống được nhờ những viên thuốc do Sterns điều chế. Ông từng hứa trả tự do cho Sterns nhưng lại nuốt lời, khiến hắn nuôi hận và quyết phá nát danh tiếng của ông. Sterns điều khiển phi công Mỹ tấn công hạm đội Nhật Bản, suýt châm ngòi chiến tranh. Sam và Torres kịp thời ngăn chặn thảm họa trên không, nhưng Torres bị thương nặng.
 
-Đỉnh điểm của bộ phim bùng nổ ngay giữa buổi họp báo. Những viên thuốc đã âm thầm tích tụ phóng xạ gamma trong cơ thể Ross, và khi bí mật bị phanh phui, cơn thịnh nộ biến vị Tổng thống thành Red Hulk, phá nát một phần Nhà Trắng. Sau trận chiến không cân sức, Sam không hạ gục Ross bằng nắm đấm mà bằng lời nói, nhắc ông nhớ về những lần ngắm hoa anh đào cùng cô con gái Betty (Liv Tyler). Red Hulk dịu lại và trở về hình dạng con người.
+Những viên thuốc đã âm thầm tích tụ phóng xạ gamma trong cơ thể Ross, và khi bí mật bị phanh phui, cơn thịnh nộ biến vị Tổng thống thành Red Hulk, phá nát một phần Nhà Trắng. Sau trận chiến không cân sức, Sam không hạ gục Ross bằng nắm đấm mà bằng lời nói, nhắc ông nhớ về những lần ngắm hoa anh đào cùng cô con gái Betty (Liv Tyler). Red Hulk dịu lại và trở về hình dạng con người.
 
-Bộ phim khép lại khi Isaiah được minh oan, hiệp ước được thông qua, còn Ross từ chức và tự nguyện vào nhà tù Raft. Tại đây, ông cuối cùng cũng được gặp lại con gái. Sam mời Torres gia nhập đội hình Avengers mới.
+Isaiah được minh oan, hiệp ước được thông qua, còn Ross từ chức và tự nguyện vào nhà tù Raft. Tại đây, ông cuối cùng cũng được gặp lại con gái. Sam mời Torres gia nhập đội hình Avengers mới.
 
 Post-credits:
 Trong phòng giam, Sterns cảnh báo Sam rằng thế giới này không phải là duy nhất, và một cuộc tấn công từ những thế giới khác đang đến gần.
@@ -1391,7 +1390,7 @@ _Doanh thu phòng vé toàn cầu của phim là 415 triệu USD._
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/1pHDWnXmK7Y" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-💥 **6. Thunderbolts\* (2025)**
+**6. Thunderbolts\* (2025)**
 
 ![anh](/assets/img/thunderbolts-2025.jpg)
 
@@ -1416,9 +1415,9 @@ _Doanh thu phòng vé toàn cầu của phim là 382,4 triệu USD._
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/-sAOWhvheK8" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-### 🌌 Giai Đoạn 6: Ngày Tàn Của Đa Vũ Trụ
+### Giai Đoạn 6: Ngày Tàn Của Đa Vũ Trụ
 
-🔥 **1. The Fantastic Four: First Steps (2025)**
+**1. The Fantastic Four: First Steps (2025)**
 
 ![anh](/assets/img/fantastic-four-2025.jpg)
 
@@ -1426,7 +1425,7 @@ Mở màn Giai đoạn 6, The Fantastic Four: First Steps (2025) đưa khán gi�
 
 Năm 1964, cả thế giới kỷ niệm bốn năm ngày Reed Richards (Pedro Pascal), Sue Storm (Vanessa Kirby), Ben Grimm (Ebon Moss-Bachrach) và Johnny Storm (Joseph Quinn) có được siêu năng lực sau một chuyến bay vào vũ trụ. Niềm vui nhân đôi khi Reed và Sue thông báo họ sắp có con đầu lòng.
 
-Thế nhưng, bình yên không kéo dài lâu. Silver Surfer (Julia Garner) xuất hiện và tuyên bố Trái Đất đã bị đánh dấu để hủy diệt bởi Galactus (Ralph Ineson), thực thể vũ trụ chuyên nuốt chửng các hành tinh. Nhóm lập tức bay vào không gian để tìm cách ngăn chặn, nhưng bị bắt giữ và đưa đến trước mặt hắn.
+Rồi Silver Surfer (Julia Garner) xuất hiện và tuyên bố Trái Đất đã bị đánh dấu để hủy diệt bởi Galactus (Ralph Ineson), thực thể vũ trụ chuyên nuốt chửng các hành tinh. Nhóm lập tức bay vào không gian để tìm cách ngăn chặn, nhưng bị bắt giữ và đưa đến trước mặt hắn.
 
 Galactus cảm nhận được đứa bé trong bụng Sue mang sức mạnh vũ trụ khổng lồ, đủ để gánh thay cơn đói vĩnh hằng của hắn. Hắn đưa ra một cuộc trao đổi tàn nhẫn: giao đứa trẻ, Trái Đất sẽ được tha. Bộ Tứ từ chối và liều mình tháo chạy. Giữa cuộc rượt đuổi nghẹt thở quanh một ngôi sao neutron, Sue hạ sinh bé trai Franklin ngay trên tàu.
 
@@ -1443,7 +1442,7 @@ _Doanh thu phòng vé toàn cầu của phim là 521,9 triệu USD._
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/pAsmrKyMqaA" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-🕷️ **2. Spider-Man: Brand New Day (2026)**
+**2. Spider-Man: Brand New Day (2026)**
 
 ![anh](/assets/img/spider-2026.jpg)
 
@@ -1461,13 +1460,13 @@ MJ đọc được bức thư. Peter xin lỗi và thổ lộ tình cảm, nhưn
 
 Sự thật khiến Jean mất kiểm soát, tạo ra một trường năng lượng làm đóng băng mọi người xung quanh. Peter tháo bỏ thiết bị kìm hãm, chấp nhận con người mới của mình và ngăn Jean giết Metzger. Cậu để cô bước vào tâm trí mình, nơi có ký ức về dì May và tình yêu thương vô điều kiện. Hai kẻ mất mát tìm thấy sự đồng cảm. Khi Castle nổ súng về phía Jean, Peter lao ra đỡ đạn và bị thương nguy kịch, nhưng Jean đã dùng năng lực giữ lại mạng sống cho cậu.
 
-Bộ phim khép lại nhẹ nhàng mà xúc động. Trước mộ dì May, Peter hứa sẽ không cố gánh vác mọi thứ một mình nữa. Cậu gặp lại Ned, giới thiệu bản thân từ đầu bằng chính cái bắt tay quen thuộc năm nào.
+Trước mộ dì May, Peter hứa sẽ không cố gánh vác mọi thứ một mình nữa. Cậu gặp lại Ned, giới thiệu bản thân từ đầu bằng chính cái bắt tay quen thuộc năm nào.
 
 _Doanh thu phòng vé toàn cầu của phim là 2,541 tỷ USD, cao nhất trong các phim về Người Nhện._
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/8TZMtslA3UY" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-👿 **3. Avengers: Doomsday (2026)**
+**3. Avengers: Doomsday (2026)**
 
 _Phim khởi chiếu ngày 18/12/2026. Phần dưới đây tiết lộ toàn bộ nội dung, bạn hãy cân nhắc nếu chưa ra rạp nhé!_
 
@@ -1493,16 +1492,13 @@ _Tính đến ngày 27/12/2026, doanh thu phòng vé toàn cầu của phim là 
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/irVNGjRFZGk" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-_Trên đây là các phim siêu anh hùng trong danh sách thứ tự xem phim Marvel. Phần lớn các phim đều có điểm iMDb cao và doanh thu ấn tượng. Đó là lý do mà nhiều người xem đi xem lại rất nhiều lần và chưa bao giờ cảm thấy chán._
-
 <div style="border: 1px solid #e6e6e6; margin:64px 0"></div>
 
-### 🔥 Lời Khuyên Khi Xem Phim Marvel
-💡 _Làm thế nào để có trải nghiệm tốt nhất?_
+### Vài lưu ý khi xem
+Nếu mới xem lần đầu, cứ đi từ trên xuống. Còn nếu ngại xem hết, bạn có thể bắt đầu với Iron Man, The Avengers, Civil War, Infinity War rồi Endgame. Năm phim này đủ để nắm mạch chính của ba giai đoạn đầu.
 
-✅ **Xem theo thứ tự thời gian** nếu bạn là người mới!  
-✅ **Đừng bỏ qua các after-credit**, vì chúng chứa nhiều manh mối quan trọng!  
-✅ **Xem thêm series Marvel trên Disney**+, như Loki, WandaVision, What If…? để hiểu rõ hơn về Đa vũ trụ.  
-✅ **Chuẩn bị tinh thần cho Avengers: Secret Wars** (dự kiến ra rạp ngày 17/12/2027), phần tiếp theo trực tiếp của Doomsday!  
+Xem hết phim thì khoan tắt vội, vì phần lớn phim Marvel còn một hai đoạn ngắn trong lúc chạy chữ, và nhiều đoạn dẫn thẳng sang phim sau.
 
-📢 **Bạn đã sẵn sàng bước vào thế giới Marvel chưa? Hãy chuẩn bị cho những hành trình siêu anh hùng đầy kịch tính phía trước nhé!** 🚀
+Có vài series trên Disney+ nên xem kèm. WandaVision giải thích vì sao Wanda thành ra như vậy trong Doctor Strange 2, Loki giới thiệu TVA trước khi cơ quan này xuất hiện trong Deadpool & Wolverine, còn The Falcon and the Winter Soldier kể chuyện Sam nhận chiếc khiên trước Brave New World.
+
+Phim tiếp theo của mạch chính là Avengers: Secret Wars, nối thẳng từ cái kết của Doomsday và dự kiến ra rạp ngày 17/12/2027.

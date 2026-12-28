@@ -1,21 +1,16 @@
 ---
 layout: page
 title: The Witcher
-subtitle: ⚔️ Khi thế giới hỗn loạn giữa chiến tranh, phép thuật và quái vật, một kẻ lữ hành đơn độc lại trở thành trung tâm của định mệnh.
+subtitle: Tóm tắt 4 mùa phim
 ---
-_Ra mắt trên Netflix vào cuối năm 2019, The Witcher nhanh chóng trở thành hiện tượng toàn cầu, mở ra kỷ nguyên mới cho dòng phim **dark fantasy** trên nền tảng streaming. Được chuyển thể từ bộ tiểu thuyết cùng tên của nhà văn Ba Lan Andrzej Sapkowski, và nổi tiếng toàn cầu nhờ loạt game nhập vai đình đám của CD Projekt Red, series xoay quanh **Geralt of Rivia** – một thợ săn quái vật (witcher) biến đổi gen với siêu năng lực và khả năng chiến đấu phi thường, mang trên vai định mệnh không thể né tránh, gắn liền với công chúa **Ciri** – người mang trong mình dòng máu cổ xưa có thể thay đổi cả thế giới, và pháp sư **Yennefer of Vengerberg** – một phụ nữ mạnh mẽ với quá khứ đầy biến động._
 
-_Sự xuất hiện của **Henry Cavill** trong vai Geralt là cú hích lớn, giúp series tạo dựng một fanbase khổng lồ, đặc biệt là với những người hâm mộ nguyên tác và game. Bối cảnh Trung Âu u ám, những cánh rừng hoang dã, các thành phố cổ kính, cùng âm nhạc ám ảnh, những pha hành động máu lửa, và cốt truyện đan xen giữa các dòng thời gian đã biến The Witcher thành một trong những con át chủ bài của Netflix, nhận được nhiều lời khen ngợi về mặt hình ảnh và diễn xuất._
+The Witcher chuyển thể từ bộ sách của nhà văn Ba Lan Andrzej Sapkowski, cũng là nguồn gốc của loạt game do CD Projekt Red làm. Phim theo ba nhân vật: Geralt, một thợ săn quái vật; Yennefer, một nữ pháp sư; và Ciri, cô công chúa mà số phận gắn với Geralt từ trước khi cô ra đời.
 
-* _IMDb trung bình của toàn bộ series: **7.9/10**_
-
-* _Rotten Tomatoes: Season 1 đạt 89% Audience Score, cho thấy sự đón nhận tích cực từ khán giả._
-
-* _Netflix: Season 1 lọt **Top 10 phim được xem nhiều nhất toàn cầu năm 2019**, khẳng định sức hút mạnh mẽ của series._
+Henry Cavill đóng Geralt trong ba mùa đầu. Từ mùa 4, vai này do Liam Hemsworth đảm nhận.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🐺 1. The Witcher – Season 1 (2019)
+### 1. The Witcher – Season 1 (2019)
 ![anh](/assets/img/the-witcher-1.jpg)
 
 Trong một thế giới đầy rẫy chiến tranh, định kiến và hiểm nguy, nơi quái vật ẩn nấp sau bóng tối và con người còn hiểm ác hơn chúng, Geralt xứ Rivia, một thợ săn quái vật (Witcher) được tạo ra từ những đột biến hóa học và ma thuật, mang đôi mắt mèo đặc trưng và kỹ năng chiến đấu siêu phàm. Cuộc đời anh là những chuyến đi cô độc giữa các thị trấn, nơi anh đối mặt với những con quái vật đáng sợ, nhưng cũng thường xuyên chạm trán với sự thù ghét của con người. Tại thị trấn Blaviken, Geralt buộc phải ra tay giết chết công chúa Renfri – một cô gái mang lời nguyền – và băng nhóm của cô để bảo vệ người dân. Hành động này khiến anh bị người đời kinh sợ và gán cho cái danh "Đồ tể xứ Blaviken". Trong một lần khác tại vương quốc Cintra, để cứu một hiệp sĩ khỏi lời nguyền, Geralt đã vô tình đòi "Luật Bất ngờ" – một giao kèo cổ xưa của định mệnh – và nghiễm nhiên trở thành người bảo hộ cho đứa con trong bụng công chúa Pavetta, đó chính là Ciri.
@@ -30,7 +25,7 @@ Kết thúc mùa phim, Geralt cuối cùng cũng tìm thấy Ciri trong khu rừ
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🐺 2. The Witcher – Season 2 (2021)
+### 2. The Witcher – Season 2 (2021)
 ![anh](/assets/img/the-witcher-2.jpg)
 
 Ngay sau khi Geralt tìm thấy Ciri, đưa họ rời khỏi khu rừng để tìm đến Kaer Morhen – pháo đài cổ xưa của các Witcher, nơi ẩn náu an toàn nhất mà Geralt biết.
@@ -49,7 +44,7 @@ Mùa phim kết thúc trong không khí ngột ngạt khi ba nhân vật chính 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🐺 3. The Witcher – Season 3 (2023)
+### 3. The Witcher – Season 3 (2023)
 ![anh](/assets/img/the-witcher-3.webp)
 
 Câu chuyện bắt đầu với một khoảnh khắc hiếm hoi đầy hy vọng: Geralt, Yennefer và Ciri đã thực sự tạo nên một gia đình nhỏ. Họ liên tục di chuyển, thay đổi danh tính và ẩn mình trong những khu rừng, vùng núi hẻo lánh. Geralt dạy Ciri cách dùng kiếm, Yennefer dạy cô bé cách định hướng dòng ma thuật. Họ như những kẻ lữ hành đi tìm một mái nhà giữa một thế giới đang dần bị xé nát bởi tham vọng. Nhưng sự yên bình ấy chỉ là lớp vỏ mỏng manh trước một cơn bão chính trị đang cuộn trào.
@@ -66,7 +61,22 @@ Mùa phim khép lại bằng một bức tranh tan tác: Geralt, dù đang mang 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### 🏆 Thành tựu & Ảnh hưởng
+### 4. The Witcher – Season 4 (2025)
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/HK9dU6JIroU" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
+Ra mắt ngày 30/10/2025, mùa 4 đánh dấu lần đầu Liam Hemsworth khoác lên mình bộ giáp của Geralt thay cho Henry Cavill. Câu chuyện vẫn tiếp nối nỗi đau chia ly: ba con người từng là một gia đình nay lạc nhau trên một lục địa đang cháy rụi.
+
+Trên đường đến Nilfgaard tìm Ciri, Geralt cùng Jaskier và nữ cung thủ Milva dần tập hợp được những người đồng hành kỳ lạ: chàng thợ rèn người lùn Zoltan, Regis – vị thầy thuốc điềm đạm mang bí mật là một ma cà rồng, và cả Cahir, kẻ từng săn đuổi Ciri mà Geralt thề sẽ giết. Bên đống lửa, họ kể cho nhau nghe quá khứ của mình, và từ những kẻ xa lạ dần trở thành một gia đình mới. Cũng tại đây, Geralt bàng hoàng nhận ra Hoàng đế Emhyr chính là Duny, cha ruột của Ciri, kẻ muốn cưới chính con gái mình để hoàn thành một lời tiên tri.
+
+Ở một mặt trận khác, Yennefer tập hợp các nữ pháp sư khắp lục địa tại lâu đài Montecalvo để chống lại Vilgefortz. Trận chiến nổ ra dữ dội: Vesemir, người thầy của Geralt, ngã xuống, còn Istredd hy sinh thân mình để phá vỡ mạng lưới cổng dịch chuyển của kẻ thù. Vilgefortz mất cả đội quân và phải tháo chạy. Yennefer truyền cảm hứng cho những người sống sót lập nên Hội Nữ Pháp Sư, rồi một mình lên đường truy đuổi hắn.
+
+Còn Ciri, dưới cái tên Falka, hòa mình vào băng cướp trẻ tuổi The Rats và tìm thấy sự gắn bó bên cô gái Mistle. Nhưng càng vung kiếm, cô càng trượt xa khỏi con người cũ. Bóng đen thật sự ập đến khi Leo Bonhart, gã thợ săn tiền thưởng máu lạnh, được thuê để xóa sổ cả băng. Ciri quay về quá muộn: Bonhart đã tàn sát tất cả, đánh bại cô và bắt cô làm tù nhân.
+
+Sau trận chiến trên cây cầu bắc qua sông Yaruga, Geralt được Nữ hoàng Meve phong tước hiệp sĩ, thứ vinh dự mà anh chẳng hề mong muốn vì nó trói buộc anh với chiến tranh. Emhyr thả một con quái vật đi săn lùng anh, còn Ciri nằm trong tay kẻ tàn nhẫn nhất mà cô từng gặp. Tất cả dồn về mùa 5, cũng là mùa cuối cùng của series.
+
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
+
+### Thành tựu & Ảnh hưởng
 * _The Witcher trở thành **series gốc thành công nhất Netflix** trong năm 2019, vượt qua nhiều dự án lớn khác và mở đường cho các spin-off như phim hoạt hình **The Witcher: Nightmare of the Wolf** và series tiền truyện **The Witcher: Blood Origin**, củng cố vị thế của thương hiệu trên nền tảng streaming._
 
 * _Hâm nóng trở lại loạt game The Witcher với lượng người chơi tăng vọt trên Steam và các nền tảng khác sau khi phim ra mắt, đặc biệt là **The Witcher 3: Wild Hunt**, chứng tỏ sức ảnh hưởng của phim đến cộng đồng game thủ._
@@ -77,7 +87,7 @@ Mùa phim khép lại bằng một bức tranh tan tác: Geralt, dù đang mang 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### ⚔️ Kết luận
-_**The Witcher** không chỉ là một câu chuyện về kiếm, phép thuật và quái vật đơn thuần. Đó là một sử thi sâu sắc về định mệnh, gia đình và sự lựa chọn, nơi các nhân vật chính phải đối mặt với những thử thách nghiệt ngã và đưa ra những quyết định thay đổi cuộc đời. Geralt (Henry Cavill) từ một kẻ cô độc, luôn tìm cách tránh xa mọi rắc rối, trở thành một người cha đầy trách nhiệm, học cách bảo vệ và yêu thương. Ciri (Freya Allan) từ một công chúa bị săn đuổi trở thành một chiến binh mạnh mẽ, khám phá sức mạnh to lớn bên trong mình. Và Yennefer (Anya Chalotra) từ một kẻ dị dạng bị ruồng bỏ trở thành một trong những pháp sư quyền lực nhất, tìm kiếm ý nghĩa thực sự của quyền lực và tình yêu._
+### Vài lưu ý khi xem
+Mùa 1 kể ba tuyến truyện ở ba thời điểm khác nhau mà không báo trước, nên thấy rối lúc đầu là bình thường. Các tuyến này nhập lại ở cuối mùa.
 
-_Dù còn nhiều tranh cãi, đặc biệt ở Season 3 với những thay đổi về cốt truyện và sự ra đi của diễn viên chính, The Witcher vẫn là một tượng đài fantasy đương đại của Netflix. Nó khốc liệt, u ám nhưng cũng đầy nhân văn – một thế giới nơi thiện ác đan xen, và ranh giới giữa anh hùng và quái vật trở nên mờ nhạt. Khi gấp lại từng tập phim, khán giả vẫn tự hỏi: liệu chúng ta có thật sự thoát được định mệnh, hay chính định mệnh mới chọn ta? Và liệu có một gia đình nào đủ mạnh mẽ để chống lại những thế lực hùng mạnh nhất của Lục Địa? The Witcher tiếp tục để lại một dấu ấn sâu sắc trong lòng người hâm mộ thể loại fantasy._
+Mùa 5 sẽ là mùa cuối. Ngoài series chính còn có phim hoạt hình Nightmare of the Wolf kể về Vesemir, và Blood Origin lấy bối cảnh hơn một nghìn năm trước.

@@ -20,6 +20,7 @@
   phim:
     - { slug: star-wars, ten: Star Wars, so: 23 phim và series, nam: 1977–2026, tim: chiến tranh giữa các vì sao }
     - { slug: avatar, ten: Avatar, so: 3 phim, nam: 2009–2025 }
+    - { slug: jurassic-park, ten: Jurassic Park, so: 7 phim, nam: 1993–2025, tim: công viên kỷ jura khủng long jurassic world thế giới khủng long }
     - { slug: dune, ten: Dune, so: 3 phim, nam: 2021–2026, tim: xứ cát hành tinh cát }
     - { slug: stranger-things, ten: Stranger Things, so: 5 mùa, nam: 2016–2025 }
     - { slug: the-matrix, ten: The Matrix, so: 4 phim, nam: 1999–2021, tim: ma trận }
@@ -29,11 +30,14 @@
   ten: Hành động
   phim:
     - { slug: fast-and-furious, ten: "Fast & Furious", so: 11 phim, nam: 2001–2023, tim: quá nhanh quá nguy hiểm }
+    - { slug: john-wick, ten: John Wick, so: 5 phim, nam: 2014–2025, tim: sát thủ }
+    - { slug: mission-impossible, ten: "Mission: Impossible", so: 8 phim, nam: 1996–2025, tim: nhiệm vụ bất khả thi }
     - { slug: mad-max, ten: Mad Max, so: 5 phim, nam: 1979–2024 }
 - id: horror
   ten: Kinh dị
   phim:
     - { slug: resident-evil, ten: Resident Evil, so: 12 phim, nam: 2002–2026, tim: vùng đất quỷ dữ }
+    - { slug: the-conjuring, ten: The Conjuring, so: 9 phim, nam: 2013–2025, tim: ám ảnh kinh hoàng annabelle the nun ma sơ }
     - { slug: hannibal, ten: Hannibal, so: 3 mùa, nam: 2013–2015 }
 - id: trung-hoa
   ten: Cổ trang Trung Hoa

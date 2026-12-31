@@ -1,0 +1,32 @@
+# Danh sách mẫu nền, mỗi ngày một mẫu theo thứ tự này (ảnh: assets/img/nen/<số>.webp).
+# bar: màu thanh menu và chân trang, line: màu đường kẻ, khung: chữ nằm trên khung trắng.
+- { ten: "Cẩm thạch hồng tím", bar: "#ddd8dd", line: "#c3bec2", khung: false }
+- { ten: "Cẩm thạch kem", bar: "#e9e5dd", line: "#cdc9c2", khung: false }
+- { ten: "Cẩm thạch xanh nhạt", bar: "#e0e6ec", line: "#c5cacf", khung: false }
+- { ten: "Giấy cũ", bar: "#e9e2d2", line: "#cdc7b9", khung: false }
+- { ten: "Vải lanh xám", bar: "#e7e7e6", line: "#cbcbca", khung: false }
+- { ten: "Màu nước hoàng hôn", bar: "#ecdfdc", line: "#d0c4c2", khung: false }
+- { ten: "Đường đồng mức xanh lá", bar: "#e5eae3", line: "#c9cec8", khung: true }
+- { ten: "Gỗ sồi sáng", bar: "#e8dfd1", line: "#ccc4b8", khung: true }
+- { ten: "Đá mài pastel", bar: "#eae8e5", line: "#ceccc9", khung: true }
+- { ten: "Cẩm thạch xanh ngọc", bar: "#dce7e3", line: "#c2cbc8", khung: false }
+- { ten: "Giấy hồng phấn", bar: "#ede1e0", line: "#d0c6c5", khung: false }
+- { ten: "Màu nước biển", bar: "#d9e6e8", line: "#bfcacc", khung: false }
+- { ten: "Vải lanh be", bar: "#e8e2d7", line: "#ccc7bd", khung: false }
+- { ten: "Đường đồng mức cát", bar: "#ede8de", line: "#d1ccc3", khung: true }
+- { ten: "Cẩm thạch trắng vân xám", bar: "#e6e6e8", line: "#cacbcc", khung: false }
+- { ten: "Đá mài xám", bar: "#e6e5e5", line: "#cacaca", khung: true }
+- { ten: "Màu nước oải hương", bar: "#e5dde9", line: "#cac3cd", khung: false }
+- { ten: "Gỗ tần bì xám", bar: "#e3e1de", line: "#c7c6c4", khung: true }
+- { ten: "Giấy tái chế", bar: "#e1e0d9", line: "#c6c5bf", khung: false }
+- { ten: "Cẩm thạch hồng đào", bar: "#ede1dc", line: "#d0c6c1", khung: false }
+- { ten: "Vải lanh xanh", bar: "#dfe5ea", line: "#c4c9ce", khung: false }
+- { ten: "Đường đồng mức tím", bar: "#e9e6ec", line: "#cdcad0", khung: true }
+- { ten: "Màu nước bạc hà", bar: "#dee9df", line: "#c3cdc4", khung: false }
+- { ten: "Cẩm thạch vàng nhạt", bar: "#ebe6d4", line: "#cfcabb", khung: false }
+- { ten: "Đá mài xanh biển", bar: "#e4e8ea", line: "#c8ccce", khung: true }
+- { ten: "Giấy trà xanh", bar: "#e3e6d7", line: "#c8cabd", khung: false }
+- { ten: "Cẩm thạch tím khói", bar: "#e0dee7", line: "#c5c3cb", khung: false }
+- { ten: "Vải lanh hồng", bar: "#eae1e2", line: "#cec6c7", khung: false }
+- { ten: "Màu nước mây trời", bar: "#e1e6ed", line: "#c6cad0", khung: false }
+- { ten: "Gỗ phong hồng", bar: "#ebded5", line: "#cec3bc", khung: true }

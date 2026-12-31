@@ -1,0 +1,37 @@
+---
+layout: null
+---
+/* Nền vân đổi theo ngày. Danh sách mẫu ở _data/nen.yml, script trong _includes/head.html chọn số mẫu (data-nen). */
+{% for n in site.data.nen %}
+{% if forloop.first %}:root, {% endif %}:root[data-nen="{{ forloop.index }}"] { --nen: url({{ '/assets/img/nen/' | append: forloop.index | append: '.webp' | relative_url }}); --nen-bar: {{ n.bar }}; --nen-line: {{ n.line }}; }
+{%- endfor %}
+
+body:not(.dark-mode) {
+  background-color: var(--nen-bar);
+  background-image: var(--nen);
+  background-size: 512px;
+}
+body:not(.dark-mode) .navbar-custom,
+body:not(.dark-mode) .navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item,
+body:not(.dark-mode) footer {
+  background-color: var(--nen-bar);
+  border-color: var(--nen-line);
+}
+
+/* Đường kẻ ngăn các phần vốn là #e6e6e6, chìm mất trên nền vân */
+body:not(.dark-mode) [role="main"] div[style*="border: 1px solid #e6e6e6"] {
+  border-color: var(--nen-line) !important;
+}
+
+/* Mẫu có vân rõ: chữ nằm trong khung trắng cho dễ đọc */
+:root[data-khung] body:not(.dark-mode) :is([role="main"] > .row > [class*="col"], [class*="col-"]:has(> .blog-post)) {
+  background: rgba(255, 255, 255, 0.88);
+  border-radius: 10px;
+  padding: 20px 32px;
+}
+@media (max-width: 767px) {
+  :root[data-khung] body:not(.dark-mode) :is([role="main"] > .row > [class*="col"], [class*="col-"]:has(> .blog-post)) {
+    border-radius: 0;
+    padding: 16px 15px;
+  }
+}

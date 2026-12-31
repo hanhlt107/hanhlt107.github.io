@@ -1,5 +1,16 @@
 <head>
   <meta charset="utf-8" />
+  <script>
+    // Mỗi ngày một mẫu nền trong _data/nen.yml, theo giờ máy người xem. Xem trước: thêm ?nen=3 vào link.
+    (function () {
+      var khung = [{% for n in site.data.nen %}{{ n.khung }}{% unless forloop.last %},{% endunless %}{% endfor %}];
+      var d = new Date(), m = /[?&]nen=(\d+)/.exec(location.search);
+      var day = Math.floor((d - d.getTimezoneOffset() * 60000) / 86400000);
+      var i = (m ? m[1] - 1 + khung.length : day) % khung.length, root = document.documentElement;
+      root.setAttribute("data-nen", i + 1);
+      if (khung[i]) root.setAttribute("data-khung", "");
+    })();
+  </script>
   <meta name="google-site-verification" content="pNsjsWZbtDvfxzeOflvj4QQvnSzPcmFIe0YqWcip4lI" />
   <meta
     name="viewport"

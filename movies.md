@@ -55,6 +55,7 @@ Phép thuật, vương quốc và ma cà rồng. Hai bộ tiểu thuyết Trung 
     <li><a href="{% link blogs/tam-quoc-dien-nghia.md %}">Tam Quốc Diễn Nghĩa</a></li>
     <li><a href="{% link blogs/pirates-of-the-caribbean.md %}">Pirates of the Caribbean</a></li>
     <li><a href="{% link blogs/twilight-saga.md %}">Twilight Saga</a></li>
+    <li><a href="{% link blogs/jumanji.md %}">Jumanji</a></li>
   </ul>
 </div>
 

@@ -1,0 +1,42 @@
+# Trang /movies/. Thêm loạt phim: thêm một dòng ở nhóm phù hợp và ảnh bìa 640x360 tại assets/img/movies/<slug>.webp
+- id: superhero
+  ten: Siêu anh hùng
+  phim:
+    - { slug: mavel, ten: Marvel, so: 39 phim, nam: 2008–2026 }
+    - { slug: dc-universe, ten: DC Universe, so: 20 phim và series, nam: 2013–2026 }
+    - { slug: x-men, ten: X-Men, so: 14 phim, nam: 2000–2024 }
+- id: fantasy
+  ten: Kỳ ảo
+  phim:
+    - { slug: game-of-thrones, ten: Game of Thrones, so: 8 mùa, nam: 2011–2019 }
+    - { slug: the-lord-of-the-rings, ten: The Lord of the Rings, so: 3 phim, nam: 2001–2003, tim: chúa tể của những chiếc nhẫn }
+    - { slug: harry-potter, ten: Harry Potter, so: 8 phim, nam: 2001–2011 }
+    - { slug: the-witcher, ten: The Witcher, so: 4 mùa, nam: 2019–2025 }
+    - { slug: pirates-of-the-caribbean, ten: Pirates of the Caribbean, so: 5 phim, nam: 2003–2017, tim: cướp biển vùng caribbean }
+    - { slug: twilight-saga, ten: Twilight, so: 5 phim, nam: 2008–2012, tim: chạng vạng }
+    - { slug: jumanji, ten: Jumanji, so: 5 phim, nam: 1995–2026 }
+- id: sci-fi
+  ten: Khoa học viễn tưởng
+  phim:
+    - { slug: star-wars, ten: Star Wars, so: 23 phim và series, nam: 1977–2026, tim: chiến tranh giữa các vì sao }
+    - { slug: avatar, ten: Avatar, so: 3 phim, nam: 2009–2025 }
+    - { slug: dune, ten: Dune, so: 3 phim, nam: 2021–2026, tim: xứ cát hành tinh cát }
+    - { slug: stranger-things, ten: Stranger Things, so: 5 mùa, nam: 2016–2025 }
+    - { slug: the-matrix, ten: The Matrix, so: 4 phim, nam: 1999–2021, tim: ma trận }
+    - { slug: the-maze-runner, ten: The Maze Runner, so: 3 phim, nam: 2014–2018, tim: giải mã mê cung }
+    - { slug: planet-of-the-apes, ten: Planet of the Apes, so: 4 phim, nam: 2011–2024, tim: hành tinh khỉ }
+- id: action
+  ten: Hành động
+  phim:
+    - { slug: fast-and-furious, ten: "Fast & Furious", so: 11 phim, nam: 2001–2023, tim: quá nhanh quá nguy hiểm }
+    - { slug: mad-max, ten: Mad Max, so: 5 phim, nam: 1979–2024 }
+- id: horror
+  ten: Kinh dị
+  phim:
+    - { slug: resident-evil, ten: Resident Evil, so: 12 phim, nam: 2002–2026, tim: vùng đất quỷ dữ }
+    - { slug: hannibal, ten: Hannibal, so: 3 mùa, nam: 2013–2015 }
+- id: trung-hoa
+  ten: Cổ trang Trung Hoa
+  phim:
+    - { slug: tam-quoc-dien-nghia, ten: Tam Quốc Diễn Nghĩa, so: Truyện và nhân vật }
+    - { slug: thuy-hu, ten: Thủy Hử, so: Truyện và nhân vật }

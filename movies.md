@@ -1,95 +1,85 @@
 ---
 layout: page
 title: Movies
+subtitle: Tóm tắt và thứ tự xem các loạt phim
 permalink: /movies/
+full-width: true
 ---
 
 <style>
-.movies-hero{padding:24px 20px;border-radius:14px;background:linear-gradient(135deg,#1f2937,#0f172a 55%,#111827);color:#fff;margin:4px 0 20px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
-.movies-hero h2{margin:0 0 6px;font-weight:800;letter-spacing:.3px}
-.movies-hero p{margin:0;opacity:.9}
-.movies-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 28px}
-.movies-chip{background:#f3f4f6;border:1px solid #e5e7eb;border-radius:999px;padding:6px 12px;font-weight:600;text-decoration:none;color:#374151}
-.movies-chip:hover{background:#e5e7eb;border-color:#d1d5db}
-.movies-section{border:1px solid #e6e6e6;border-radius:12px;padding:14px 16px;margin:18px 0}
-.movies-links{margin:0;padding-left:18px}
-.movies-links li{margin:2px 0}
+.mv{max-width:1100px;margin:0 auto;font-family:'Open Sans',sans-serif}
+.mv-note{max-width:640px;margin:0 auto 28px;text-align:center;font-family:'Lora',serif}
+.mv-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:36px}
+.mv-bar button{border:1px solid var(--nen-line);background:rgba(255,255,255,.7);color:#404040;border-radius:6px;padding:7px 14px;font-size:.875rem;font-weight:600;line-height:1.4}
+.mv-bar button:hover{background:#fff}
+.mv-bar button[aria-pressed=true]{background:#404040;border-color:#404040;color:#fff}
+.mv-bar input{margin-left:auto;width:220px;border:1px solid var(--nen-line);background:rgba(255,255,255,.85);border-radius:6px;padding:7px 12px;font-size:.875rem;line-height:1.4;color:#404040}
+.mv-group{margin-bottom:44px;scroll-margin-top:80px}
+.mv-group h2{font-size:1.375rem;margin:0 0 16px}
+.mv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px;list-style:none;margin:0;padding:0}
+.mv-grid a{display:block;color:#404040;text-decoration:none}
+.mv-pic{display:block;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:var(--nen-line)}
+.mv-pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.mv-grid a:hover img{transform:scale(1.04)}
+.mv-ten{display:block;margin-top:10px;font-weight:700;font-size:1.0625rem;line-height:1.35}
+.mv-grid a:hover .mv-ten{color:#0069c2}
+.mv-so{display:block;font-size:.875rem;color:#5c5c5c}
+.mv-nam{white-space:nowrap}
+.mv-grid a:focus-visible,.mv-bar :focus-visible{outline:3px solid #008aff;outline-offset:3px;border-radius:8px}
+.mv [hidden]{display:none!important}
+.mv-trong{text-align:center}
+@media (max-width:767px){
+  .mv-bar{flex-wrap:nowrap;overflow-x:auto;margin:0 -15px 28px;padding:4px 15px;scrollbar-width:none}
+  .mv-bar button{flex:none}
+  .mv-bar input{order:-1;flex:none;width:150px;margin:0;font-size:16px}
+  .mv-grid{grid-template-columns:1fr 1fr;gap:20px 12px}
+  .mv-ten{font-size:.9375rem}
+  .mv-so{font-size:.8125rem}
+}
+@media (prefers-reduced-motion:reduce){.mv-pic img{transition:none}}
 </style>
 
-<div class="movies-hero">
-  <h2>Đại sảnh Điện ảnh</h2>
-  <p>Tóm tắt và thứ tự xem các loạt phim, chia theo thể loại.</p>
+<div class="mv">
+<p class="mv-note">Bài nào cũng kể cả đoạn kết. Phim chưa xem thì bạn chỉ nên đọc phần mở đầu và lưu ý về thứ tự xem.</p>
+
+<div class="mv-bar">
+<button type="button" data-loc="" aria-pressed="true">Tất cả</button>
+{% for n in site.data.movies %}<button type="button" data-loc="{{ n.id }}" aria-pressed="false">{{ n.ten }}</button>
+{% endfor %}<input type="search" id="mv-tim" placeholder="Tìm tên phim" aria-label="Tìm tên phim">
 </div>
 
-Mỗi bài tóm tắt trọn một loạt phim, có kể cả đoạn kết. Phim nào chưa xem thì bạn chỉ nên đọc phần mở đầu và lưu ý về thứ tự xem.
-
-<div class="movies-chips">
-  <a class="movies-chip" href="#superhero">Superhero</a>
-  <a class="movies-chip" href="#fantasy">Fantasy</a>
-  <a class="movies-chip" href="#sci-fi">Sci‑Fi</a>
-  <a class="movies-chip" href="#action">Action</a>
-  <a class="movies-chip" href="#horror">Horror</a>
+{% for n in site.data.movies %}
+<section class="mv-group" id="{{ n.id }}">
+<h2>{{ n.ten }}</h2>
+<ul class="mv-grid">
+{% for p in n.phim %}<li data-ten="{{ p.ten | escape }} {{ p.tim }}"><a href="{{ '/blogs/' | append: p.slug | append: '/' | relative_url }}"><span class="mv-pic"><img src="{{ '/assets/img/movies/' | append: p.slug | append: '.webp' | relative_url }}" alt="" width="640" height="360"></span><span class="mv-ten">{{ p.ten | escape }}</span><span class="mv-so">{{ p.so }}{% if p.nam %} · <span class="mv-nam">{{ p.nam }}</span>{% endif %}</span></a></li>
+{% endfor %}</ul>
+</section>
+{% endfor %}
+<p class="mv-trong" role="status" hidden>Chưa có bài về phim này.</p>
 </div>
 
-<h3 id="superhero">Superhero</h3>
-Marvel, DC và X-Men. Đây là nhóm có nhiều phim nhất, nên phần đáng xem trước là thứ tự.
-
-<div class="movies-section">
-  <ul class="movies-links">
-    <li><a href="{% link blogs/mavel.md %}">Marvel</a></li>
-    <li><a href="{% link blogs/dc-universe.md %}">DC Universe</a></li>
-    <li><a href="{% link blogs/x-men.md %}">X-Men</a></li>
-  </ul>
-</div>
-
-<h3 id="fantasy">Fantasy</h3>
-Phép thuật, vương quốc và ma cà rồng. Hai bộ tiểu thuyết Trung Hoa là Thủy Hử và Tam Quốc cũng nằm ở đây.
-
-<div class="movies-section">
-  <ul class="movies-links">
-    <li><a href="{% link blogs/game-of-thrones.md %}">Game of Thrones</a></li>
-    <li><a href="{% link blogs/the-lord-of-the-rings.md %}">The Lord of the Rings</a></li>
-    <li><a href="{% link blogs/harry-potter.md %}">Harry Potter</a></li>
-    <li><a href="{% link blogs/the-witcher.md %}">The Witcher</a></li>
-    <li><a href="{% link blogs/thuy-hu.md %}">Thủy Hử</a></li>
-    <li><a href="{% link blogs/tam-quoc-dien-nghia.md %}">Tam Quốc Diễn Nghĩa</a></li>
-    <li><a href="{% link blogs/pirates-of-the-caribbean.md %}">Pirates of the Caribbean</a></li>
-    <li><a href="{% link blogs/twilight-saga.md %}">Twilight Saga</a></li>
-    <li><a href="{% link blogs/jumanji.md %}">Jumanji</a></li>
-  </ul>
-</div>
-
-<h3 id="sci-fi">Sci‑Fi</h3>
-Từ những thiên hà xa xôi đến thị trấn Hawkins.
-
-<div class="movies-section">
-  <ul class="movies-links">
-    <li><a href="{% link blogs/star-wars.md %}">Star Wars</a></li>
-    <li><a href="{% link blogs/avatar.md %}">Avatar</a></li>
-    <li><a href="{% link blogs/stranger-things.md %}">Stranger Things</a></li>
-    <li><a href="{% link blogs/the-matrix.md %}">The Matrix</a></li>
-    <li><a href="{% link blogs/the-maze-runner.md %}">The Maze Runner</a></li>
-    <li><a href="{% link blogs/dune.md %}">Dune</a></li>
-    <li><a href="{% link blogs/planet-of-the-apes.md %}">Planet of the Apes</a></li>
-  </ul>
-</div>
-
-<h3 id="action">Action</h3>
-Hai loạt phim xe cộ, một bên là đường phố, một bên là sa mạc.
-
-<div class="movies-section">
-  <ul class="movies-links">
-    <li><a href="{% link blogs/fast-and-furious.md %}">Fast & Furious</a></li>
-    <li><a href="{% link blogs/mad-max.md %}">Mad Max</a></li>
-  </ul>
-</div>
-
-<h3 id="horror">Horror/Thriller</h3>
-Zombie và một bác sĩ tâm lý không nên nhận lời mời ăn tối.
-
-<div class="movies-section">
-  <ul class="movies-links">
-    <li><a href="{% link blogs/resident-evil.md %}">Resident Evil</a></li>
-    <li><a href="{% link blogs/hannibal.md %}">Hannibal</a></li>
-  </ul>
-</div>
+<script>
+(function () {
+  var nut = [].slice.call(document.querySelectorAll('.mv-bar button')), o = document.getElementById('mv-tim');
+  var nhom = [].slice.call(document.querySelectorAll('.mv-group')), trong = document.querySelector('.mv-trong'), loc = '';
+  function gon(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'); }
+  function ve() {
+    var q = gon(o.value.trim()), con = 0;
+    nhom.forEach(function (g) {
+      var n = 0;
+      [].forEach.call(g.querySelectorAll('li'), function (li) {
+        var hien = (!loc || g.id === loc) && gon(li.getAttribute('data-ten')).indexOf(q) > -1;
+        li.hidden = !hien;
+        if (hien) n++;
+      });
+      g.hidden = !n;
+      con += n;
+    });
+    trong.hidden = con > 0;
+    nut.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-loc') === loc); });
+  }
+  nut.forEach(function (b) { b.addEventListener('click', function () { loc = b.getAttribute('data-loc'); ve(); }); });
+  o.addEventListener('input', function () { loc = ''; ve(); });
+})();
+</script>

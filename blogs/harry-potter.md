@@ -13,6 +13,8 @@ _Đây là bộ phim đầu tiên trong loạt phim Harry Potter, mang đến ch
 
 ![anh](/assets/img/harry-potter-1.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/l91Km49W9qI" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Câu chuyện bắt đầu tại số 4 đường Privet Drive, nơi cậu bé mồ côi Harry Potter phải sống trong sự hắt hủi và ngược đãi của gia đình dì dượng Dursley suốt 10 năm. Harry phải ngủ trong gầm cầu thang, mặc quần áo cũ và không hề biết gì về thân thế thực sự của mình, cho đến sinh nhật lần thứ 11, khi những bức thư gửi bằng cú bắt đầu tràn ngập ngôi nhà. Sự xuất hiện của gã khổng lồ Rubeus Hagrid cùng câu nói bất hủ: "Harry, con là một phù thủy" đã thay đổi cuộc đời cậu mãi mãi. Harry bàng hoàng biết được cha mẹ mình không phải chết vì tai nạn xe hơi, mà đã hy sinh để bảo vệ cậu khỏi Chúa tể Voldemort — phù thủy hắc ám đáng sợ nhất lịch sử. Harry là người duy nhất sống sót sau lời nguyền chết chóc, để lại vết sẹo hình tia chớp trên trán và khiến Voldemort biến mất.
 
 Harry cùng Hagrid đến Hẻm Xéo để mua sắm trang bị phù thủy, nơi cậu nhận được cây đũa thần nhân lông phượng hoàng và chú cú trắng Hedwig. Tại đây, Harry lần đầu nghe về sự tồn tại của Ngân hàng Gringotts và một vật phẩm bí mật được cất giữ trong hầm số 713. Sau đó, từ sân ga 9 ¾, Harry lên tàu tốc hành Hogwarts và gặp gỡ hai người bạn sẽ cùng mình đi đến cuối cuộc đời: Ron Weasley — cậu bé nhà nghèo vui tính, và Hermione Granger — cô bé gốc Muggle thông minh nhưng có phần hợm hĩnh.
@@ -42,6 +44,8 @@ _Harry Potter và căn phòng bí mật là bộ phim thứ hai được phát h
 
 ![anh](/assets/img/harry-potter-2.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/nE11U5iBnH0" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Hành trình năm học mới của Harry bắt đầu bằng sự xuất hiện của Dobby — một gia tinh có ngoại hình kỳ dị. Dobby liên tục dùng những cách cực đoan như giấu thư từ của bạn bè, làm đổ bánh kem của dì dượng và thậm chí dùng bùa chú lao xe ma thuật để ngăn cản Harry trở lại Hogwarts, cảnh báo rằng một hiểm họa kinh hoàng đang chờ đợi cậu tại trường. Vượt qua sự giam lỏng của gia đình Dursley nhờ chiếc xe bay của ba anh em nhà Weasley, Harry và Ron cuối cùng cũng đến được trường, nhưng phải đối mặt với một giáo sư Phòng chống Nghệ thuật Hắc ám mới đầy hợm hĩnh, bất tài và háo danh — Gilderoy Lockhart.
 
 Không khí rùng rợn bao trùm Hogwarts khi những âm thanh thì thầm ma quái rít lên bên trong các bức tường lâu đài mà chỉ mình Harry nghe thấy. Ngay sau đó, con mèo của thầy giám thị Filch bị hóa đá, bên cạnh dòng chữ viết bằng máu đỏ rực trên tường: "Phòng chứa Bí mật đã được mở. Kẻ thù của Người thừa kế, hãy cẩn thận". Truyền thuyết kể rằng, Salazar Slytherin — một trong bốn nhà sáng lập trường — đã bí mật xây dựng một căn phòng chứa một con quái vật cổ xưa hòng thanh trừng những học sinh không thuần huyết (gốc Muggle). Vì Harry vô tình bộc lộ khả năng Xà khẩu (nói chuyện với rắn) trong một buổi đấu tập, toàn trường bắt đầu nghi ngờ cậu chính là Người thừa kế của nhà Slytherin.
@@ -67,6 +71,8 @@ _Harry Potter và tù nhân Azkaban là phần phim thứ ba trong loạt phim g
 
 ![anh](/assets/img/harry-potter-3.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/VwErvYgoH70" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Hành trình năm thứ ba của Harry bắt đầu bằng một sự cố đầy giận dữ tại nhà Dursley, khi cậu vô tình dùng phép thuật làm thổi phồng bà cô Margie hợm hĩnh như một quả bóng bay vì bà ta dám sỉ nhục cha mẹ cậu. Bỏ trốn khỏi nhà trong đêm tối, Harry được giải cứu bởi chuyến Xe buýt Hiệp sĩ kỳ dị. Tại đây, cậu bàng hoàng biết tin Sirius Black — một tên tội phạm nguy hiểm bậc nhất, kẻ bề tôi trung thành của Chúa tể Voldemort — đã trốn thoát khỏi nhà ngục khét tiếng Azkaban và đang ráo riết săn lùng Harry để trả thù cho chủ nhân.
 
 Để bảo vệ trường Hogwarts, Bộ Pháp thuật đã cử các Giám ngục Azkaban (Dementors) — những sinh vật hắc ám không mặt, chuyên hút đi mọi niềm vui và linh hồn của con người — đến canh giữ xung quanh trường. Những sinh vật này có tác động khủng khiếp đến Harry, khiến cậu liên tục ngất xỉu vì chúng khơi dậy ký ức đau buồn nhất trong tâm trí cậu: tiếng gào thét của mẹ trước khi chết. May mắn thay, năm học này Hogwarts chào đón một giáo sư Phòng chống Nghệ thuật Hắc ám thực tài và nhân hậu — Remus Lupin. Thầy Lupin đã bí mật dạy cho Harry bùa chú Thần hộ mệnh (Expecto Patronum) — phép thuật cấp cao duy nhất có thể đẩy lùi các Giám ngục, với hình dạng là một con hươu đực bạc rực rỡ.
@@ -89,6 +95,8 @@ _Phim có điểm iMDb ~7.9/10, với doanh thu khoảng 808 triệu USD toàn c
 _Harry Potter và chiếc cốc lửa là bộ phim thứ tư trong loạt phim gốc và là năm học thứ tư đầy sóng gió của Harry tại trường Hogwarts, nơi thế giới phù thủy không còn gói gọn trong những bức tường lâu đài Hogwarts mà mở rộng ra toàn cầu với những cuộc tranh tài khốc liệt và sự trỗi dậy kinh hoàng của bóng tối._
 
 ![anh](/assets/img/harry-potter-4.webp)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/80kuiBq95So" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Mùa hè của Harry bắt đầu bằng những cơn ác mộng rùng rợn về một căn nhà hoang, nơi Chúa tể Voldemort cùng thuộc hạ thân tín Peter Pettigrew đang âm mưu một kế hoạch quỷ quyệt. Cậu tìm thấy niềm vui ngắn ngủi khi cùng gia đình Weasley và Hermione tham dự trận Chung kết Quidditch Thế giới. Thế nhưng, đêm hội nhanh chóng biến thành bạo loạn khi các Tử thần Thực tử (Tay sai của Voldemort) xuất hiện thiêu rụi các lều trại và phóng lên bầu trời Dấu hiệu Hắc ám — điềm báo kinh hoàng cho sự trở lại của bạo chúa.
 
@@ -123,6 +131,8 @@ _Harry Potter và Hội Phượng hoàng là phần thứ năm trong loạt Harr
 
 ![anh](/assets/img/harry-potter-5.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/LLAaW1EgyY8" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Hành trình năm thứ năm của Harry bắt đầu bằng một cuộc tấn công bất ngờ của hai Giám ngục Azkaban ngay tại thị trấn Little Whinging. Để cứu mạng người anh họ Dudley, Harry buộc phải sử dụng bùa Thần hộ mệnh trước mặt Muggle. Hành động này lập tức bị Bộ Pháp thuật đẩy lên thành tội trạng lớn nhằm trục xuất cậu khỏi thế giới phù thủy. Giữa cơn bão dư luận, Harry được giải cứu và đưa đến căn nhà số 12 quảng trường Grimmauld — tổng hành dinh bí mật của Hội Phượng Hoàng, một tổ chức chống Voldemort do thầy Dumbledore tái lập, nơi cậu được đoàn tụ với cha đỡ đầu Sirius Black. Dù được tuyên trắng án trong phiên tòa tại Bộ nhờ sự can thiệp của Dumbledore, Harry nhận ra Bộ trưởng Cornelius Fudge đang điên cuồng chối bỏ sự trở lại của Voldemort vì nỗi sợ mất ghế quyền lực.
 
 Để kiểm soát trường Hogwarts và dập tắt "tin đồn", Bộ Pháp thuật đã cử Dolores Umbridge — một mụ phù thủy mang vẻ ngoài hồng phấn giả tạo nhưng bản chất là một kẻ phát xít bạo ngược — về làm giáo sư môn Phòng chống Nghệ thuật Hắc ám kiêm Kiểm sát viên tối cao. Umbridge ban bố hàng loạt đạo luật độc tài, cấm học sinh thực hành phép thuật chiến đấu và dùng một cây bút lông hắc ám khắc máu để tra tấn thể xác Harry, để lại vết sẹo "Tôi không được nói dối" trên mu bàn tay cậu.
@@ -147,6 +157,8 @@ _Phim có điểm iMDb ~7.5/10, doanh thu khoảng 942 triệu USD toàn cầu._
 _Harry Potter và hoàng tử lai là bộ phim thứ sáu được phát hành. Khi Harry bước vào năm thứ sáu tại trường phù thủy và phép thuật Hogwarts, cậu bắt đầu thực sự trưởng thành sau khi đối mặt với nhiều cái chết hơn. Đây là phần phim lột trần quá khứ của Chúa tể Hắc ám và chuẩn bị cho hồi kết toàn diện của cuộc chiến._
 
 ![anh](/assets/img/harry-potter-6.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/tAiy66Xrsz4" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Mở đầu phim, thế giới không còn an toàn khi các Tử thần Thực tử tràn xuống cả thế giới Muggle, phá hủy cầu Millennium ở London. Giữa tình thế loạn lạc, thầy Dumbledore đích thân đến đón Harry, đưa cậu đi thuyết phục một cựu giáo sư của trường là Horace Slughorn trở lại giảng dạy. Cùng lúc đó, tại hẻm Đường Bàn Tay, một liên minh hắc ám được thiết lập khi mẹ của Draco Malfoy ép thầy Severus Snape phải lập Lời thề Bất khả bội (Unbreakable Vow): cam kết sẽ bảo vệ Draco và thay gã thực hiện một nhiệm vụ bí mật do Voldemort giao phó nếu gã thất bại.
 
@@ -175,6 +187,8 @@ _Trong phần này, Harry, Hermione và Ron bắt đầu bước vào thế gi�
 
 ![anh](/assets/img/harry-potter-7.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/Su1LOpjvdZ4" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Mở đầu phim là bầu không khí ngột ngạt khi Bộ Pháp thuật sụp đổ và các Tử thần Thực tử bắt đầu cuộc thanh trừng những phù thủy gốc Muggle. Để đảm bảo an toàn cho Harry khi rời khỏi nhà Dursley, Hội Phượng hoàng đã thực hiện kế hoạch "Bảy Harry Potter" bằng thuốc Đa dịch. Một cuộc đại chiến trên không trung bùng nổ, dẫn đến những mất mát đau thương đầu tiên: chú cú Hedwig hy sinh để bảo vệ chủ và Thần Sáng Mắt Điên Moody tử nạn. Tại đám cưới của Bill Weasley và Fleur Delacour, tin dữ ập đến: "Bộ đã đổ. Bộ trưởng đã chết. Chúng đang đến". Bộ ba lập tức độn thổ chạy trốn đến London, bắt đầu hành trình đơn độc.
 
 Trong quá trình tìm kiếm, họ phát hiện ra kẻ có ký danh R.A.B chính là Regulus Arcturus Black (em trai Sirius). Chiếc mề đay thật hiện đang nằm trong tay mụ phù thủy độc ác Dolores Umbridge. Cả ba đã thực hiện một màn đột kích nghẹt thở vào tận hang ổ Bộ Pháp thuật bằng thuốc Đa dịch để lấy lại chiếc mề đay. Tuy nhiên, họ không thể tiêu diệt được nó vì chiếc mề đay mang một lời nguyền hắc ám, dần dần gặm nhấm tâm trí và gây ra sự chia rẽ trầm trọng giữa ba người bạn. Đỉnh điểm là khi Ron, dưới tác động của món đồ hắc ám và sự mệt mỏi, đã nảy sinh ghen tuông và giận dữ, quyết định rời bỏ Harry và Hermione giữa rừng sâu.
@@ -202,6 +216,8 @@ _Phim có điểm iMDb ~7.7/10, doanh thu khoảng 977 triệu USD toàn cầu._
 Chương kết đại lộ và vĩ đại nhất của toàn bộ thiên sử thi, Harry Potter and the Deathly Hallows – Part 2 (2011), đưa khán giả thẳng vào trung tâm của cuộc chiến tổng lực. Không còn là những cuộc trốn chạy, mỗi bước đi giờ đây đều đổi bằng máu và sự hy sinh để chấm dứt triều đại hắc ám của Chúa tể Voldemort.
 
 ![anh](/assets/img/harry-potter-8.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/5NYt1qirBWg" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Sau cái chết xé lòng của gia tinh Dobby, bộ ba Harry, Ron và Hermione lập tức vạch ra một kế hoạch đột kích điên rồ vào Ngân hàng Phù thủy Gringotts. Nhờ sự giúp đỡ của yêu tinh Griphook và thuốc Đa dịch, họ thâm nhập thành công vào hầm vàng của Bellatrix Lestrange để lấy đi Trường sinh Linh giá tiếp theo: Chiếc cúp vàng của Helga Hufflepuff. Bị phát hiện và bao vây, bộ ba đã thực hiện một màn đào tẩu ngoạn mục khi giải thoát và cưỡi trên lưng con rồng mù khổng lồ hung dữ, lao vút qua mái vòm ngân hàng bay về phía tự do.
 

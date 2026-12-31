@@ -15,6 +15,8 @@ Khởi đầu từ những vùng ám ảnh sâu thẳm nhất trong tâm trí co
 
 ![anh](/assets/img/hannibal-1.webp)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/Hride8sAhBY" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Câu chuyện bắt đầu khi Will Graham, một giảng viên đặc biệt của FBI, sở hữu một khả năng thiên bẩm nhưng cũng là lời nguyền định mệnh: sự thấu cảm thuần túy. Will có thể tái hiện lại chính xác suy nghĩ, cảm xúc và phương thức gây án của những kẻ sát nhân hàng loạt bằng cách tự đặt mình vào vị trí của chúng mỗi khi bước vào hiện trường vụ án. Chính năng lực này đã khiến tâm lý của Will luôn mấp mé bên bờ vực của sự điên loạn. Nhận thấy sự bế tắc của FBI trước hàng loạt vụ mất tích bí ẩn của các nữ sinh, Đặc vụ cấp cao Jack Crawford đã kéo Will ra thực địa để săn lùng kẻ sát nhân có biệt danh "Gã đồ tể Minnesota" (Minnesota Shrike).
 
 Để bảo vệ tâm trí vốn dĩ rất mỏng manh của Will khỏi sự gặm nhấm của bóng tối, Jack Crawford đã mời bác sĩ Hannibal Lecter — một nhà tâm thần học danh tiếng, một người có gu thẩm mỹ đỉnh cao về âm nhạc cổ điển, hội họa và đặc biệt là nghệ thuật ẩm thực quý tộc — làm cố vấn tâm lý cho Will. Thế nhưng, Jack không hề biết rằng mình vừa đưa con cừu non vào thẳng hang cọp. Bác sĩ Hannibal Lecter chính là "Gã đồ tể xứ Chesapeake" (Chesapeake Ripper) — kẻ sát nhân hàng loạt ăn thịt người tàn bạo, kẻ luôn biến nội tạng của các nạn nhân thành những món ăn xa hoa để chiêu đãi chính giới cảnh sát và các đối tác thượng lưu.
@@ -36,6 +38,8 @@ Mùa hai bùng nổ thành một ván cờ lật ngửa đầy tàn nhẫn, nơi
 
 ![anh](/assets/img/hannibal-2.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/ElZHh_vhxW0" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Giai đoạn đầu của mùa phim đặt Will Graham vào tình thế cô độc tuyệt đối trong phòng giam. Bị bủa vây bởi sự hoài nghi của Jack Crawford và Alana Bloom, Will buộc phải dùng chính tư duy thấu cảm của mình để xâu chuỗi lại những ký ức vụn vỡ bị Hannibal xóa nhòa bằng thuật thôi miên. Khi nhận ra Hannibal không chỉ đẩy mình vào tù mà còn là kẻ ăn thịt người đứng sau mọi tội ác, Will quyết định thay đổi chiến thuật. Không còn là một con cừu non cam chịu, anh dùng một sát thủ cuồng tín để mưu sát Hannibal ngay tại hồ bơi nhưng thất bại, một hành động khiến Hannibal nhận ra "người bạn" của mình đã hoàn toàn thức tỉnh. Cùng lúc đó, Beverly Katz — chuyên gia pháp y duy nhất tin tưởng Will — đã lén lút đột kích vào tầng hầm nhà Hannibal. Cô bàng hoàng phát hiện ra sự thật kinh hoàng dưới ánh đèn tối nhưng chưa kịp thoát thân đã bị Hannibal hạ sát, cơ thể cô bị cắt lát hoàn hảo thành những tấm kính giải phẫu học trưng bày giữa đài triển lãm, một thông điệp thách thức đầy ngạo nghễ gửi đến FBI.
 
 Bước ngoặt của mùa phim diễn ra khi những bằng chứng ngoại phạm bất ngờ xuất hiện giúp Will Graham được tuyên án vô tội và trả tự do. Thay vì bỏ trốn, Will chọn cách dấn thân thẳng vào hang cọp. Anh quay lại phòng trị liệu của Hannibal, bắt đầu một trò chơi gián điệp hai mặt nguy hiểm nhất lịch sử: giả vờ buông bỏ hận thù để Hannibal "gieo mầm" lại từ đầu, nhằm dụ gã để lộ bản chất quái thú trước ánh sáng pháp luật. Để chứng minh lòng trung thành giả tạo và sự tha hóa của mình, Will thậm chí đã ra tay kết liễu Randall Tier — một kẻ sát nhân tâm thần được Hannibal phái đến thử thách anh — rồi mang một phần cơ thể của hắn đến bày biện thành một tác phẩm nghệ thuật hoang dã cùng bộ xương thú, và cùng Hannibal chia sẻ một bữa tối chế biến từ chính thịt của Randall.
@@ -52,6 +56,8 @@ Mùa phim khép lại trong sự câm lặng tuyệt vọng khi Will, Jack, Alan
 
 ### Mùa 3: Hồi kết của một bản giao hưởng chết chóc
 ![anh](/assets/img/hannibal-1.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/gnzXnTfv78k" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Mùa cuối cùng đưa khán giả đến với thủ đô Florence, Ý hoa lệ, nơi Hannibal Lecter đang ẩn mình dưới danh tính giả là một giáo sư lịch sử nghệ thuật, tận hưởng cuộc sống xa hoa bên cạnh người tình kiêm bác sĩ tâm lý Bedelia du Maurier. Thế nhưng, bản chất quái thú của gã đồ tể không thể bị che giấu; Hannibal tiếp tục giết người và biến họ thành những tác phẩm nghệ thuật trưng bày giữa các thánh đường cổ kính như một lời thách thức gửi về bên kia đại dương. Trải qua cái chết hụt trong đêm mưa, Will Graham cùng Jack Crawford và Alana Bloom — những người sống sót thần kỳ với những vết sẹo chằng chịt trên cơ thể và tâm hồn — dấn thân vào cuộc săn lùng xuyên lục địa. Khi Will và Hannibal hội ngộ tại một bảo tàng ở Ý, thay vì nổ súng, họ lại chìm vào những lời tự sự đầy triết lý, để rồi Hannibal bị bắt giữ không phải vì FBI xuất sắc, mà vì gã tự nguyện đầu hàng ngay trước mặt Will, chấp nhận bị giam cầm suốt đời chỉ để đảm bảo rằng Will sẽ luôn biết gã đang ở đâu.
 

@@ -16,6 +16,8 @@ Frodo Baggins, một hobbit ở vùng Shire, thừa kế chiếc nhẫn mà Chú
 
 ![anh](/assets/img/the-lord-of-the-rings-1.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/V75dMMIW2B4" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Câu chuyện bắt đầu tại vùng đất Trung Địa (Middle-earth), nơi một thế lực hắc ám cổ xưa đang trỗi dậy. Hàng ngàn năm trước, Chúa tể bóng tối Sauron đã rèn nên Chiếc Nhẫn Quyền Năng (One Ring) để thống trị tất cả các chủng tộc. Trong trận chiến cuối cùng giữa liên minh loài người và tiên tộc, hoàng tử Isildur đã chặt đứt ngón tay Sauron, chiếm lấy chiếc nhẫn nhưng lại không tiêu hủy nó, để rồi bị nó tha hóa và cuối cùng đánh mất chiếc nhẫn xuống dòng sông.
 
 Sau 2.500 năm, chiếc nhẫn được tìm thấy bởi sinh vật tên Gollum, rồi lại rơi vào tay Bilbo Baggins – một người Hobbit bình dị tại vùng Shire. Vào tiệc sinh nhật lần thứ 111 của Bilbo, phù thủy Gandalf Xám đến thăm và phát hiện ra bản chất thực sự của chiếc nhẫn. Ông yêu cầu Bilbo để lại chiếc nhẫn cho người cháu trai, Frodo Baggins, và rời đi.
@@ -45,6 +47,8 @@ Liên minh đã tan rã, nhưng sứ mệnh cứu lấy Trung Địa chỉ mới
 
 ![anh](/assets/img/the-lord-of-the-rings-2.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/LbfMDwc4azU" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Sau khi Liên minh tan rã ở thác Rauros, hành trình chia làm ba nhánh riêng biệt, tạo nên những nút thắt đầy kịch tính trong phần phim "The Two Towers".
 
 Frodo và Sam tiếp tục tiến về phía Mordor. Trong bóng tối của vùng đất chết Emyn Muil, họ phát hiện ra mình đang bị Gollum – sinh vật từng sở hữu chiếc Nhẫn – bám đuôi. Sau một cuộc giằng co, Frodo và Sam khống chế được Gollum. Frodo, với sự thương cảm của một người cũng từng mang Nhẫn, đã quyết định tha mạng và biến Gollum thành người dẫn đường đến Núi Diệt Vong.
@@ -73,6 +77,8 @@ Trung Địa đang đứng trước ngưỡng cửa của cuộc đại chiến 
 * _Doanh thu toàn cầu: ~1.15 tỉ USD_
 
 ![anh](/assets/img/the-lord-of-the-rings-3.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/r5X-hFf6Bwo" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Phần cuối cùng của thiên anh hùng ca, "The Return of the King", đưa người xem đến đỉnh điểm của sự hy sinh và hy vọng. Mọi con đường đều dẫn về một mục đích cuối cùng: tiêu hủy Chiếc Nhẫn và định đoạt ngai vàng của Gondor.
 

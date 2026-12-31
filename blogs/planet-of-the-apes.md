@@ -13,6 +13,8 @@ Bài này chỉ nói về loạt phim mới. Ba phần đầu theo Caesar, con k
 ### 1. Rise of the Planet of the Apes (2011) – Sự trỗi dậy của Caesar
 ![anh](/assets/img/planet-of-the-apes-3.jpeg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/P1yKN0llkrY" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 _Câu chuyện bắt đầu tại San Francisco, khi Will Rodman, một nhà khoa học tài năng tại tập đoàn dược phẩm Gen-Sys, đang dốc hết tâm huyết vào dự án tìm ra loại thuốc chữa trị bệnh Alzheimer. Hy vọng của anh đặt vào ALZ-112, một loại virus được chỉnh sửa gen nhằm tái tạo tế bào não bị tổn thương. Trong một đợt thử nghiệm trên loài linh trưởng, một cô khỉ chimpanzee đã thể hiện trí tuệ vượt trội, nhưng đột ngột nổi điên và phá hủy phòng thí nghiệm. Sau khi cô bị tiêu diệt, Will phát hiện ra lý do cô hành động hung hãn: cô đang cố bảo vệ đứa con mới sinh của mình. Không nỡ nhìn đứa trẻ bị sát hại, Will lén đưa chú khỉ nhỏ về nhà và đặt tên là Caesar.
 
 Theo thời gian, Caesar bộc lộ trí thông minh vượt bậc – một di sản từ người mẹ đã tiếp xúc với virus. Will yêu thương và nuôi dạy Caesar như con ruột, giúp chú học ngôn ngữ ký hiệu và những thói quen của con người. Tuy nhiên, bản năng hoang dã của Caesar bắt đầu xung đột với thế giới loài người. Sau một sự cố bảo vệ cha của Will, Caesar bị chính quyền bắt đi và tống giam vào một trung tâm chăm sóc linh trưởng. Tại nơi này, Caesar phải chịu đựng sự ngược đãi tàn nhẫn từ những người quản lý, đặc biệt là gã cai ngục Dodge. Trải qua những ngày tháng bị cô lập và chứng kiến sự bất công, niềm tin của Caesar vào "con người" sụp đổ.
@@ -27,6 +29,8 @@ Bộ phim khép lại với hình ảnh đàn khỉ rút lui về khu rừng Mui
 
 ### 2. Dawn of the Planet of the Apes (2014) – Khi hòa bình mong manh vỡ vụn
 ![anh](/assets/img/planet-of-the-apes-4.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/3sHMCRaS3ao" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Mười năm sau sự bùng nổ của đại dịch "Cúm Simian", nhân loại đã lùi vào bóng tối, còn loài khỉ đã xây dựng một đế chế hùng mạnh tại những khu rừng ở Muir Woods. Caesar, giờ đây là một vị thủ lĩnh uy nghiêm và điềm tĩnh, đã dẫn dắt cộng đồng khỉ phát triển ngôn ngữ, luật lệ và tình thân. Tuy nhiên, sự tĩnh lặng của khu rừng bị phá vỡ khi một nhóm người sống sót từ San Francisco, dẫn đầu bởi Malcolm, vô tình chạm trán với tộc khỉ trong nỗ lực tìm kiếm đập thủy điện để khôi phục nguồn điện cho thành phố đang kiệt quệ.
 
@@ -43,6 +47,8 @@ Cuộc chiến kết thúc bằng việc Caesar tống khứ Koba xuống vực 
 ### 3. War for the Planet of the Apes (2017) – Cuộc chiến định mệnh
 ![anh](/assets/img/planet-of-the-apes-5.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/JDcAlo8i2y8" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Sau những đau thương từ cuộc nổi loạn của Koba, thế giới rơi vào vòng xoáy của chiến tranh tổng lực. Nhân loại giờ đây được dẫn dắt bởi một Đại tá tàn bạo, một kẻ cực đoan tin rằng chỉ có sự diệt chủng loài khỉ mới có thể cứu vãn sự tồn tại của con người. Hắn săn lùng Caesar như một con thú, muốn kết thúc mối đe dọa bằng cách tước đi mạng sống của vị thủ lĩnh tinh thần của loài khỉ.
 
 Bi kịch ập đến khi quân đội của Đại tá đột kích bất ngờ vào hang ổ của tộc khỉ trong rừng sâu. Trong cuộc tấn công đẫm máu đó, vợ và con trai cả của Caesar bị sát hại. Nỗi đau mất mát quá lớn đã làm lu mờ lý trí của Caesar; anh gạt bỏ mọi mong muốn hòa bình trước đây và lên đường thực hiện một nhiệm vụ duy nhất: tìm và giết Đại tá. Cuộc hành trình này đưa Caesar đi cùng những người đồng đội thân tín như Maurice, Rocket và Luca, cùng với một cô bé câm tên là Nova mà họ tìm thấy trên đường đi – một đứa trẻ con người bị virus khiến mất đi khả năng nói nhưng lại trở thành biểu tượng của sự thuần khiết.
@@ -57,6 +63,8 @@ Caesar, bị thương nặng sau cuộc chiến, đã cùng đồng loại vư�
 
 ### 4. Kingdom of the Planet of the Apes (2024) – Kỷ nguyên mới bắt đầu
 ![anh](/assets/img/planet-of-the-apes-6.webp)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/XtFI7SNtVpY" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Nhiều thế hệ đã trôi qua kể từ khi Caesar ra đi. Di sản của ông đã trở thành huyền thoại, nhưng qua thời gian, những câu chuyện ấy đã bị bóp méo, thậm chí bị tôn giáo hóa thành những giáo điều sai lệch. Loài khỉ giờ đây đã chia thành nhiều bộ tộc khác nhau, trong khi loài người đã thoái hóa hoàn toàn, trở thành những sinh vật hoang dã, câm lặng và bị săn đuổi như thú vật.
 

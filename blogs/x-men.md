@@ -13,6 +13,8 @@ Các phim không ra theo trình tự câu chuyện, và Days of Future Past còn
 ### 1. Dị nhân: Thế hệ đầu tiên – X-Men first class (2011)
 ![anh](/assets/img/x-men-1.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/kyQKi5-k0UU" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 _Phim X-Men: First Class là phần tiền truyện của loạt phim X-Men, được đạo diễn bởi Matthew Vaughn. Mặc dù không phải là phần phim đầu tiên về X-Men được ra mắt, nhưng theo thứ tự xem phim X-Men, X-Men: First Class là tập đầu tiên, đặt nền móng cho câu chuyện phức tạp của các dị nhân._
 
 Bối cảnh của phim đưa khán giả trở về thập niên 1960, thời điểm mà Charles Xavier và Erik Lehnsherr vẫn còn là những thanh niên trẻ tuổi, chưa phải là Giáo sư X hay Magneto đối đầu nhau, mà là những người bạn thân thiết cùng chung chí hướng.
@@ -34,6 +36,8 @@ Phim khép lại với hình ảnh Erik, giờ đây mang tên Magneto, đeo chi
 ### 2. Dị nhân: Ngày cũ của tương lai – X-Men: Days of Future Past (2014)
 ![anh](/assets/img/x-men-2.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/pK2zYHWDZKo" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Trong một tương lai tăm tối, thế giới đã trở thành vùng đất chết dưới sự thống trị của những Sentinel – những robot săn lùng dị nhân được tạo ra bởi tập đoàn của Bolivar Trask. Những dị nhân còn sót lại, dẫn đầu bởi Giáo sư X và Magneto, bị dồn vào đường cùng và đối mặt với nguy cơ tuyệt chủng. Trong nỗ lực cuối cùng, Kitty Pryde sử dụng khả năng của mình để gửi ý thức của Wolverine về quá khứ – thời điểm năm 1973 – với hy vọng ngăn chặn sự kiện khởi đầu cho thảm họa: vụ Raven (Mystique) ám sát Bolivar Trask. Sự kiện đó không chỉ khiến cô bị bắt mà còn là bằng chứng để chính phủ Mỹ phê duyệt chương trình Sentinel, đồng thời lấy đi DNA của Raven để cải tiến những cỗ máy giết người đó trở nên bất khả chiến bại.
 
 Khi tỉnh dậy ở năm 1973, Wolverine nhận ra mình đang ở giữa một thế giới đầy hỗn loạn. Anh tìm đến Charles Xavier lúc này đang là một kẻ nát rượu, mất hết niềm tin và năng lực do tác dụng phụ của huyết thanh giúp ông đi lại được, đồng thời hoàn toàn suy sụp sau khi Raven rời bỏ ông để theo đuổi con đường riêng. Sau khi thuyết phục được Charles, Wolverine cùng ông đột nhập vào nhà tù đặc biệt an ninh nhất để giải cứu Erik (Magneto) khỏi sự giam cầm vì tội ám sát Tổng thống Kennedy. Dù ban đầu không hòa thuận, ba người họ miễn cưỡng bắt tay nhau để tìm cách ngăn chặn Raven trước khi cô ra tay giết Trask tại hội nghị hòa bình ở Paris.
@@ -49,6 +53,8 @@ Cái kết của sự kiện này làm thay đổi toàn bộ dòng thời gian.
 ### 3. Người Sói – X-Men Origins: Wolverine (2009)
 ![anh](/assets/img/x-men-3.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/kd6zYnHwQWA" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Cuối thế kỷ 19, khi hai anh em James và Victor Creed bộc lộ năng lực đột biến sau một biến cố gia đình kinh hoàng. Họ cùng nhau trải qua hơn một thế kỷ chiến đấu trong mọi cuộc chiến lớn của nhân loại, từ Nội chiến Mỹ, Thế chiến I, Thế chiến II cho đến Chiến tranh Việt Nam. Sức mạnh hồi phục siêu tốc và bộ móng vuốt xương khiến họ trở thành những chiến binh bất khả chiến bại, nhưng cũng dần biến Victor thành một kẻ sát nhân tàn bạo, mất hết tính người, trong khi James bắt đầu cảm thấy mệt mỏi với sự chém giết.
 
 Trong một nhiệm vụ tại Việt Nam, họ bị một sĩ quan tên William Stryker chiêu mộ vào "Đội X" – một tổ chức mật bao gồm những dị nhân hùng mạnh như Deadpool, Agent Zero, Blob và Wraith. Tuy nhiên, khi chứng kiến sự độc ác vô nhân đạo của Stryker trong việc tìm kiếm một loại khoáng vật quý hiếm tại Châu Phi, James đã quyết định rời bỏ đội ngũ để tìm một cuộc sống bình yên. Anh lấy tên là Logan, chuyển đến Canada làm việc trong ngành khai thác gỗ và bắt đầu mối tình sâu đậm với cô giáo tên Kayla Silverfox.
@@ -63,6 +69,8 @@ Tại một hòn đảo bí mật, Logan và Victor đã phải gác lại mâu 
 
 ### 4. Dị nhân 7: Khải huyền – X-Men: Apocalypse (2016)
 ![anh](/assets/img/x-men-4.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/PfBVIHgQbYk" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Apocalypse đưa chúng ta đến năm 1983, mười năm sau sự kiện "Ngày cũ của tương lai". Thế giới lúc này đã bắt đầu chấp nhận sự tồn tại của dị nhân. Tuy nhiên, một hiểm họa cổ xưa đã trỗi dậy: En Sabah Nur, hay còn gọi là Apocalypse – dị nhân đầu tiên của nhân loại, kẻ được tôn thờ như một vị thần từ thời Ai Cập cổ đại. Sau hàng ngàn năm bị chôn vùi trong đống đổ nát, hắn tỉnh giấc và kinh hãi trước một thế giới mà hắn cho là đã mục nát, xa rời quy luật "kẻ mạnh thống trị kẻ yếu".
 
@@ -80,6 +88,8 @@ Sau trận chiến, thế giới dần hồi phục. Magneto và Jean giúp xây
 
 ### 5. X-Men: Phượng hoàng bóng tối – X-Men: Dark Phoenix (2019)
 ![anh](/assets/img/x-men-5.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/1-q8C_c-nlM" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 X-Men: Dark Phoenix là chương khép lại dòng thời gian của thế hệ dị nhân trẻ tuổi, tập trung hoàn toàn vào bi kịch của Jean Grey khi sức mạnh Phượng Hoàng (Phoenix) bộc phát ngoài tầm kiểm soát.
 
@@ -100,6 +110,8 @@ Cái chết của Jean mang lại sự hòa bình cho dị nhân. Giáo sư X, s
 ### 6. Dị nhân 1 – X-Men (2000)
 ![anh](/assets/img/x-men-6.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/VNxwlx6etXI" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Ở một thế giới gần tương lai, nơi sự tiến hóa của con người đã tạo ra một phân loài mới: Dị nhân (Mutants). Tuy nhiên, sự xuất hiện của họ không được chào đón; nhân loại sợ hãi những sức mạnh siêu nhiên và chính phủ đang cân nhắc thông qua "Đạo luật đăng ký dị nhân" nhằm kiểm soát họ.
 
 Trong bối cảnh căng thẳng đó, hai tư tưởng đối lập nảy sinh: Giáo sư Charles Xavier, người tin vào sự chung sống hòa bình giữa người và dị nhân thông qua ngôi trường dành cho những người trẻ đặc biệt; và Magneto, kẻ tin rằng dị nhân là bước tiến hóa cao hơn và con người sẽ sớm tìm cách tiêu diệt họ, nên ông thành lập "Hội Anh Em" để phản kháng bằng bạo lực.
@@ -118,6 +130,8 @@ Bộ phim kết thúc với hình ảnh Giáo sư X đến thăm Magneto trong t
 
 ### 7. Dị nhân 2: Liên minh dị nhân – X2: X-Men United (2003)
 ![anh](/assets/img/x-men-7.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/luHcOYS1HxQ" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Mở đầu bằng một sự kiện chấn động: một dị nhân mang tên Nightcrawler đột nhập vào Nhà Trắng và tấn công Tổng thống Mỹ, làm dấy lên làn sóng bài trừ dị nhân dữ dội trên toàn quốc. Đứng đằng sau âm mưu này là William Stryker, một đại tá quân đội đầy dã tâm, kẻ luôn muốn tiêu diệt hoàn toàn giống loài dị nhân.
 
@@ -138,6 +152,8 @@ Bộ phim kết thúc với một nốt trầm bi tráng: sự ra đi của Jean
 ### 8. Dị nhân 3: Phán quyết cuối cùng – X-Men: The last stand (2006)
 ![anh](/assets/img/x-men-8.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/ZQ0v5dXbw7M" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 X-Men: The Last Stand mở đầu với sự kiện công ty dược phẩm Worthington Labs phát triển một loại "thuốc chữa trị" (The Cure), giúp vô hiệu hóa gene X và biến dị nhân trở lại thành người thường. Sự tồn tại của loại thuốc này gây ra sự chia rẽ sâu sắc trong cộng đồng dị nhân: những người coi đây là "phương thuốc cứu rỗi" để hòa nhập, và những người coi đây là một cuộc tấn công tàn bạo vào bản sắc của giống loài mình.
 
 Magneto, với tư tưởng cực đoan, nhanh chóng tập hợp một đội quân đông đảo, tuyên bố rằng thuốc chữa chính là vũ khí của loài người để tiêu diệt dị nhân và kêu gọi một cuộc chiến tổng lực để bảo vệ giống loài. Trong khi đó, Giáo sư X cố gắng xoa dịu tình hình, kêu gọi hòa bình và sự kiềm chế.
@@ -157,6 +173,8 @@ Bộ phim khép lại với viễn cảnh u buồn: Magneto, sau khi bị tiêm 
 ### 9. Người sói Wolverine – The Wolverine (2013)
 ![anh](/assets/img/x-men-9.jpeg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/u1VCP3O8wG0" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Sau những sự kiện đau thương trong X-Men: The Last Stand, Logan (Wolverine) sống ẩn dật trong rừng sâu, bị dày vò bởi nỗi ám ảnh về cái chết của Jean Grey – người mà anh buộc phải kết liễu để cứu thế giới. Cuộc sống của anh bị gián đoạn bởi Yukio, một nữ dị nhân có khả năng nhìn thấy tương lai, người được phái đến để tìm anh theo yêu cầu của Yashida, một ông trùm công nghiệp quyền lực ở Nhật Bản mà Logan từng cứu mạng trong vụ ném bom nguyên tử xuống Nagasaki năm 1945.
 
 Logan đến Tokyo để gặp Yashida đang hấp hối. Yashida đề nghị một "món quà" cho Logan: ông ta muốn chuyển khả năng hồi phục của anh sang cho mình để có thể sống mãi, đổi lại Logan sẽ được giải thoát khỏi gánh nặng bất tử mà anh coi là một lời nguyền. Logan thẳng thừng từ chối. Ngay sau đó, Yashida qua đời. Trong đám tang, một âm mưu ám sát nhắm vào Mariko – cháu gái của Yashida và là người thừa kế tập đoàn – đã nổ ra. Logan liều mình bảo vệ Mariko và phát hiện ra một điều đáng kinh ngạc: khả năng hồi phục của anh đang dần yếu đi, khiến anh trở nên dễ bị tổn thương và đau đớn như một người bình thường.
@@ -171,6 +189,8 @@ Sau trận chiến, Logan quyết định từ bỏ danh hiệu Wolverine để 
 
 ### 10. Deadpool (2016)
 ![anh](/assets/img/x-men-10.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/9vN6DHB6bJc" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Wade Wilson - một cựu đặc nhiệm lực lượng đặc biệt chuyển sang làm lính đánh thuê. Wade là một kẻ lắm lời, bất cần, nhưng cuộc đời anh thay đổi hoàn toàn khi anh gặp và yêu say đắm Vanessa – một cô gái có tâm hồn đồng điệu. Hạnh phúc không kéo dài khi Wade bị chẩn đoán mắc căn bệnh ung thư giai đoạn cuối. Trong lúc tuyệt vọng, anh chấp nhận lời đề nghị của một tổ chức bí ẩn về một chương trình thí nghiệm có khả năng chữa khỏi ung thư và ban cho anh siêu năng lực.
 
@@ -189,6 +209,8 @@ Bộ phim khép lại với màn hòa giải ngọt ngào giữa Deadpool và Va
 ### 11. Deadpool 2 (2018)
 ![anh](/assets/img/x-men-11.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/20bpjtCbCz0" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Cuộc sống của Wade Wilson trở nên đảo lộn khi một bi kịch xảy ra: Vanessa bị sát hại bởi một băng đảng ma túy mà anh không kịp cứu. Chìm trong nỗi đau và sự tuyệt vọng, Wade cố gắng tự sát nhưng nhờ khả năng hồi phục, anh vẫn sống sót. Colossus đã đưa Wade về Học viện X-Men để giúp anh vượt qua nỗi đau, nhưng Wade lại gây rối và cuối cùng bị đưa vào "The Icebox" – một nhà tù giam giữ các dị nhân nguy hiểm, nơi anh bị gắn vòng cổ triệt tiêu năng lực.
 
 Tại đây, Wade gặp Russell Collins (Firefist), một cậu thiếu niên đột biến có khả năng tạo ra lửa nhưng đang bị ngược đãi tàn bạo bởi những nhân viên quản lý nhà tù. Cùng lúc đó, từ tương lai, Cable – một chiến binh cyborg đầy quyền năng – xuất hiện với mục tiêu sát hại Russell. Hóa ra trong tương lai, Russell sẽ trở thành kẻ sát nhân máu lạnh giết cả gia đình Cable.
@@ -205,6 +227,8 @@ Bộ phim khép lại với việc Wade sử dụng thiết bị du hành thời
 
 ### 12. Dị nhân thế hệ mới – The new mutants (2020)
 ![anh](/assets/img/x-men-12.jpeg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/W_vJhUAOFpI" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 **The New Mutants** mang đến một bầu không khí kinh dị, khác biệt hoàn toàn với phong cách hành động siêu anh hùng truyền thống của loạt phim X-Men. Câu chuyện xoay quanh 5 dị nhân trẻ tuổi bị giam giữ tại một cơ sở y tế biệt lập, được điều hành bởi Tiến sĩ Cecilia Reyes. Mỗi người trong số họ đều đang phải đối mặt với những sang chấn tâm lý khủng khiếp liên quan đến năng lực đột biến của mình:
 
@@ -231,6 +255,8 @@ Bộ phim kết thúc với cảnh cả nhóm rời khỏi cơ sở y tế đã 
 ### 13. Logan: Người Sói – Logan (2017)
 ![anh](/assets/img/x-men-13.jpeg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/Div0iP65aZo" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Logan (2017) là chương cuối cùng đầy ám ảnh và bi tráng trong hành trình của người hùng Wolverine. Bối cảnh diễn ra vào năm 2029, thế giới không còn thấy những dị nhân mới ra đời trong suốt 25 năm qua. Logan, giờ đây đã già nua và mệt mỏi, làm tài xế thuê tại Texas để kiếm sống. Khả năng hồi phục của anh đang suy yếu dần do tác động của độc tố Adamantium ngấm vào cơ thể qua nhiều thập kỷ, khiến anh không còn bất tử và thường xuyên phải chịu đựng những cơn đau đớn cùng cực.
 
 Logan sống ẩn dật trong một nhà kho bỏ hoang cùng với Caliban (một dị nhân có khả năng truy vết) và Giáo sư Charles Xavier. Charles lúc này đã hơn 90 tuổi và mắc bệnh thoái hóa não, khiến năng lực thần giao cách cảm của ông trở nên mất kiểm soát, đôi khi gây ra những vụ động kinh tâm linh làm tê liệt mọi người xung quanh, buộc Logan phải giấu ông trong một bể nước kín đáo ở gần biên giới Mexico.
@@ -249,6 +275,8 @@ Trong những giây phút cuối cùng, Logan nằm lại giữa rừng, đượ
 
 ### 14. Deadpool & Wolverine (2024)
 ![anh](/assets/img/x-men-14.webp)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/73_1biulkYk" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Deadpool & Wolverine (2024) tiếp nối câu chuyện sau khi Wade Wilson (Deadpool) sử dụng thiết bị du hành thời gian của Cable để sửa chữa những sai lầm trong quá khứ. Tuy nhiên, hành động này đã khiến anh lọt vào tầm ngắm của Cơ quan Quản lý Phương sai Thời gian (TVA). Wade bị bắt giữ và đưa đến gặp Mr. Paradox, một đặc vụ TVA đang âm mưu xóa sổ dòng thời gian của Wade (Vũ trụ Earth-10005) vì cho rằng sau cái chết của "Logan" (trong phim Logan), vũ trụ này đang dần tàn lụi.
 

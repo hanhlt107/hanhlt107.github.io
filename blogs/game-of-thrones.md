@@ -15,6 +15,8 @@ Bắt đầu từ vùng viễn Bắc lạnh lẽo, nơi những bóng ma trắng
 
 ![anh](/assets/img/game-of-thrones-season-1.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/bjqEWgDVPe0" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Tại thành Winterfell, lãnh chúa Ned Stark — một người đàn ông chính trực và trọng danh dự — nhận được lời đề nghị không thể từ chối từ người bạn thân nhất của mình, Vua Robert Baratheon: trở thành "Bàn tay của Vua" để giúp ông cai trị vương quốc sau cái chết bí ẩn của người tiền nhiệm Jon Arryn. Bi kịch ập đến ngay trước chuyến đi khi cậu bé Bran Stark vô tình bắt gặp cảnh loạn luân giữa Hoàng hậu Cersei Lannister và người anh song sinh Jaime Lannister, dẫn đến việc Jaime lạnh lùng đẩy cậu bé ngã từ tháp cao xuống đất để bịt đầu mối, khiến Bran bị liệt vĩnh viễn.
 
 Khi Ned Stark cùng hai con gái Sansa và Arya tiến về kinh đô King's Landing, anh sớm nhận ra mình đang lọt vào một "hang rắn" của sự dối trá. Tại đây, Ned bắt tay vào điều tra cái chết của Jon Arryn và bàng hoàng phát hiện ra một sự thật chấn động: cả ba đứa con của Hoàng hậu Cersei đều là sản phẩm của mối quan hệ loạn luân với Jaime, đồng nghĩa với việc chúng không có quyền kế vị ngai vàng. Trong lúc đó, ở bên kia eo biển hẹp, cô công chúa lưu vong Daenerys Targaryen bị anh trai mình gả cho thủ lĩnh tộc người ngựa Dothraki — Khal Drogo — để đổi lấy một đội quân hòng chiếm lại vương quốc. Daenerys từ một cô gái yếu đuối dần thức tỉnh quyền lực bên trong mình khi nhận được món quà là ba quả trứng rồng hóa thạch.
@@ -35,6 +37,8 @@ _**Emmy:** 2 chiến thắng (Tyrion – Peter Dinklage & Main Title Design) t�
 Sau cái chết của Robert Baratheon và Eddard Stark, Westeros rơi vào hỗn loạn khi năm người cùng tự xưng vương: Joffrey Baratheon (Lannister) ngồi trên Ngai Sắt; Stannis Baratheon, em trai của Robert, tuyên bố mình là người thừa kế hợp pháp; Renly Baratheon, em trai út, cũng tự xưng vương với sự ủng hộ của gia tộc Tyrell; Robb Stark, "Vua Phương Bắc", nổi dậy để trả thù cho cha mình; và Balon Greyjoy, lãnh chúa của quần đảo Sắt, tuyên bố độc lập._
 
 ![anh](/assets/img/game-of-thrones-season-2.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/AlhHGUfCYw4" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Ván cờ quyền lực giờ đây không còn là những âm mưu trong bóng tối, mà là những cuộc hành quân bạo liệt, những tà thuật hắc ám và những trận đại chiến làm đỏ rực cả dòng sông. Mùa hai thiết lập một bàn cờ quân sự phức tạp với năm thế lực cùng tuyên bố chủ quyền hoặc ly khai khỏi Ngai Sắt. Ngồi trên ngai vàng tại King's Landing là vị vua trẻ bạo chúa Joffrey Baratheon dưới sự nhiếp chính của Thái hậu Cersei, nhưng thực chất vận mệnh kinh đô nằm trong tay Tyrion Lannister — người vừa được cử đến làm Bàn tay của Vua để kìm hãm sự điên rồ của gã cháu trai. Ở phương Bắc, Robb Stark được tôn sùng là "Vua phương Bắc", bách chiến bách thắng trên sa trường và đang giam giữ Jaime Lannister làm con tin. Cùng lúc đó, hai người em trai của cựu vương Robert là Stannis và Renly Baratheon cũng tự xưng vương, tạo nên cuộc nội chiến huynh đệ tương tàn, trong khi Balon Greyjoy ở Quần đảo Sắt chớp thời cơ phát động hạm đội đi đánh chiếm các vùng duyên hải phương Bắc bỏ trống.
 
@@ -59,6 +63,8 @@ _Mùa phim gây chấn động với “Red Wedding” – đám cưới đẫm 
 
 ![anh](/assets/img/game-of-thrones-season-3.jpg)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/nblUgAMoOvU" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Ván cờ quyền lực lúc này không còn là những cuộc dàn trận phân tranh sòng phẳng, mà biến thành một chuỗi những sự phản bội tàn nhẫn, nơi những lời thề danh dự bị nghiền nát dưới chân những kẻ âm mưu. Tại King's Landing, Gia tộc Lannister củng cố quyền lực sau chiến thắng Blackwater bằng cách ép buộc những cuộc hôn nhân chính trị đầy cay đắng: Lãnh chúa Tywin Lannister gả Sansa Stark cho người con trai tật nguyền Tyrion nhằm chiếm đoạt quyền thừa kế phương Bắc, đồng thời ép cô con gái Cersei phải đính hôn với Loras Tyrell, đẩy tất cả vào những chuỗi ngày ngột ngạt và thù hận. Trong khi đó, cô bé Arya Stark sau khi thoát khỏi Harrenhal lại rơi vào tay Hội Anh Em Không Cờ Hiệu rồi tiếp tục bị bắt cóc bởi Sandor Clegane (Chó Săn), gã định mang cô đến thành song thành của nhà Frey để đòi tiền chuộc từ Robb Stark.
 
 Ở bên kia eo biển hẹp, hành trình vươn lên của "Mẹ Rồng" Daenerys Targaryen bứt tốc mạnh mẽ khi cô đặt chân đến Vịnh Nô Lệ. Tại thành phố Astapor, cô đối đầu với gã chủ nô tàn bạo Kraznys để hỏi mua đội quân hoạn binh Bao Dung (Unsullied) gồm 8.000 chiến binh thiện chiến nhất thế giới. Để đổi lấy đội quân, Daenerys chấp nhận giao ra một trong ba đứa con rồng của mình. Thế nhưng, ngay khi chiếc xích điều khiển quân đội vừa chạm tay, Daenerys lật ngược thế cờ bằng màn trình diễn quyền lực kinh điển: cô dõng dạc ra lệnh bằng tiếng Valyria cổ "Dracarys!", khiến chú rồng phun lửa thiêu rụi gã chủ nô, rồi hạ lệnh cho đội quân Unsullied quét sạch toàn bộ vương triều áp bức, giải phóng hàng vạn nô lệ và chính thức sở hữu một lực lượng quân sự trung thành tuyệt đối dưới trướng. Tiếp đà chiến thắng, cô tiến đánh thành Yunkai, thu phục thêm thủ lĩnh lính đánh thuê kiêu hùng Daario Naharis và được hàng vạn nô lệ tôn sùng là "Mhysa" (Mẹ).
@@ -77,6 +83,8 @@ _IMDb 9.0/10_
 Sau thảm kịch Đám Cưới Đỏ, vương triều Lannister tưởng chừng đã hoàn toàn làm chủ Westeros, nhưng những kẻ gieo rắc nợ máu sẽ phải trả giá bằng những cách thảm khốc nhất. Đây là mùa phim của sự trừng phạt, những cuộc đối đầu đỉnh cao và sự sụp đổ của những tượng đài quyền lực dường như không thể lay chuyển.
 
 ![anh](/assets/img/game-of-thrones-season-4.webp)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/xZY43QSx3Fk" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Tại kinh đô King's Landing, bầu không khí vui mừng của Đám Cưới Tím (The Purple Wedding) giữa Vua Joffrey và Margaery Tyrell nhanh chóng biến thành cơn ác mộng. Ngay giữa tiệc cưới, tên vua trẻ bạo chúa Joffrey đột ngột co giật, gương mặt biến dạng thành màu tím ngắt và chết thảm do bị hạ độc. Cersei điên cuồng cáo buộc em trai mình là Tyrion Lannister đã gây ra cái chết này, dẫn đến một phiên tòa bất công nhất lịch sử. Tại đây, sau khi bị chính người tình Shae phản bội bằng những lời khai gian dối, Tyrion đã bùng nổ cơn thịnh nộ, dõng dạc tuyên bố rằng anh ước gì mình đã để quân của Stannis thiêu rụi toàn bộ lũ người vô ơn tại đây, đồng thời yêu cầu một cuộc Xử tử bằng quyết đấu (Trial by combat) để định đoạt số phận.
 
@@ -98,6 +106,8 @@ _**Emmy:** Tổng Emmy tăng mạnh; "Battle of the Bastards" mùa sau thắng t
 Sự sụp đổ của Tywin Lannister đã để lại một khoảng trống quyền lực mênh mông, đẩy Lục địa Westeros vào những chuỗi ngày đen tối, hỗn loạn và bế tắc cùng cực. Đây là mùa phim mà các thế lực cũ bắt đầu suy tàn từ bên trong, trong khi những cuồng giáo hắc ám và các mối đe dọa từ thế giới siêu nhiên trỗi dậy mạnh mẽ hơn bao giờ hết.
 
 ![anh](/assets/img/game-of-thrones-season-5.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/F9Bo89m2f6g" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Tại kinh đô King's Landing, Thái hậu Cersei Lannister cố gắng củng cố quyền lực tối cao của mình bằng cách liên minh với một giáo phái cuồng tín được lãnh đạo bởi High Sparrow (Sẻ Sứ Giả). Cersei trao cho giáo phái này quyền lực vũ trang để thanh trừng những kẻ thù chính trị, mà mục tiêu đầu tiên là Hoàng hậu trẻ Margaery Tyrell và anh trai Loras Tyrell. Thế nhưng, đây chính là quyết định sai lầm nhất cuộc đời Cersei. Con quái vật cuồng giáo do bà ta tạo ra đã quay lại cắn trả khi High Sparrow ra lệnh bắt giam chính Cersei vì những tội lỗi trong quá khứ. Mùa phim chứng kiến một trong những phân cảnh nhục nhã nhất lịch sử điện ảnh khi Cersei buộc phải cắt tóc, khỏa thân hoàn toàn và thực hiện cuộc Hành hình tạ tội (Walk of Shame), bước đi trong làn mưa bùn đất, nước bọt và những tiếng gào thét "Shame!" (Nhục nhã!) của hàng vạn người dân từ điện Baelor về đến Hồng Thành.
 
@@ -124,6 +134,8 @@ _Mùa phim đỉnh cao với sự trở lại đầy kịch tính của Jon Snow
 
 ![anh](/assets/img/game-of-thrones-season-6.webp)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/EI0ib1NErqg" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Ngay tại gian phòng tối của Castle Black, nơi xác của Jon Snow được bảo vệ bởi Davos Seaworth và những người trung thành. Dưới sự thuyết phục của Davos, nữ phù thủy đỏ Melisandre — lúc này đang khủng hoảng đức tin sau cái chết của Stannis — đã thực hiện một nghi lễ gọi hồn cổ xưa. Sau những lời bùa chú thì thầm đầy tuyệt vọng, Jon Snow bất ngờ mở mắt, thở dốc và hồi sinh từ cõi chết trong sự bàng hoàng của cả thế giới. Việc đầu tiên anh làm sau khi bước đi trên đôi chân mình là treo cổ những kẻ phản bội đã đâm mình, bao gồm Alliser Thorne và cậu bé Olly, trước khi cởi bỏ tấm áo choàng Chỉ huy trưởng, tuyên bố nhiệm vụ của anh với Đội Tuần Đêm đã kết thúc vì anh đã chết một lần. Đúng lúc này, Sansa Stark sau khi trốn thoát khỏi Winterfell cùng Theon và được Brienne xứ Tarth giải cứu, đã đặt chân đến Castle Black. Cuộc đoàn tụ đẫm nước mắt của hai anh em nhà Stark thổi bùng lên quyết tâm giành lại quê hương từ tay bạo chúa Ramsay Bolton.
 
 Trong khi đó ở bên kia eo biển hẹp, Daenerys Targaryen bị giải đến đền Vaes Dothrak để chịu số phận giam cầm vĩnh viễn cùng các góa phụ của các Khal. Tại đây, khi các thủ lĩnh người ngựa Dothraki họp bàn để định đoạt số phận và nhục mạ cô, Daenerys đã thực hiện một màn phô diễn quyền lực tối thượng: cô dùng tay không xô đổ các dung nham lửa, thiêu rụi toàn bộ các Khal ngay trong ngôi đền đóng kín. Daenerys bước ra từ biển lửa ngút trời, hoàn toàn nguyên vẹn và không một mảnh vải che thân, khiến hàng vạn chiến binh Dothraki bên ngoài đồng loạt quỳ gối phục tùng. Cô lập tức dẫn đại quân trở về Meereen, phối hợp cùng những con rồng khổng lồ và tài mưu lược của Tyrion Lannister để thiêu rụi hạm đội tàu chiến của các chủ nô đang bao vây thành phố, chính thức làm chủ phương Đông và chuẩn bị lên thuyền tiến về Westeros.
@@ -147,6 +159,8 @@ _Nguy cơ từ Bóng Trắng (White Walkers) và Night King trở nên rõ ràng
 
 ![anh](/assets/img/game-of-thrones-season-7.webp)
 
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/giYeaKsXnsI" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
+
 Mở đầu bằng màn đòi nợ máu lạnh lùng của Arya Stark khi cô dùng khuôn mặt của Walder Frey để lừa toàn bộ hoàng thân quốc thích nhà Frey uống rượu độc, tận diệt gia tộc phản bội này trước khi quay xe trở về quê hương Winterfell, tạo nên cuộc đoàn tụ lịch sử với Sansa và Bran Stark. Cùng lúc đó, Daenerys Targaryen chính thức đặt chân lên đảo đá Dragonstone — sào huyệt cổ xưa của cha ông cô — cùng với Tyrion Lannister và ba con rồng khổng lồ. Nhận thấy mối đe dọa diệt vong từ đoàn quân thây ma, "Vua phương Bắc" Jon Snow quyết định dấn thân xuống phương Nam để gặp Mẹ Rồng, châm ngòi cho một cuộc hội ngộ định mệnh giữa Băng và Lửa. Dù ban đầu Daenerys ép Jon phải quỳ gối quy thuận, sự chính trực của Jon và những vết sẹo chằng chịt trên ngực anh đã dần chinh phục trái tim vị Nữ vương kiêu hãnh.
 
 Trong khi đó tại King's Landing, Cersei Lannister lật ngược thế cờ quân sự một cách tàn nhẫn. Nhờ sự giúp đỡ của hạm đội sắt do Euron Greyjoy dẫn đầu, quân Lannister đè bẹp liên minh của Daenerys tại biển lớn, bắt sống Ellaria Sand và Yara Greyjoy. Tiếp đó, Jaime Lannister điều phối đại quân đánh sập thành trì Highgarden, bức tử bà lão sắc sảo Olenna Tyrell bằng thuốc độc, nhưng trước khi nhắm mắt, bà đã kịp để lại một đòn chí mạng vào tâm lý Jaime khi thú nhận chính bà là kẻ đã hạ độc giết chết Joffrey năm xưa. Đau đớn trước tổn thất, Daenerys nổi trận lôi đình, đích thân cưỡi rồng thần Drogon cùng thọc sâu đại quân người ngựa Dothraki càn quét và thiêu rụi toàn bộ đoàn xe tiếp tế của quân Lannister trong một trận đại chiến lửa cháy ngút trời, suýt chút nữa đã thiêu sống Jaime nếu Bronn không kịp lao ra cứu mạng.
@@ -165,6 +179,8 @@ _IMDb 9.2/10_
 _Hồi kết gây tranh cãi cho loạt phim đình đám, nơi những kỳ vọng của người hâm mộ bị thử thách và các số phận của các nhân vật chính được định đoạt một cách bất ngờ._
 
 ![anh](/assets/img/game-of-thrones-season-8.jpg)
+
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/rlR4PJn8b8I" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
 Mở đầu bằng cuộc hành quân rầm rộ của Daenerys Targaryen và Jon Snow vào thành Winterfell, bầu không khí không hề hân hoan mà ngập tràn sự hoài nghi của các lãnh chúa phương Bắc. Giữa lúc chuẩn bị cho trận chiến sinh tử, Jon Snow bàng hoàng đón nhận sự thật từ Samwell Tarly và Bran Stark: anh chính là Aegon Targaryen, người thừa kế hợp pháp của Ngai Sắt. Tiết lộ này đã tạo nên một vết nứt không thể hàn gắn giữa anh và Daenerys, khi vị Nữ vương bắt đầu lo sợ sự lung lay của vương quyền mà cô đã dành cả đời để theo đuổi.
 

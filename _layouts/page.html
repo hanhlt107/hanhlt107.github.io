@@ -15,7 +15,11 @@ layout: base
         </div>
       {% endif %}
 
+      {% if page.path contains 'blogs/' %}
+      <div data-pagefind-body data-pagefind-meta="title:{{ page.title | strip_html | strip | escape }}">{{ content }}</div>
+      {% else %}
       {{ content }}
+      {% endif %}
 
       {% if page.after-content %}
         <div class="after-content">

@@ -77,16 +77,19 @@
       }
 
       var timer = null;
+      var luot = 0; // bỏ kết quả của từ gõ trước nếu nó về muộn hơn từ đang gõ
       input.addEventListener('input', function () {
         var query = input.value.trim();
+        var lan = ++luot;
         clearTimeout(timer);
         if (!query) { container.innerHTML = ''; firstUrl = null; return; }
         timer = setTimeout(function () {
           getPagefind().then(function (pf) {
+            if (lan !== luot) return;
             if (!pf) { noResults('Tìm kiếm chỉ hoạt động trên bản đã xuất bản.'); return; }
             pf.search(query).then(function (search) {
               var slice = search.results.slice(0, LIMIT);
-              Promise.all(slice.map(function (r) { return r.data(); })).then(render);
+              Promise.all(slice.map(function (r) { return r.data(); })).then(function (items) { if (lan === luot) render(items); });
             });
           });
         }, 150);

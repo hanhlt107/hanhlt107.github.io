@@ -1,13 +1,15 @@
 ---
 layout: page
 title: Twilight Saga
-subtitle: Tình yêu bất tử giữa bóng đêm và ánh sáng
+subtitle: Tóm tắt 5 phần phim
 effect: snow
 ---
 
-### Giới thiệu về Twilight Saga: Tình yêu vượt mọi giới hạn
+Bella Swan chuyển đến sống với bố ở Forks, một thị trấn mưa quanh năm, rồi yêu Edward Cullen, cậu bạn cùng lớp thật ra là ma cà rồng. Người bạn thân Jacob của cô lại thuộc bộ tộc người sói, kẻ thù lâu đời của ma cà rồng.
 
-_**The Twilight Saga** không chỉ là một loạt phim; đó là một hiện tượng văn hóa, một câu chuyện tình yêu vĩ đại đã mê hoặc hàng triệu trái tim trên khắp thế giới. Dựa trên bộ tiểu thuyết ăn khách của Stephenie Meyer, saga này đưa chúng ta vào một thế giới nơi tình yêu không biên giới, nơi ma cà rồng và người sói tồn tại song song, và nơi một cô gái phàm trần phải đối mặt với những lựa chọn định mệnh giữa hai thế lực siêu nhiên. Với sự pha trộn giữa lãng mạn, giả tưởng và hành động, Twilight đã định nghĩa lại thể loại phim tình cảm tuổi teen và để lại dấu ấn khó phai mờ trong lòng khán giả._
+Loạt phim chuyển thể bốn cuốn tiểu thuyết của Stephenie Meyer, ra rạp từ 2008 đến 2012. Cuốn cuối được tách thành hai phần.
+
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
 ### 1. Chạng vạng – Twilight (2008): Khởi đầu của một tình yêu bất diệt
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/QDRLSqm_WVg" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
@@ -88,5 +90,7 @@ Bộ phim khép lại với bầu không khí bình yên trở lại. Bella, Edw
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### Lời kết
-_**The Twilight Saga**, với những câu chuyện tình yêu đầy lãng mạn, những trận chiến siêu nhiên nghẹt thở và những lựa chọn định mệnh, đã trở thành một phần không thể thiếu trong văn hóa đại chúng. Dù nhận về nhiều ý kiến trái chiều, không thể phủ nhận rằng saga này đã chạm đến trái tim của một thế hệ, khơi gợi những giấc mơ về tình yêu vĩnh cửu và sự chấp nhận bản thân. Từ những trang sách đến màn ảnh rộng, Twilight đã chứng minh rằng tình yêu đích thực có thể vượt qua mọi rào cản, dù đó là sự khác biệt giữa các loài hay những định kiến khắc nghiệt của thế giới. Đó là một câu chuyện sẽ còn được kể mãi, về một tình yêu đã định nghĩa cả một kỷ nguyên._
+### Nếu bạn định xem lại
+Năm phim kể liền mạch nên cần xem đúng thứ tự. Hai phần Hừng đông vốn là một cuốn sách, tốt nhất nên xem liền nhau.
+
+Trận chiến ở cuối phần 5 không có trong sách. Ai từng đọc truyện trước khi ra rạp thường bất ngờ nhất ở đoạn này.

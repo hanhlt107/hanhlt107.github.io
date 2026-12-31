@@ -1,11 +1,12 @@
 ---
 layout: page
 title: Pirates of the Caribbean
-subtitle: Huyền thoại hải tặc và những chuyến phiêu lưu bất tận
+subtitle: Tóm tắt 5 phần phim
 ---
 
-### Giới thiệu về Pirates of the Caribbean: Huyền thoại hải tặc và những chuyến phiêu lưu bất tận
-_**Pirates of the Caribbean** không chỉ là một loạt phim; đó là một cuộc phiêu lưu vĩ đại đã đưa khán giả đến với thế giới đầy mê hoặc của những tên cướp biển, kho báu bị nguyền rủa và những trận chiến trên biển đầy kịch tính. Với sự dẫn dắt của thuyền trưởng Jack Sparrow lập dị nhưng tài ba, cùng với dàn nhân vật phụ đa dạng và những câu chuyện phức tạp, saga này đã trở thành một biểu tượng điện ảnh, định nghĩa lại thể loại phiêu lưu hải tặc và để lại dấu ấn sâu đậm trong lòng người hâm mộ trên toàn cầu. Loạt phim không chỉ nổi bật bởi kịch bản hấp dẫn, hiệu ứng hình ảnh đỉnh cao mà còn bởi âm nhạc mang tính biểu tượng, đã góp phần tạo nên một trải nghiệm điện ảnh khó quên._
+Loạt phim lấy ý tưởng từ một trò chơi trong công viên Disneyland. Phần đầu ra năm 2003, và nhân vật được nhớ nhất là thuyền trưởng Jack Sparrow do Johnny Depp đóng.
+
+Ba phần đầu kể trọn câu chuyện của Jack, Will Turner và Elizabeth Swann. Hai phần sau là những chuyến đi riêng, dù Will và Elizabeth có trở lại ở phần 5.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -80,7 +81,5 @@ Cây đinh ba bị phá hủy, mọi lời nguyền trên biển – kể cả l
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### Lời kết
-_**Pirates of the Caribbean** đã trở thành một trong những loạt phim phiêu lưu thành công nhất mọi thời đại, với những nhân vật biểu tượng khó quên, những câu chuyện cuốn hút và những cảnh quay hoành tráng, mãn nhãn. Từ những màn trình diễn xuất sắc của Johnny Depp trong vai Captain Jack Sparrow, cho đến sự phát triển phức tạp của Will Turner và Elizabeth Swann, mỗi nhân vật đều góp phần tạo nên một thế giới hải tặc sống động và đầy màu sắc._
-
-_Dù đã trải qua nhiều phần, tinh thần phiêu lưu bất tận, sự hài hước đặc trưng và những thông điệp sâu sắc về tự do, tình yêu, gia đình và lòng trung thành vẫn luôn được giữ vững và phát triển qua từng bộ phim. Loạt phim không chỉ mang đến những giây phút giải trí đỉnh cao mà còn khơi gợi trí tưởng tượng về những chuyến đi xa xôi, những kho báu ẩn giấu và những huyền thoại biển cả. Huyền thoại về thuyền trưởng Jack Sparrow và những chuyến phiêu lưu bất tận của anh trên biển cả sẽ còn mãi trong lòng người hâm mộ, một minh chứng cho sức mạnh của trí tưởng tượng và sự quyến rũ không thể cưỡng lại của thế giới hải tặc, luôn mời gọi chúng ta khám phá những chân trời mới._
+### Nên xem đến đâu
+Chỉ cần ba phần đầu là đủ một câu chuyện có đầu có cuối. Phần 2 dừng giữa chừng, nên hãy xem luôn phần 3. Suối nguồn tươi trẻ có thể xem riêng, còn Salazar báo thù thì nên xem sau ba phần đầu mới hiểu chuyện của gia đình Turner.

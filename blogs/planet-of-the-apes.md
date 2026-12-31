@@ -1,13 +1,12 @@
 ---
 layout: page
 title: Planet of the Apes
-subtitle: Khi loài người đánh mất ngai vàng
+subtitle: Tóm tắt 4 phim từ 2011 đến 2024
 ---
-_Nếu bạn nghĩ rằng loài người sẽ mãi mãi đứng trên đỉnh tiến hóa, thì **Planet of the Apes** (Hành Tinh Khỉ) sẽ khiến bạn phải suy nghĩ lại._
 
-_Bắt nguồn từ tiểu thuyết của Pierre Boulle năm 1963, Hành Tinh Khỉ đã trở thành một trong những thương hiệu điện ảnh khoa học viễn tưởng nổi tiếng nhất. Loạt phim này không chỉ khiến khán giả “há hốc” vì những cú twist gây sốc, mà còn chạm đến các chủ đề triết học: bản chất con người, quyền lực, sự tiến hóa và cái giá của chiến tranh._
+Hành Tinh Khỉ bắt nguồn từ tiểu thuyết của Pierre Boulle năm 1963. Bản phim đầu tiên ra năm 1968, Tim Burton làm lại năm 2001, rồi đến loạt phim mới bắt đầu từ 2011.
 
-_Từ bản phim gốc năm 1968, đến bản remake năm 2001, rồi trilogy tái khởi động (2011 – 2017), và mới nhất là **Kingdom of the Planet of the Apes** (2024), mỗi phần đều mở rộng vũ trụ khỉ đầy hấp dẫn._
+Bài này chỉ nói về loạt phim mới. Ba phần đầu theo Caesar, con khỉ được nuôi trong nhà một nhà khoa học rồi trở thành thủ lĩnh của loài mình. Kingdom (2024) diễn ra nhiều thế hệ sau đó, với nhân vật chính là Noa.
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
@@ -73,5 +72,5 @@ Kết thúc bộ phim, Noa trở về với bộ tộc của mình, giờ đây 
 
 <div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-### Lời kết
-_Loạt phim **Planet of the Apes** không chỉ là một series khoa học viễn tưởng giải trí mà còn là một tấm gương phản chiếu sâu sắc về bản chất của quyền lực, sự tiến hóa và sự tồn vong của các nền văn minh. Từ cú twist chấn động của bản gốc năm 1968, đến hành trình bi tráng của Caesar trong trilogy tái khởi động, mỗi phần phim đều khắc họa một cách tài tình sự trỗi dậy của loài khỉ và sự suy tàn của loài người, buộc chúng ta phải suy ngẫm về vị trí của mình trong vũ trụ và những hậu quả khôn lường của sự kiêu ngạo. Dù là những bộ phim đầy hành động hay những câu chuyện sâu sắc về triết học, **Hành Tinh Khỉ** luôn giữ vững vị trí là một trong những thương hiệu điện ảnh mang tính biểu tượng nhất, tiếp tục truyền cảm hứng và đặt ra những câu hỏi không hồi kết về tương lai của Trái Đất và những sinh vật sinh sống trên đó._
+### Có cần xem bản cũ không
+Không cần. Loạt phim 2011 kể lại từ đầu nên người mới xem được ngay, bắt đầu từ Rise. Bản 1968 vẫn đáng xem vì cái kết nổi tiếng, nhưng đừng đọc trước nội dung.

@@ -8,8 +8,7 @@ full-width: true
 
 <style>
 .mv{max-width:1100px;margin:0 auto;font-family:'Open Sans',sans-serif}
-.mv-note{max-width:640px;margin:0 auto 28px;text-align:center;font-family:'Lora',serif}
-.mv-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:36px}
+.mv-bar{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:36px}
 .mv-bar button{border:1px solid var(--nen-line);background:rgba(255,255,255,.7);color:#404040;border-radius:6px;padding:7px 14px;font-size:.875rem;font-weight:600;line-height:1.4}
 .mv-bar button:hover{background:#fff}
 .mv-bar button[aria-pressed=true]{background:#404040;border-color:#404040;color:#fff}
@@ -48,8 +47,6 @@ full-width: true
 </style>
 
 <div class="mv">
-<p class="mv-note">Bài nào cũng kể cả đoạn kết. Phim chưa xem thì bạn chỉ nên đọc phần mở đầu và lưu ý về thứ tự xem.</p>
-
 <div class="mv-bar">
 <button type="button" data-loc="" aria-pressed="true">Tất cả</button>
 {% for n in site.data.movies %}<button type="button" data-loc="{{ n.id }}" aria-pressed="false">{{ n.ten }}</button>

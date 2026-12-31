@@ -47,7 +47,13 @@ common-js:
 
   {% include nav.html %}
 
-  {{ content }}
+  {%- comment -%} Hoãn tải ngay trong HTML: gắn bằng JS thì trình duyệt đã tải mất rồi. {%- endcomment -%}
+  {{ content
+    | replace: '<img ', '<img loading="lazy" decoding="async" '
+    | replace: 'src="https://www.youtube.com/embed/', 'data-yt="'
+    | replace: 'src="https://www.youtube-nocookie.com/embed/', 'data-yt="'
+    | replace: 'src="//www.youtube.com/embed/', 'data-yt="'
+  }}
 
   {% include footer.html %}
 

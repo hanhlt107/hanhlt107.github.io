@@ -14,7 +14,8 @@
 
   // Avoid double-marking nested elements (e.g. an <img> inside a <p>).
   var targets = nodes.filter(function (el) {
-    return !el.closest('.sr-reveal');
+    // Phần đang nằm trong màn hình thì để nguyên, ẩn đi rồi hiện lại sẽ thành chớp trắng.
+    return !el.closest('.sr-reveal') && el.getBoundingClientRect().top > window.innerHeight;
   });
   if (!targets.length) return;
 

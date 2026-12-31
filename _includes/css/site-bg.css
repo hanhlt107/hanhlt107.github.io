@@ -1,6 +1,3 @@
----
-layout: null
----
 /* Nền vân đổi theo ngày. Danh sách mẫu ở _data/nen.yml, script trong _includes/head.html chọn số mẫu (data-nen). */
 {% for n in site.data.nen %}
 {% if forloop.first %}:root, {% endif %}:root[data-nen="{{ forloop.index }}"] { --nen: url({{ '/assets/img/nen/' | append: forloop.index | append: '.webp' | relative_url }}); --nen-bar: {{ n.bar }}; --nen-line: {{ n.line }}; }

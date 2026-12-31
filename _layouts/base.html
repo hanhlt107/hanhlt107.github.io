@@ -1,23 +1,25 @@
 ---
-common-css:
-  - "/assets/css/bootstrap-social.css"
-  - "/assets/css/beautifuljekyll.css"
-  - "/assets/css/search-overlay.css"
-  - "/assets/css/back-to-top.css"
-  - "/assets/css/copy-code.css"
-  - "/assets/css/reading-mode.css"
-  - "/assets/css/random-post.css"
-  - "/assets/css/theme-effects.css"
-  - "/assets/css/easter-egg.css"
-  - "/assets/css/cursor-trail.css"
-  - "/assets/css/a11y.css"
-  - "/assets/css/site-bg.css"
+# Nhúng thẳng vào HTML (từ _includes/css) để trình duyệt vẽ trang ngay, khỏi chờ từng file
+inline-css:
+  - css/pygment_highlights.css
+  - css/beautifuljekyll.css
+  - css/search-overlay.css
+  - css/back-to-top.css
+  - css/copy-code.css
+  - css/reading-mode.css
+  - css/random-post.css
+  - css/theme-effects.css
+  - css/easter-egg.css
+  - css/cursor-trail.css
+  - css/a11y.css
+  - css/site-bg.css
+# Chỉ dùng cho icon, tải sau cũng được
+lazy-css:
+  - "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css"
 common-ext-css:
   - href: "https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
     sri: "sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
-  - "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css"
-  - "https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic"
-  - "https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800"
+  - "https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic%7COpen+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&display=swap"
 common-ext-js:
   - href: "https://code.jquery.com/jquery-3.5.1.slim.min.js"
     sri: "sha256-4+XzXVhsDmqanXGHaHvgh1gMQKX40OUvDEBTu8JcmNs="

@@ -53,3 +53,21 @@
     enhanceImages();
   }
 })();
+
+/* Safari, Firefox chưa dựng sẵn trang được (speculationrules trong head.html) thì tải trước HTML khi chạm hoặc rê vào link. */
+(function () {
+  if (window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) return;
+  var done = {};
+  function prefetch(e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.origin !== location.origin || a.pathname === location.pathname || a.target === '_blank' || done[a.pathname]) return;
+    if (/^\/assets\/|\.xml$/.test(a.pathname)) return;
+    done[a.pathname] = 1;
+    var l = document.createElement('link');
+    l.rel = 'prefetch';
+    l.href = a.pathname + a.search;
+    document.head.appendChild(l);
+  }
+  document.addEventListener('mouseover', prefetch, { passive: true });
+  document.addEventListener('touchstart', prefetch, { passive: true });
+})();

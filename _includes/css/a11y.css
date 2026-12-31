@@ -71,3 +71,11 @@ iframe[data-yt] {
 .yt-facade:focus-visible::after {
   background-color: #f00;
 }
+
+/* Chuyển trang: giữ trang cũ đến khi trang mới vẽ xong rồi mờ nhanh sang, không chớp trắng */
+@view-transition { navigation: auto; }
+::view-transition-old(root),
+::view-transition-new(root) { animation-duration: 0.15s; }
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+}

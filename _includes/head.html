@@ -29,6 +29,24 @@
 
   <title>{{ title }}</title>
 
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://stackpath.bootstrapcdn.com" crossorigin />
+
+  <!-- Rê chuột vào link là dựng sẵn trang đích, bấm vào hiện ngay (Chrome, Edge) -->
+  <script type="speculationrules">
+  {
+    "prerender": [{
+      "where": { "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": "/assets/*" } },
+        { "not": { "href_matches": "/*.xml" } },
+        { "not": { "selector_matches": "[target=_blank], [download]" } }
+      ] },
+      "eagerness": "moderate"
+    }]
+  }
+  </script>
+
   {% if site.author %}
   <meta name="author" content="{{ site.author }}" />
   {% endif %}
@@ -49,7 +67,15 @@
   {% endif %} {% include gtag.html %} {% include gtm_head.html %} {% include
   google_analytics.html %} {% include cloudflare_analytics.html %} {% if
   layout.common-ext-css %} {% for css in layout.common-ext-css %} {% include
-  ext-css.html css=css %} {% endfor %} {% endif %} {% if layout.common-css %} {%
+  ext-css.html css=css %} {% endfor %} {% endif %} {% if layout.inline-css %}
+  <style>
+  {% for css in layout.inline-css %}{% include {{ css }} %}
+  {% endfor %}
+  </style>
+  {% for css in layout.lazy-css %}
+  <link rel="stylesheet" href="{{ css }}" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="{{ css }}" /></noscript>
+  {% endfor %} {% endif %} {% if layout.common-css %} {%
   for css in layout.common-css %}
   <link rel="stylesheet" href="{{ css | relative_url }}" />
   {% endfor %} {% endif %} {% if site.site-css %} {% for css in site.site-css %}

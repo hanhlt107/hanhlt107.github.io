@@ -17,15 +17,18 @@ layout: base
   <span class="rp-label">đã đọc</span>
 </div>
 
-<link rel="stylesheet" href="{{ '/assets/css/reading-progress.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/comments-section.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/toc.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/related-posts.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/star-rating.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/resume-reading.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/read-aloud.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/scroll-reveal.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/series-nav.css' | relative_url }}">
+<style>
+{% include css/reading-progress.css %}
+{% include css/comments-section.css %}
+{% include css/toc.css %}
+{% include css/related-posts.css %}
+{% include css/star-rating.css %}
+{% include css/resume-reading.css %}
+{% include css/read-aloud.css %}
+{% include css/scroll-reveal.css %}
+{% include css/series-nav.css %}
+</style>
+<link rel="stylesheet" href="{{ '/assets/css/bootstrap-social.css' | relative_url }}" media="print" onload="this.media='all'">
 
 {% include toc.html %}
 

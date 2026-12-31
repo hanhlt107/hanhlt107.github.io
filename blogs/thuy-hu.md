@@ -1,318 +1,271 @@
 ---
 layout: page
 title: Thủy Hử
-subtitle: Những số phận dưới bóng Lương Sơn — cuộc đời các nhân vật
+subtitle: Chuyện của các nhân vật chính ở Lương Sơn
 ---
 
 ![anh](/assets/img/thuy-hu-1.webp)
 
-*Tác phẩm “Thủy Hử truyện” và các bộ phim chuyển thể không thể dựng trọn một trăm linh tám nhân vật với độ dày như nhau; song những gương mặt dưới đây là xương sống của câu chuyện — mỗi người một vết thương thời đại, một cách chọn đứng về phía “nghĩa” hay “luật”. Bài viết dưới đây cố ý kéo dài nhịp thở: không chỉ tóm tắt, mà nhìn vào **cách họ sống** giữa lưỡi dao của triều đình và lương tri của giang hồ.*
+Thủy Hử kể về một trăm lẻ tám người lên Lương Sơn Bạc, một vùng đầm nước ở Sơn Đông, làm giặc cỏ chống lại triều Tống. Phần lớn họ không sinh ra để làm giặc. Có người là giáo đầu, có người là quan nhỏ, có người là chủ quán, người đánh cá, thợ săn, và mỗi người bị đẩy lên núi bởi một chuyện riêng, thường là do một viên quan tham.
 
----
+Bài này kể lại chuyện của những nhân vật chính theo trình tự: vì sao họ lên núi, làm gì ở đó, rồi kết cục ra sao. Cốt truyện đối chiếu theo bản 100 hồi. Bản 120 hồi chép thêm hai cuộc chinh phạt trước khi đánh Phương Lạp, còn bản 70 hồi của Kim Thánh Thán dừng ngay lúc 108 người tụ nghĩa, nên không có phần chiêu an. Chỗ nào khác nhau thì tôi nói rõ.
 
-## Mở đầu: Thủy Hử không phải một cuốn “danh sách anh hùng”
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/9R3SIXqKLRc" frameborder="0" allowfullscreen  style='margin-top:8px; margin-bottom:24px'></iframe>
 
-Thủy Hử là tiếng gọi tục của **Những kẻ sống bên mép nước** — vừa là đầm lầy, vừa là biên giới nơi luật triều đình mỏng và nghĩa giang hồ dày. Người đọc dễ nhớ những trận đánh, những biệt danh rực rỡ; nhưng cốt lõi của truyện là **số phận cá nhân**: kẻ mất chức vì một cơn ghen quan trường, kẻ mất nhà vì một vụ cướp không phải do mình gây ra, kẻ báo thù rồi vẫn không tìm thấy bình yên. Phim ảnh thường chọn vài chục nhân vật làm trụ; phần còn lại vẫn đứng sau họ như bóng — và bài viết này cố gắng vừa sâu với nhân vật trung tâm, vừa rộng với những ai ít được lên hình.
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
----
-
-## Tống Giang — người cầm cờ “thay trời hành đạo”
-
-Tống Giang xuất thân **lại trưởng** ở Ung Châu, tự xưng **Hô Bảo Nghĩa** (Tiếng gọi giữa trời đất). Trước khi lên núi, ông là tiểu lại trong nha môn: địa vị không cao, nhưng **tiếng tốt** lan xa — hay cho vay, ít lấy lãi, giúp kẻ lạc đường, nên được gọi **Tống Công Minh**. Đó không phải sự hiền lành vô điều kiện mà là một **chiến lược tồn tại** trong xã hội phong kiến: người nhỏ phải mua danh bằng đức hạnh để được che chở.
-
-![anh](/assets/img/thuy-hu-2.webp)
-
-Cuộc đời ông gãy khúc từ mối nợ với **Triều Cái**. Ông giấu tin kẻ cướp sinh tài, rồi bị thê tử **Yên Thuỷ** — người vốn không cùng “giọng” với ông — tố cáo. Nhát dao vào Yên Thuỷ không chỉ là giết người cứu mình; đó là **điểm không thể quay lại** với đời quan lại. Trên đường trốn, ông gặp **Võ Tòng**, kết nghĩa; gặp nhiều hào kiệt, được cứu, rồi lại sa lưới — bị xăm mặt, đày **Giang Châu**. Ở Giang Châu, mưu **phản gián** (Ngô Dụng, Đại Tông, bọn khắc ấn giả mạo…) khiến ông bị nghi ngờ thông đồng với giặc, phải lên Lương Sơn. Từ đó, Tống Giang không còn là “quan nhỏ có phúc”, mà là **thủ lĩnh thực sự** của một thế lực vũ trang.
-
-Mâu thuẫn nội tâm của ông kéo dài suốt truyện: **chiêu an** — được triều đình thừa nhận, mang quân về phò vua — là giấc mơ của kẻ đọc sách, tin vào chữ “trung”; nhưng **Lương Sơn** lại là nơi tụ máu của những kẻ bị triều đình từng bức bách. Tống Giang vừa phải giữ **nghĩa khí** với anh em, vừa không nguôi **ước muốn quay về với “chính thống”**. Ông không bay bổng như Lỗ Trí Thâm, không tuyệt tình như Võ Tòng sau Phi Vân Phố — ông là người của **chữ trung và chữ nghĩa** theo nghĩa bình dân, và vì thế bi kịch của ông nằm ở chỗ: càng cố hòa với triều đình, càng dễ **đẩy anh em vào chỗ chết** trong các chiến dịch sau chiêu an. Cái chết của ông (và của nhiều người đi theo) như một lời hỏi im lặng: **“Thay trời hành đạo”** cuối cùng có thật, hay chỉ là khẩu hiệu che đi sự phụ thuộc?
-
----
-
-## Lỗ Trí Thâm — hòa thượng mang trong mình cơn giận của trời
-
-**Trí Thâm Thượng Nhân** vốn là quan phủ Quan Tây, họ Lỗ, tên đạt. Truyện mở đầu bằng cảnh **Trấn Quan Tây** ức hiếp dân bán thịt — không chỉ vì tiền mà vì **thói càn** của kẻ có chút quyền. Lỗ Đạt đánh chết Trấn Quan Tây bằng vài đòn, rồi bỏ chức, lên chùa xuất gia, pháp danh **Trí Thâm**. Nhưng “trí” và “thâm” không đủ cản **hỏa tính**: Đại Tương Quốc Tự, ông san bằng cây liễu trước cổng chùa; Thái Châu, ông cứu **Kim lão** và **Kim Thúc Nhi**, đối đầu với bọn ác; trên chùa, ông đánh chết **Trịnh Đồ** — kẻ chiếm đoạt, phản bội. Đường ông đi là đường **thấy bất bình là nhảy vào**, không cân nhắc hậu quả chính trị.
+### Lỗ Trí Thâm: Ba cú đấm đổi cả đời
 
 ![anh](/assets/img/thuy-hu-3.webp)
 
-Sau đó ông đến **Nhị Long Sơn**, rồi hợp với Lương Sơn. Trên núi, Lỗ Trí Thâm thường đại diện cho tiếng nói **không tin triều đình** — không phải vì hiểu biết chính sách, mà vì bản năng: triều đình đã từng nuôi kẻ như Trấn Quan Tây. Cái chết của ông trong nguyên tác (ngồi tịch tịch trước khi bị trừng phạt) như một nét vẽ **tĩnh** giữa đời đầy động: không cần biện hộ, không cần ai ghi sử — ông ra đi như cách ông sống, **gọn và đủ**.
+Lỗ Đạt là một quan võ nhỏ ở Vị Châu. Một hôm ngồi uống rượu, ông nghe cha con cô ca nữ Kim Thúy Liên khóc ở bàn bên. Tên đồ tể Trịnh, người ta gọi là Trấn Quan Tây, ép cô làm thiếp rồi đuổi đi, sau đó bắt hai cha con trả món tiền chưa từng đưa. Lỗ Đạt cho họ tiền lộ phí, rồi ra quầy thịt gây sự với Trịnh. Ba cú đấm vào mặt, Trịnh chết. Ông bỏ trốn.
 
----
+Đi đường, ông được một viên ngoại che chở và gửi vào chùa Văn Thù trên núi Ngũ Đài làm hòa thượng, pháp danh Trí Thâm. Làm sư được chưa bao lâu thì ông say rượu hai lần, đập cổng chùa, đánh cả sư trong chùa, nên trụ trì gửi ông về chùa Đại Tướng Quốc ở Đông Kinh. Ở đó ông được giao trông vườn rau, nhổ bật cả gốc liễu để làm quen với đám trộm rau, và gặp Lâm Xung.
 
-## Lâm Xung — giáo đầu bị thời loạn nghiền nát
+Khi Lâm Xung bị giải đi đày, Trí Thâm lén đi theo suốt đường và đến rừng Dã Trư đúng lúc hai tên sai nha sắp ra tay. Ông định giết hai tên, Lâm Xung can lại. Ông đi cùng thêm một đoạn đến Thương Châu rồi mới quay về. Việc lộ ra, ông phải bỏ chạy, đến Nhị Long Sơn cùng Dương Chí chiếm trại, rồi theo cả bọn nhập Lương Sơn.
+
+Trí Thâm là một trong số ít người phản đối chuyện chiêu an. Dẫu vậy ông vẫn theo đi đánh Phương Lạp và bắt sống chính Phương Lạp. Đánh xong, ông không về kinh mà ở lại tháp Lục Hòa ở Hàng Châu. Đêm đó nghe sóng triều sông Tiền Đường vỗ vào bờ, ông hiểu câu kệ vị trụ trì ở Ngũ Đài đưa cho từ nhiều năm trước, tắm rửa, thắp hương, viết bài kệ rồi ngồi mà mất. Bài kệ nhận mình chưa từng đọc kinh, chỉ lo giết người.
+
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
+
+### Lâm Xung: Người nhịn đến khi hết chỗ để nhịn
 
 ![anh](/assets/img/thuy-hu-4.webp)
 
-**Báo Đầu Lâm** là giáo đầu bát trăm vạn cấm quân ở Đông Kinh: có nghề, có vợ đẹp, có tương lai. Bi kịch không đến từ một sai lầm lớn của ông, mà từ **một ánh mắt đểm đẹp**: **Cao Nha Nội**, con **Cao Cầu**, thèm muốn vợ ông. Lâm Xung lúc đầu **nhún nhường** — vì tin rằng khuôn phép và luật pháp sẽ bảo vệ người lương thiện. Truyện kể từng bước dồn ông vào tuyệt lộ: bị vu, bị giam, bị phát phối; trên đường giải, cơ hội sống chỉ đến nhờ **Lỗ Trí Thâm** đại náo Dã Trư Lâm. Lâm Xung vẫn còn mơ **trở lại làm người trong sạch**, nên có lúc từ chối làm liều — và chính sự chậm rãi ấy khiến nỗi đau thêm sâu: không phải ông hèn, mà là ông **vẫn tin** vào một trật tự đã không còn chỗ cho ông.
+Lâm Xung là giáo đầu của cấm quân ở Đông Kinh, có nghề, có vợ, có nhà. Cao Nha Nội, con nuôi của thái úy Cao Cầu, trông thấy vợ ông và đâm ra theo đuổi. Lần đầu Lâm Xung xông đến cứu vợ nhưng thấy là con quan trên thì hạ tay xuống. Lần sau, bạn cũ của ông là Lục Khiêm lừa vợ ông đến nhà hắn, ông lại đến kịp, đập nát đồ đạc rồi về.
 
-Cuối cùng, tuyết nhập **Sơn Thần Miếu**, giết kẻ thù, lên Lương Sơn — Lâm Xung trở thành biểu tượng của **kẻ bị tước mọi lựa chọn trong sạch**. Võ công ông cao, tính trầm, ít lời; nhưng trong lòng là **biển oán** không đáy. So với Võ Tòng — người báo thù rồi “sạch” bằng máu — Lâm Xung đau hơn: ông từng là **con tốt trong cờ triều đình**, rồi bị quân cờ đó nuốt.
+Cao Cầu sai người đem bán một thanh đao quý trên phố, đợi Lâm Xung mua rồi gọi ông mang vào phủ cho thái úy xem. Chỗ ông bước vào là sảnh cấm mang binh khí, thế là ông bị bắt vì tội vào phủ giết quan. Quan xử nhẹ hơn ý Cao Cầu: thích chữ vào mặt, đày đi Thương Châu. Trước khi đi, ông viết giấy bỏ vợ để cô còn đường lấy chồng khác. Hai tên sai nha áp giải bị mua chuộc để giết ông dọc đường, may nhờ Lỗ Trí Thâm.
 
----
+Ở Thương Châu, Sài Tiến cho ông tiền lo lót, và ông được giao trông kho cỏ. Cao Cầu cử Lục Khiêm đến lần nữa. Đêm tuyết, kho cỏ bị đốt. Lâm Xung đang trú trong một cái miếu hoang vì túp lều của ông bị tuyết đè sập, nghe được cả ba tên bàn nhau và giết cả ba. Ông dâng đầu chúng lên thần miếu rồi trốn đi.
 
-## Võ Tòng — con hổ mang nợ máu và nợ ân
+Sài Tiến viết thư giới thiệu ông lên Lương Sơn. Chủ trại là Vương Luân sợ ông giành quyền, bắt ông nộp một cái đầu người trong ba ngày mới cho ở lại. Ông gặp Dương Chí, hai người đánh nhau bất phân thắng bại. Khi nhóm Triều Cái đến xin nhập bọn, Vương Luân lại tìm cách đuổi, Lâm Xung bị Ngô Dụng khích, giết Vương Luân và nhường ghế đầu cho Triều Cái.
 
-**Hành Giả Võ Tòng** nổi tiếng nhất qua hai đoạn: **đánh hổ** ở Cảnh Dương Cương và **báo thù** cho anh trai **Võ Đại Lang**. Hổ trong truyện không chỉ là thú dữ — đó là **nguy hiểm tuyệt đối** mà xã hội công nhận bằng tiền thưởng; đánh được hổ là khẳng định **sức người** vượt ngoài phép tắc. Còn mạch Phan Kim Liên — Tây Môn Khánh là mạch **đời tư**: phản bội, độc ác, dục vọng. Võ Tòng báo thù tàn khốc, rồi đầu thú, chịu đánh, bị đày **Man Châu**.
+Sau đó ông là một trong năm hổ tướng kỵ binh. Khi Cao Cầu thân chinh đánh Lương Sơn rồi bị bắt, ông nhìn Cao Cầu trừng trừng (bản 120 hồi có chi tiết này), nhưng Tống Giang vẫn thả hắn. Đánh xong Phương Lạp, Lâm Xung bị liệt, nằm ở Hàng Châu sáu tháng dưới tay chăm của Võ Tòng rồi mất, sau Lỗ Trí Thâm nửa năm.
 
-![anh](/assets/img/thuy-hu-5.webp)
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-Ở Man Châu, hắn gặp **Thức Ân** (con trại quan), giúp đánh **Tưởng Môn Thần**, giành lại cho Thức Ân quyền lợi — đó là mảng **ân nghĩa giang hồ** đẹp. Nhưng **Trương Đô Giám** và bọn tay chân giăng mưu, vu oan, suýt lấy mạng Võ Tòng; hắn trốn thoát, **huyết tẩy Phi Vân Phố**, rồi trở lại trả thù từng kẻ. Từ đây Võ Tòng không còn là “người trong luật”: hắn là **máy trả nợ bằng máu**. Lên Lương Sơn, ông là cánh tay phải của nhiều trận; sau chiêu an, ông sống lâu hơn nhiều anh em — trong lòng vừa có **sự sảng khoái** của kẻ đã trả đủ, vừa có **khoảng trống** của người chỉ biết đánh và giết.
+### Dương Chí: Chuyến hàng thứ hai
 
----
+Dương Chí là cháu dòng tướng nhà họ Dương, từng làm quan võ dưới trướng Cao Cầu. Ông được giao chở đá cảnh cho vua, gọi là hoa thạch cương, về kinh thì đắm thuyền ở sông Hoàng Hà, mất sạch hàng nên bỏ trốn. Gặp lúc có ân xá, ông về kinh lo lót để được phục chức. Cao Cầu không nhận, hết tiền, ông đem bán thanh đao gia truyền ngoài chợ, bị tên du côn Ngưu Nhị quấy rầy rồi lỡ tay giết hắn. Ông bị đày đến Đại Danh Phủ.
 
-## Ngô Dụng — trí giả ngồi giữa bàn cờ thiên hạ
+Ở đó Lương Thế Kiệt, tri phủ Đại Danh Phủ, mến tài, giao ông chở lễ mừng thọ Thái Sư Thái Kinh về kinh. Vì sợ lặp lại chuyện cũ nên Dương Chí bắt thuộc hạ đi gấp, đi dưới trời nắng gắt, đánh cả người chậm chân. Đến Hoàng Nê Cương, bảy người đóng giả lái buôn táo ngồi nghỉ cùng, rồi một gã bán rượu ghé qua. Ông nghi, nhưng thấy bảy người kia uống thử không sao nên cho người nhà uống. Rượu có thuốc mê. Cả đoàn gục xuống, lễ vật mất sạch.
+
+Lần thứ hai ông mất hàng, không còn đường về. Gặp Lỗ Trí Thâm, ông cùng Tào Chính giả vờ giải một tên "sư bị đánh thuốc mê" đến Nhị Long Sơn, giết trại chủ Đặng Long và chiếm trại. Sau chiến dịch đánh Phương Lạp, Dương Chí không còn sống để về kinh nhận thưởng. Ông chết vì bệnh giữa chiến dịch, và triều đình truy tặng chức Trung Vũ Lang.
+
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
+
+### Triều Cái và bảy người cướp lễ vật
+
+Triều Cái là trưởng thôn Đông Khê, huyện Vận Thành. Lưu Đường, một gã giang hồ, đến báo tin có chuyến lễ vật mừng thọ Thái Kinh sẽ đi ngang. Triều Cái rủ thêm thầy đồ Ngô Dụng, đạo sĩ Công Tôn Thắng và ba anh em họ Nguyễn làm nghề đánh cá. Cả bọn là bảy người. Gã bán rượu thuốc mê ở Hoàng Nê Cương là Bạch Thắng, đồng bọn của họ.
+
+Việc bại lộ, Bạch Thắng bị bắt, quan sai tìm đến Triều Cái. May có Tống Giang, lúc đó làm lại ở huyện, đến báo trước, còn hai đô đầu Chu Đồng, Lôi Hoành giả vờ bắt rồi cũng thả. Bảy người đánh lui quân đuổi rồi chạy lên Lương Sơn. Vương Luân định đuổi họ như từng đuổi Lâm Xung. Lâm Xung giết Vương Luân, và Triều Cái thành chủ.
+
+Triều Cái không đánh nhiều trận. Ông ngồi giữ trại và để Tống Giang cầm quân. Một lần ông thân chinh đánh Tăng Đầu Thị, nơi nhà họ Tăng cướp ngựa quý của Đoàn Cảnh Trụ và đánh bị thương Lưu Đường. Ông bị tên tẩm độc của Sử Văn Cung bắn trúng mặt, rồi chết, dặn ai bắt được Sử Văn Cung thì làm chủ trại. Người bắt được là Lư Tuấn Nghĩa, nhưng Lư không chịu nhận. Hai người bàn nhau, ai hạ thành trước thì làm chủ: Tống Giang đánh Đông Bình, Lư Tuấn Nghĩa đánh Đông Xương. Tống Giang thắng nên lên làm chủ.
+
+### Ngô Dụng: Cái đầu của Lương Sơn
 
 ![anh](/assets/img/thuy-hu-6.webp)
 
-**Trí Đa Tinh** Ngô Dụng là quân sư: không cầm thương như Lâm Xung, nhưng **mưu kế** là thứ vũ khí làm đổ thành trì và lòng người. Ông giúp **Triều Cái** vụ cướp sinh tài; giúp Tống Giang thoát hiểm; dùng kế **phản gián** ở Giang Châu để **đẩy Tống Giang** về phía Lương Sơn — một cách “cứu” đầy tính toán: cứu người bằng cách **bẻ gãy đường về** của họ. Ngô Dụng tin **nghĩa khí có mục đích**: tụ nghĩa sĩ lại thành lực lượng, lực lượng ấy phải có hướng — hoặc “thay trời hành đạo”, hoặc chiêu an để **chính danh**.
+Ngô Dụng là thầy đồ ở huyện Vận Thành, được gọi là Trí Đa Tinh vì người ta so ông với Gia Cát Lượng. Ông bày kế cướp lễ vật ở Hoàng Nê Cương, rồi khích Lâm Xung giết Vương Luân. Sau đó ông là quân sư của Lương Sơn, và nhiều lần giăng bẫy để mời hảo hán lên núi.
 
-Bi kịch của ông: trí tuệ giúp thắng trận, không giải được **mối nghi kỵ triều đình** sau chiêu an. Khi Tống Giang chết, Ngô Dụng tự vẫn theo (bản phổ biến) — như thể ông nhìn thấy hết **nước cờ cuối** mà không còn quân để gỡ.
+Cách ông mời Lư Tuấn Nghĩa là ví dụ rõ nhất. Ông cải trang thầy bói, đến Đại Danh Phủ, bảo Lư Tuấn Nghĩa rằng trong một trăm ngày sẽ có tai họa, muốn tránh phải đi về hướng đông nam hơn nghìn dặm. Rồi ông viết lên tường nhà bốn câu thơ mà chữ đầu mỗi câu ghép lại thành "Lư Tuấn Nghĩa phản". Ông Lư đi ngang Lương Sơn thì bị bắt, được tiếp đãi tử tế nhưng không chịu ở lại. Trong lúc đó Lương Sơn thả quản gia Lý Cố về, nói chủ đã theo giặc và lấy bài thơ làm bằng chứng.
 
----
+Ngô Dụng ủng hộ Tống Giang làm chủ, nhưng nghi ngờ kế chiêu an. Dẫu vậy ông vẫn theo Tống Giang suốt. Ông là một trong số ít người sống sót qua các chiến dịch và được phong chức quan văn võ kiêm nhiệm. Một đêm ông mơ thấy Tống Giang và Lý Quỳ báo rằng họ bị đầu độc. Ông tìm đến mộ hai người ở Sở Châu, gặp Hoa Vinh cũng vừa có giấc mơ tương tự, và hai người cùng treo cổ trên cây cạnh mộ.
 
-## Triều Cái và nhóm Thất tinh — ngọn sóng đầu
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-**Thác Tháp Thiên Vương** **Triều Cái** (晁盖) dẫn **Thất tinh tụ nghĩa** ở Đông Khê, gây ra vụ **cướp sinh tài** — sự kiện mở toang cửa cho cả trăm số phận. Triều Cái hào phóng, giữ chữ tín, được anh em kính phục. **Ngô Dụng**, **Công Tôn Thắng**, **Lư Đường**, **Tam Nguyễn** (Tiểu Nhị, Tiểu Ngũ, Tiểu Thất), **Bạch Thắng**… gắn bó trong nhóm ấy như **một thể**; họ không phải lý thuyết gia, mà là người làm việc bẩn tay đầu tiên.
+### Tống Giang: Người muốn được chiêu an
 
-Khi **Tống Giang** lên núi, uy danh và mạng lưới quan hệ của Tống Giang dần **lấn** vị trí thủ lĩnh. Triều Cái nhường ngôi — không chỉ vì nghĩa, mà vì **thực tế chính trị**: ai giữ được lòng người và sự hợp pháp nội bộ, người đó cầm cờ. Cuộc đời Triều Cái là khúc dạo đầu: từ một vụ cướp thành **một quân đội**, từ một trại nhỏ thành **Lương Sơn** mang tầm thiên hạ.
+![anh](/assets/img/thuy-hu-2.webp)
 
----
+Tống Giang làm thư lại ở huyện Vận Thành, người thấp, da đen, được gọi là Cập Thời Vũ vì hay giúp người nghèo. Chuyện báo tin cho Triều Cái là lần đầu ông dính vào bọn giặc. Sau đó, Diêm Bà Tích, người ông nạp làm thiếp, tìm thấy thư của Triều Cái trong túi ông. Cô ta đem thư ra đe, đòi ba điều kiện, trong đó có số vàng ông không hề nhận. Ông nổi nóng giết cô, bỏ trốn khỏi huyện.
 
-## Lư Tuấn Nghĩa — phú ông bị kéo vào cuộc chơi không của mình
+Trên đường trốn, ông ở nhà Sài Tiến, kết nghĩa với Võ Tòng, đến tìm Hoa Vinh ở trại Thanh Phong, rồi bị vợ viên chỉ huy Lưu Cao vu là có ý bắt cóc bà ta. Bọn Yến Thuận ở núi Thanh Phong chặn đường cứu ông và Hoa Vinh, về sau Tần Minh, Hoàng Tín cũng theo lên núi. Rồi ông nhận thư báo cha mất, về quê thì cha vẫn khỏe, thư chỉ là cách dụ ông về, và ông bị bắt vì án Diêm Bà Tích. Triều đình nể công cũ nên không xử tử, chỉ thích chữ vào mặt, đày đến Giang Châu.
 
-**Ngọc Kỳ Lân** Lư Tuấn Nghĩa giàu có, võ nghệ tuyệt đỉnh, sống yên ở **Đại Danh Phủ**. Ông không tìm Lương Sơn; **Lương Sơn tìm ông** — qua những mưu kế của Ngô Dụng khiến ông mất nhà, mất danh, không còn đường về phía “triều đình trong sạch”. Trên núi, ông ngồi ghế thứ hai sau Tống Giang, là **biểu tượng sức mạnh** thuần túy bị lôi vào nghĩa khí tập thể.
+Ở Giang Châu, ông kết bạn với Đới Tông, Lý Quỳ, Trương Thuận, rồi một hôm say rượu ở quán bên sông Tầm Dương, ông viết bài thơ lên tường. Hai câu cuối nhắc đến Hoàng Sào. Hoàng Văn Bính thấy và tố lên tri châu Thái Cửu. Đới Tông được sai đi hỏi ý Thái Kinh nhưng lại lên Lương Sơn báo tin. Họ giả thư của Thái Kinh bằng tay Tiêu Nhượng và Kim Đại Kiên, nhưng bị Hoàng Văn Bính vạch lỗi. Tống Giang và Đới Tông bị đưa ra pháp trường. Lương Sơn kéo xuống Giang Châu cứu họ, rồi chở thẳng lên núi.
 
-Chiến dịch đánh phương Bắc và những gì xảy ra sau đó (trong nguyên tác, ông bị hãm hại, chết thảm) nhấn mạnh một thông điệp lạnh: **dù giỏi đến đâu, vẫn là quân cờ** trong tay triều đình hoặc trong tay số phận. Lư Tuấn Nghĩa không đại diện cho “người nghèo nổi loạn”; ông đại diện cho **kẻ mạnh bị hệ thống nuốt**.
+Làm chủ Lương Sơn rồi, ông vẫn không bỏ ý chiêu an. Ông lấy bốn chữ "Thế thiên hành đạo" làm khẩu hiệu, và thả Cao Cầu sau khi bắt được, hy vọng hắn nói giúp với vua. Cao Cầu hứa rồi nuốt lời ngay khi được thả. Cuối cùng Tống Huy Tông cũng cho chiêu an. Sau chiến dịch đánh Phương Lạp, ông được phong quan ở Sở Châu. Bọn gian thần gửi rượu đầu độc nhân danh vua. Biết mình đã uống thuốc độc, ông sợ Lý Quỳ nóng tính sẽ nổi loạn làm hỏng danh tiếng Lương Sơn, bèn mời Lý Quỳ đến, cùng uống hết chỗ rượu độc còn lại.
 
----
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-## Dương Chí — thanh đao lạc lõng giữa đời
+### Võ Tòng: Hổ không đáng sợ bằng người
 
-**Thanh Diện Thú** Dương Chí là hậu duệ họ **Dương gia** tướng quân — dòng máu “đúng” với triều đình mà triều đình không thèm nhận. Mất chức vì làm vỡ hoa thạch, ông lang thang bán đao, đánh nhau, lên **Nhị Long Sơn** cùng lối với Lỗ Trí Thâm. Cuộc đời Dương Chí là câu chuyện **danh không đi với thực**: muốn làm tướng mà không còn cửa; muốn sống đời thường mà không yên. Sau hợp nhất, ông là một trong những **mãnh tướng** xông pha — mỗi lần ra trận là một lần nhắc: vẫn còn những **tài hoa bị vứt bỏ** giữa biên giới của “chính” và “tà”.
+![anh](/assets/img/thuy-hu-5.webp)
 
----
+Võ Tòng vô tình đánh một người đến ngất, tưởng đã giết nên trốn đến nhà Sài Tiến, nơi ông kết nghĩa với Tống Giang. Biết người kia không chết, ông về quê. Qua quán ven đồi Cảnh Dương Cương có cờ "Ba bát không qua cương", ông uống mười tám bát, bỏ ngoài tai lời chủ quán can, và tay không đánh chết một con hổ trên cương, sau khi cây gậy đã gãy. Tri huyện Dương Cốc phong ông làm đô đầu. Ở đây ông gặp lại anh là Võ Đại Lang, bán bánh, người lùn, và chị dâu Phan Kim Liên.
 
-## Thạch Tú — sức nặng của đá và của lòng trung
+Phan Kim Liên tìm cách quyến rũ Võ Tòng, bị mắng thẳng. Võ Tòng đi công cán hai tháng. Khi về, anh đã chết và thi thể bị thiêu. Phan Kim Liên đã ngoại tình với Tây Môn Khánh, nhờ Vương Bà mối lái, rồi cả ba cùng đầu độc Võ Đại Lang. Tri huyện nhận hối lộ nên từ chối thụ lý. Võ Tòng tự xử: mở tiệc cúng anh, buộc Phan Kim Liên khai tội trước hàng xóm, giết nàng, rồi đến Sư Tử Lâu giết Tây Môn Khánh và đi đầu thú. Dân xin giảm án, ông bị thích chữ và đày đến Mạnh Châu.
 
-**Thạch Thiên Vương** Thạch Tú vốn gánh đá, thân hình lực lưỡng, tính thẳng. Ông không mượn danh nho — ông **làm việc nặng** cho đến khi việc nặng ấy đẩy ông vào giang hồ. Trên Lương Sơn, Thạch Tú thường gắn với những phần việc **cần sức và sự kiên nhẫn**; ông tượng trưng cho tầng lớp lao động bị đè nén, không có lời văn chương để biện hộ, chỉ có **trung với anh em** và **ghét kẻ bất công**. Đó là một kiểu anh hùng **thô** nhưng chắc.
+Dọc đường ở Thập Tự Pha, vợ chồng Tôn Nhị Nương và Trương Thanh bỏ thuốc vào rượu định giết ông, nhưng ông giả bộ ngất rồi quật ngã chính Tôn Nhị Nương khi cô đến khiêng. Ở Mạnh Châu, Thi Ân nhờ ông giúp lấy lại quán Khoái Hoạt Lâm đã bị Tưởng Môn Thần chiếm. Ông đánh Tưởng Môn Thần, rồi bị hắn cùng hai viên quan họ Trương vu trộm cắp và sai người giết dọc đường. Thoát chết ở Phi Vân Phố, ông quay lại Uyên Ương Lâu giết cả ba cùng cả nhà một viên quan, mười lăm mạng, và viết lên tường chữ "Kẻ giết người là Võ Tòng, người đánh hổ".
 
----
+Ông trốn, được Tôn Nhị Nương giúp cải trang thành hành giả (nhà sư đi khất thực), nhờ vậy có tên Hành Giả. Ông đến Nhị Long Sơn theo Lỗ Trí Thâm. Giống Lỗ Trí Thâm, ông phản đối việc chiêu an. Trong trận Mục Châu đánh Phương Lạp, một pháp sư của Phương Lạp là Bao Đạo Ất cho thanh kiếm bay chém đứt cánh tay trái ông, Lỗ Trí Thâm cứu ông. Đánh xong, ông không theo bọn về kinh mà ở lại Hàng Châu trông Lâm Xung, rồi ở tháp Lục Hòa tu đến năm tám mươi tuổi.
 
-## Lý Quỳ — lưỡi rìu và bóng ma của “nghĩa” không luật
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-**Hắc Toàn Phong** Lý Quỳ là một trong những nhân vật **đáng sợ** nhất: giết người không chần chừ, nóng như lửa, trung với Tống Giang tuyệt đối. Ông không cần lý lẽ phức tạp — ông cần **mệnh lệnh** và **kẻ thù**. Tống Giang vừa cần Lý Quỳ để **giữ uy và phá vỡ thế trận**, vừa phải **trói** cơn thịnh nộ của ông để khỏi làm hỏng đại cục.
+### Lý Quỳ: Người nóng nhất núi
 
-Kết cục Lý Quỳ uống thuốc độc theo di nguyện Tống Giang là một trong những đoạn **gây tranh cãi** nhất: người ta đọc thấy **tình huynh đệ** — “chết cùng anh”; người ta cũng đọc thấy **sự kiểm soát triệt để** — kẻ nguy hiểm nhất không được sống sau khi người cầm cờ ngã xuống. Lý Quỳ không phải phản diện, nhưng ông là **cảnh báo**: nghĩa khí không có giới hạn pháp lý sẽ biến thành **chém giết vô tội vạ**.
+Lý Quỳ là ngục tốt ở Giang Châu, quê Nghi Thủy, Sơn Đông, bỏ quê vì làm chết người. Ông thương Tống Giang từ lúc gặp, và Tống Giang mến tính thẳng của ông. Một lần đi mua cá cho Tống Giang, Lý Quỳ gây sự với dân bán cá, gặp Trương Thuận. Trên đất liền ông thắng, nhưng bị Trương Thuận lôi xuống nước, suýt chết đuối. Nhờ trận đó họ làm bạn.
 
----
+Khi Lương Sơn đột nhập pháp trường cứu Tống Giang, Lý Quỳ xông vào đầu tiên, chém hết những ai chắn đường, kể cả dân thường, đến khi Triều Cái bắt dừng. Lên Lương Sơn, ông về quê đón mẹ già. Bà bị mù, ông cõng mẹ đi, để bà lại bên đường để tìm nước, quay lại thì bà đã bị hổ ăn thịt. Ông lần theo dấu máu vào hang, giết cả bốn con hổ, trong đó có hai con nhỏ.
 
-## Hai người anh em họ: Giải Trân, Giải Bảo
+Về sau triều đình đầu độc Tống Giang, ông đến Sở Châu theo lời mời và uống chung chén rượu độc cuối. Hồi cuối, hồn hai người báo mộng cho vua Huy Tông về cái chết oan. Nhà vua cho điều tra nhưng không ra kết quả, vì người mang rượu đã chết bí ẩn trên đường về kinh, và chỉ truy phong cho Tống Giang một danh hiệu.
 
-**Giải Trân** và **Giải Bảo** (hay các bản dịch tên khác) là cặp anh em võ nghệ, gắn với những trận đánh và với **tình huynh đệ song song** trong cấu trúc truyện. Họ không mang bi kịch tâm lý sâu như Lâm Xung, nhưng mang **nhịp đánh** nhanh, gọn — chứng minh Lương Sơn không chỉ có mưu kế và khóc than, mà còn có **thép**.
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
----
+### Lư Tuấn Nghĩa và Yến Thanh: Chủ giàu, tớ trung
 
-## Quan Thắng, Tôn Lập, Hồ Diên Nột — mặt trận và ngựa
+Lư Tuấn Nghĩa ở Đại Danh Phủ, là phú hộ có võ nghệ giỏi nhất vùng, được gọi là Ngọc Kỳ Lân. Ông không có lý do gì để lên Lương Sơn, nên Ngô Dụng phải bày kế. Khi bị bắt, ông ở trại vài tháng rồi về nhà thì thấy vợ ngoại tình với quản gia Lý Cố, chính Lý Cố tố ông làm giặc.
 
-**Đại Đao** **Quan Thắng** nổi tiếng hình tượng **Râu dài, đao nặng** — gần với trí nhớ dân gian về **Quan Vũ**, nên nhân vật mang **hào quang tượng trưng** của lòng trung và uy võ. **Tôn Lập** là mãnh tướng, thường xuất hiện trong các trận cần **xông phá**. **Hồ Diên Nột** (Trường Tiên Mãnh) đại diện cho kiểu tướng **dũng mãnh, trực xung** — ít mưu, nhiều lực. Ba người cùng nhiều võ tướng khác tạo thành **lớp “thép”** của Lương Sơn: phía sau Tống Giang và Ngô Dụng là hàng trăm cái tên **đổ máu** cho khẩu hiệu chung.
+Lý Cố hối lộ để giết ông giữa đường đày đến Sa Môn đảo. Người đứng ra cứu là Yến Thanh, một gia nhân khác bị Lý Cố đuổi khỏi nhà, ra giết hai tên sai nha đúng lúc chúng sắp ra tay. Rồi ông bị bắt lại. Thạch Tú lẻn vào pháp trường cứu ông một mình và cả hai cùng bị bắt. Lương Sơn đánh Đại Danh Phủ, lọt vào thành đêm hội đèn và phá ngục cứu cả hai. Lư Tuấn Nghĩa về giết Lý Cố và vợ mình rồi theo Lương Sơn, bắt được Sử Văn Cung nhưng không nhận ghế chủ.
 
----
+Đánh Phương Lạp xong, triều đình phong ông làm quan ở Lư Châu. Bọn gian thần cho rằng nếu giết Tống Giang trước thì Lư Tuấn Nghĩa có thể nổi loạn, nên đã gọi ông về kinh, mời ông rượu ngự ban có thuốc độc. Trên đường về, ông đau bụng dữ dội, đi thuyền qua sông Hoài ở Tứ Châu, rơi xuống nước rồi chết đuối. Yến Thanh thì đã đi từ trước. Đánh Phương Lạp xong, ông khuyên chủ bỏ quan về ở ẩn, chủ không nghe, ông lặng lẽ bỏ đi một mình.
 
-## Hoa Vinh, Từ Ninh — thương pháp và kỷ luật
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
-**Tiểu Lý Quảng** **Hoa Vinh** có thương pháp siêu phàm — nhân vật thường được yêu thích trong phim vì **đẹp trận, đẹp đòn**. **Đại Đao** **Từ Ninh** (cần phân biệt với các “Đại Đao” khác trong truyện tùy bản dịch) gắn với hình ảnh **kỷ luật quân sự** và sự dũng mãnh có chừng. Họ là hai kiểu **tướng chỉnh** — khác hẳn Lý Quỳ hay lối đánh du kích của một số trại nhỏ.
+### Những người khác trên núi
 
----
+Nhiều hảo hán khác lên núi theo những lối riêng, và phần lớn đều có ít nhất một cảnh để nhớ.
 
-## Trương Thuần, Lý Tuấn, Nguyễn Tiểu Nhị — thuỷ quân và mép nước
+Hoa Vinh là quan võ ở trại Thanh Phong. Ông ra tay cứu Tống Giang khi Lưu Cao định bắt, rồi bị bắt cùng Tống Giang trước khi bọn Yến Thuận chặn đường cứu cả hai. Về sau ông là người cùng Ngô Dụng treo cổ bên mộ Tống Giang.
 
-Vì Lương Sơn Bạc là **vùng nước**, **thuỷ chiến** là xương sống. **Trương Thuần**, **Lý Tuấn** và các tướng thuỷ (trong đó có **Nguyễn Tiểu Nhị** — kiểu anh hùng sông nước, thân thiện với mép bờ) biến hồ đầm thành **chiến trường**. Họ nhắc rằng Thủy Hử không chỉ là **cưỡi ngựa trên đất liền** — mà là **sống và chết trên mặt nước**, nơi luật triều đình mỏng như sương.
+Tần Minh, Hô Diên Trác và Quan Thắng đều là tướng triều đình. Tần Minh đi dẹp Tống Giang ở núi Thanh Phong rồi bị ép vào thế phải theo, hai người kia dẫn quân đánh Lương Sơn, bị bắt rồi ở lại. Họ cho thấy Lương Sơn có thể thu cả những người từng cầm quân đi dẹp mình.
 
----
+Thạch Tú giúp Dương Hùng ở Kế Châu, sau đó một mình xông pháp trường cứu Lư Tuấn Nghĩa, và khi Chúc gia trang thất thủ thì chém đầu Chúc Triều Phụng. Tôn Nhị Nương và Trương Thanh mở quán ở Thập Tự Pha, bán bánh bao nhân thịt người. Lỗ Trí Thâm suýt chết ở đó, còn Võ Tòng nhờ cảnh giác mà thoát.
 
-## Thời Thiên — bóng nhẹ trên mái nhà
+Đới Tông, Lý Tuấn, Trương Thuận, Mục Hoằng là những người Tống Giang quen trên đường đi đày. Khi ông bị bắt ở Giang Châu, chính họ đưa thuyền đón cả bọn ra khỏi thành.
 
-**Cổ Thượng Tảo** **Thời Thiên** (时迁) nổi danh **khinh công** và nghề **trộm** — nhảy như bọ chét trên mặt trống, len lỏi nơi không ai ngờ. Ông là cánh tay của các phi vụ cần **tình báo, đột nhập, cứu người trong đêm**. Trong bức tranh Lương Sơn đầy thương và giáp, Thời Thiên là nét **nhẹ** nhưng không thể thiếu: nhiều trận thắng nhờ **mắt và chân** trước khi có thương và đao.
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
----
+### Chiêu an và kết cục chung
 
-## Yến Thanh — thanh niên trung thành bên cạnh Lư Tuấn Nghĩa
+Sau khi 108 người tụ nghĩa, triều đình nhiều lần cử quân đánh nhưng đều thua, có cả Cao Cầu thân chinh. Tống Giang là người thúc ép chuyện chiêu an mạnh nhất. Lỗ Trí Thâm và Võ Tòng phản đối thẳng, Ngô Dụng cũng nghi ngờ. Cuối cùng Huy Tông ra chiếu chiêu an, và Lương Sơn thành đội quân của triều Tống.
 
-**Tiểu Lãng Quân** **Yến Thanh** (燕青) đi theo **Lư Tuấn Nghĩa**, võ nghệ tinh, hay **nỏ**, có phần **tinh mưu** và khéo giao thiệp — khác hẳn kiểu “chỉ biết đánh” của một số tướng. Yến Thanh thường được khán giả phim yêu vì **hình tượng đẹp, trung nghĩa**, và vì ông là một trong những kẻ **ít bị luật truyện xử phũ** nhất ở hồi kết (tùy bản, ông thường là mẫu người **thoát được vòng oan nghiệt** hoặc giữ được phần nào tự do — đối lập với số phận nặng nề của chủ công).
+Họ được sai đánh quân Liêu ở phía bắc, rồi đánh Phương Lạp ở phía nam. Bản 120 hồi thêm hai cuộc nữa, đánh Điền Hổ và Vương Khánh, trước khi đến Phương Lạp. Chiến dịch Phương Lạp là chiến dịch tốn nhiều người nhất, khoảng hai phần ba trong số 108 người chết vì giao tranh hay bệnh. Một số người sống sót về kinh nhận chức, một số, như Võ Tòng, ở lại sống đời thường.
 
----
+Những người nhận chức không được yên. Theo bản 100 hồi, Tống Giang bị đầu độc ở Sở Châu, còn Lư Tuấn Nghĩa chết đuối giữa đường về kinh. Bọn gian thần Cao Cầu, Dương Tiễn, Đồng Quán, Thái Kinh ganh ghét họ, và là kẻ đứng sau cái chết của Tống Giang. Người cầm cờ "thế thiên hành đạo" chết vì chén rượu do chính triều đình gửi đến.
 
-## Lạc Hòa, Tiêu Nhượng — tiếng gọi và nét chữ trong quân
+Bản 70 hồi của Kim Thánh Thán dừng sớm hơn. Ông cắt bỏ toàn bộ phần chiêu an và các chiến dịch sau đó, nên truyện kết ở lúc cả bọn đã tụ nghĩa đủ.
 
-**Thiết Giáo Tử** **Lạc Hòa** (乐和) gắn với **âm nhạc, hiệu lệnh**, là kiểu nhân vật “**văn hóa trong quân**” — không xông trận bằng thương dài nhưng gắn kết tinh thần. **Thánh Thủ Thư Sinh** **Tiêu Nhượng** (萧让) nổi danh **chữ đẹp**, thường phục vụ các kế cần **sắc lệnh giả, văn thư** — nhắc rằng Lương Sơn không chỉ có đao mà còn có **giấy tờ và danh nghĩa** (dù danh nghĩa ấy đôi khi cũng là mồi lừa).
+<div style="border: 1px solid #e6e6e6; margin:48px 0"></div>
 
----
+### Danh sách 108 vị
 
-## Phương Lạp — gương mặt của kẻ đối đầu “đáng kính”
-
-**Phương Lạp** là một trong những đối thủ khiến Lương Sơn phải **nể phần võ nghệ và tổ chức**. Hắn không chỉ là “quan quân ác” — hắn là **hình bóng của triều đình còn sức**: nếu Lương Sơn thắng Phương Lạp bằng mưu và máu, nghĩa là nghĩa khí vẫn phải **trả giá đắt** cho từng bước về phía chiêu an hoặc về phía tan rã.
-
----
-
-## Hỗ Tam Nương, Tôn Nhị Nương, Cố Đại Tẩu — gió và dao trong tay nữ nhi
-
-**Hỗ Tam Nương** võ nghệ cao, từng gắn với trại riêng; sau bị Lương Sơn thu phục, bà được gả cho **Vương Anh** (một số độc giả phản ứng vì **không cân xứng** về hình tượng — đó cũng là phần **phũ phàng** của truyện cổ: phụ nữ mạnh vẫn có thể bị sắp đặt như quân cờ). Bà là hình ảnh **phụ nữ cầm vũ khí**, không đứng ngoài trận mạc.
-
-**Tôn Nhị Nương** cùng **Trương Thanh** (Thái Viên Tử — khác với Trương Thanh Một Vũ Tiễn) gắn với **Thập Tự Phố** — nơi có truyền thuyết “nhân thịt bánh bao”, tượng trưng cho **sinh tồn man rợ** ở vùng ngoài luật. **Cố Đại Tẩu** (mẹ đại trùng) là vợ **Tôn Tân**, gắn Đăng Châu và mối quan hệ với **Tôn Lập** — mô típ **phụ nữ thẳng tính, dám làm**. Tác phẩm không lau sạch quá khứ của họ; khi về Lương Sơn, họ trở thành **một phần quân đội**, nhưng độc giả vẫn nhớ **mặt tối** đã từng được miêu tả — Thủy Hử không phải truyện **trắng đen** dễ nuốt.
-
----
-
-## Kẻ đứng bên kia: Cao Cầu, Tây Môn Khánh, và “luật” của quyền lực
-
-**Cao Cầu** không phải lúc nào cũng xuất hiện như ác nhân cầm đao — hắn là **thủ lĩnh của một mạng lưới** thân tín, tiền bạc, và sự **cười cợt** với luật pháp. **Tây Môn Khánh** đại diện cho loại **ác nhân gần gũi** — dục vọng và phản bội trong nhà, khiến Võ Tòng phải trở thành **hình phạt sống**. Đọc Thủy Hử, ta thấy **phản diện** không chỉ là “xấu” mà là **cấu trúc quyền lực** nuôi họ.
-
----
-
-## Phụ lục — kê đủ một trăm linh tám vị (đúng tọa thứ, tên tiếng Việt)
-
-*Thứ tự dưới đây là **tọa thứ trên bia** ở Lương Sơn (hồi phái anh hùng trong truyện), thống nhất với bảng **Nhất thập bát tướng** phổ biến. **Sử Tiến** (chữ *Sử*, 史進) khác **Thạch Tú** (chữ *Thạch*, 石秀) — có bản cũ gọi cả hai là “Thạch Tú”, dễ nhầm.*
-
-### Ba mươi sáu sao Thiên Cương
+Ba mươi sáu vị đầu là sao Thiên Cương:
 
 | STT | Tinh tú | Hiệu | Họ tên |
 |-----|---------|------|--------|
-| 1 | Thiên Khôi | Hô Bảo Nghĩa | **Tống Giang** |
-| 2 | Thiên Cương | Ngọc Kỳ Lân | **Lư Tuấn Nghĩa** |
-| 3 | Thiên Cơ | Trí Đa Tinh | **Ngô Dụng** |
-| 4 | Thiên Nhàn | Nhập Vân Long | **Công Tôn Thắng** |
-| 5 | Thiên Dũng | Đại Đao | **Quan Thắng** |
-| 6 | Thiên Hùng | Báo Đầu | **Lâm Xung** |
-| 7 | Thiên Mãnh | Tích Lịch Hỏa | **Tần Minh** |
-| 8 | Thiên Uy | Song Tiên | **Hồ Diên Trác** |
-| 9 | Thiên Anh | Tiểu Lý Quảng | **Hoa Vinh** |
-| 10 | Thiên Quý | Tiểu Toàn Phong | **Sài Tiến** |
-| 11 | Thiên Phú | Phác Thiên Điêu | **Lý Ứng** |
-| 12 | Thiên Mãn | Mỹ Nhiệm Công | **Chu Đồng** |
-| 13 | Thiên Cô | Hoa Hòa Thượng | **Lỗ Trí Thâm** |
-| 14 | Thiên Thương | Hành Giả | **Võ Tòng** |
-| 15 | Thiên Lập | Song Thương Tướng | **Đồng Bình** |
-| 16 | Thiên Tiệp | Một Vũ Tiễn | **Trương Thanh** |
-| 17 | Thiên Âm | Thanh Diện Thú | **Dương Chí** |
-| 18 | Thiên Hữu | Kim Thương Thủ | **Từ Ninh** |
-| 19 | Thiên Không | Cấp Tiên Phong | **Tác Siêu** |
-| 20 | Thiên Tốc | Thần Hành Thái Bảo | **Đại Tông** |
-| 21 | Thiên Dị | Xích Phát Quỷ | **Lư Đường** |
-| 22 | Thiên Sát | Hắc Toàn Phong | **Lý Quỳ** |
-| 23 | Thiên Vi | Cửu Văn Long | **Sử Tiến** |
-| 24 | Thiên Cứu | Mộc Già Lạn | **Mục Hoằng** |
-| 25 | Thiên Thoái | Sáp Sí Hổ | **Lôi Hoành** |
-| 26 | Thiên Thọ | Hỗn Giang Long | **Lý Tuấn** |
-| 27 | Thiên Kiếm | Lập Địa Thái Tuế | **Nguyễn Tiểu Nhị** |
-| 28 | Thiên Bình | Thuyền Hoảng Tử | **Trương Hoành** |
-| 29 | Thiên Tội | Đoản Mệnh Nhị Lang | **Nguyễn Tiểu Ngũ** |
-| 30 | Thiên Tổn | Lãng Lý Bạch Điều | **Trương Thuận** |
-| 31 | Thiên Bại | Hoạt Diêm La | **Nguyễn Tiểu Thất** |
-| 32 | Thiên Lao | Bệnh Quán Sách | **Dương Hùng** |
-| 33 | Thiên Tuệ | Liệu Quan Tam Lang | **Thạch Tú** |
-| 34 | Thiên Bạo | Lưỡng Đầu Xà | **Giải Trân** |
-| 35 | Thiên Khốc | Song Vĩ Hạt | **Giải Bảo** |
-| 36 | Thiên Xảo | Lãng Tử | **Yến Thanh** |
+| 1 | Thiên Khôi | Hô Bảo Nghĩa | Tống Giang |
+| 2 | Thiên Cương | Ngọc Kỳ Lân | Lư Tuấn Nghĩa |
+| 3 | Thiên Cơ | Trí Đa Tinh | Ngô Dụng |
+| 4 | Thiên Nhàn | Nhập Vân Long | Công Tôn Thắng |
+| 5 | Thiên Dũng | Đại Đao | Quan Thắng |
+| 6 | Thiên Hùng | Báo Đầu | Lâm Xung |
+| 7 | Thiên Mãnh | Tích Lịch Hỏa | Tần Minh |
+| 8 | Thiên Uy | Song Tiên | Hô Diên Trác |
+| 9 | Thiên Anh | Tiểu Lý Quảng | Hoa Vinh |
+| 10 | Thiên Quý | Tiểu Toàn Phong | Sài Tiến |
+| 11 | Thiên Phú | Phác Thiên Điêu | Lý Ứng |
+| 12 | Thiên Mãn | Mỹ Nhiêm Công | Chu Đồng |
+| 13 | Thiên Cô | Hoa Hòa Thượng | Lỗ Trí Thâm |
+| 14 | Thiên Thương | Hành Giả | Võ Tòng |
+| 15 | Thiên Lập | Song Thương Tướng | Đổng Bình |
+| 16 | Thiên Tiệp | Một Vũ Tiễn | Trương Thanh |
+| 17 | Thiên Ám | Thanh Diện Thú | Dương Chí |
+| 18 | Thiên Hữu | Kim Thương Thủ | Từ Ninh |
+| 19 | Thiên Không | Cấp Tiên Phong | Tác Siêu |
+| 20 | Thiên Tốc | Thần Hành Thái Bảo | Đới Tông |
+| 21 | Thiên Dị | Xích Phát Quỷ | Lưu Đường |
+| 22 | Thiên Sát | Hắc Toàn Phong | Lý Quỳ |
+| 23 | Thiên Vi | Cửu Văn Long | Sử Tiến |
+| 24 | Thiên Cứu | Mộc Già Lạn | Mục Hoằng |
+| 25 | Thiên Thoái | Sáp Sí Hổ | Lôi Hoành |
+| 26 | Thiên Thọ | Hỗn Giang Long | Lý Tuấn |
+| 27 | Thiên Kiếm | Lập Địa Thái Tuế | Nguyễn Tiểu Nhị |
+| 28 | Thiên Bình | Thuyền Hỏa Nhi | Trương Hoành |
+| 29 | Thiên Tội | Đoản Mệnh Nhị Lang | Nguyễn Tiểu Ngũ |
+| 30 | Thiên Tổn | Lãng Lý Bạch Điều | Trương Thuận |
+| 31 | Thiên Bại | Hoạt Diêm La | Nguyễn Tiểu Thất |
+| 32 | Thiên Lao | Bệnh Quán Sách | Dương Hùng |
+| 33 | Thiên Tuệ | Liệu Quan Tam Lang | Thạch Tú |
+| 34 | Thiên Bạo | Lưỡng Đầu Xà | Giải Trân |
+| 35 | Thiên Khốc | Song Vĩ Hạt | Giải Bảo |
+| 36 | Thiên Xảo | Lãng Tử | Yến Thanh |
 
-### Bảy mươi hai sao Địa Sát
+Bảy mươi hai vị còn lại là sao Địa Sát:
 
 | STT | Tinh tú | Hiệu | Họ tên |
 |-----|---------|------|--------|
-| 37 | Địa Khôi | Thần Cơ Quân Sư | **Chu Vũ** |
-| 38 | Địa Sát | Trấn Tam Sơn | **Hoàng Tín** |
-| 39 | Địa Dũng | Bệnh Úy Trì | **Tôn Lập** |
-| 40 | Địa Kiệt | Xú Quận Mã | **Tuyên Tán** |
-| 41 | Địa Hùng | Tỉnh Mộc Hãn | **Hắc Tư Văn** |
-| 42 | Địa Uy | Bách Thắng Tướng | **Hàn Thao** |
-| 43 | Địa Anh | Thiên Mục Tướng | **Bành Dĩ** |
-| 44 | Địa Kỳ | Thánh Thủy Tướng | **Đan Đình Quỳ** |
-| 45 | Địa Mãnh | Thần Hỏa Tướng | **Ngụy Định Quốc** |
-| 46 | Địa Văn | Thánh Thủ Thư Sinh | **Tiêu Nhượng** |
-| 47 | Địa Chính | Thiết Diện Khổng Mục | **Bùi Tuyên** |
-| 48 | Địa Tịch | Ma Vân Kim Sí | **Âu Bằng** |
-| 49 | Địa Hợp | Hỏa Nhãn Toan Nghê | **Đặng Phi** |
-| 50 | Địa Cường | Cẩm Mao Hổ | **Yến Thuận** |
-| 51 | Địa Ám | Cẩm Báo Tử | **Dương Lâm** |
-| 52 | Địa Trục | Oanh Thiên Lôi | **Lăng Chấn** |
-| 53 | Địa Hội | Thần Toán Tử | **Tưởng Kính** |
-| 54 | Địa Tá | Tiểu Ôn Hầu | **Lã Phương** |
-| 55 | Địa Hữu | Tái Nhân Quý | **Quách Thịnh** |
-| 56 | Địa Linh | Thần Y | **An Đạo Toàn** |
-| 57 | Địa Thú | Tử Nhiêm Bá | **Hoàng Phủ Đoan** |
-| 58 | Địa Vi | Ái Cước Hổ | **Vương Anh** |
-| 59 | Địa Tuệ | Nhất Trượng Thanh | **Hỗ Tam Nương** |
-| 60 | Địa Bạo | Táng Môn Thần | **Bạo Húc** |
-| 61 | Địa Nhiên | Hỗn Thế Ma Vương | **Phàn Thuỵ** |
-| 62 | Địa Xương | Mao Đầu Tinh | **Khổng Minh** |
-| 63 | Địa Cuồng | Độc Hỏa Tinh | **Khổng Lượng** |
-| 64 | Địa Phi | Bát Tý Na Tra | **Hạng Sung** |
-| 65 | Địa Tẩu | Phi Thiên Đại Thánh | **Lý Cổn** |
-| 66 | Địa Xảo | Ngọc Tý Tượng | **Kim Đại Kiện** |
-| 67 | Địa Minh | Thiết Địch Tiên | **Mã Lân** |
-| 68 | Địa Tiến | Xuất Động Giao | **Đồng Uy** |
-| 69 | Địa Thoái | Phiên Giang Thần | **Đồng Mãnh** |
-| 70 | Địa Mãn | Ngọc Phạn Can | **Mạnh Khang** |
-| 71 | Địa Toại | Thông Tý Viên | **Hầu Kiện** |
-| 72 | Địa Chu | Khiếu Giản Hổ | **Trần Đạt** |
-| 73 | Địa Ẩn | Bạch Hoa Xà | **Dương Xuân** |
-| 74 | Địa Dị | Bạch Diện Lang Quân | **Trịnh Thiên Thọ** |
-| 75 | Địa Lý | Cửu Vĩ Quy | **Đào Tông Vượng** |
-| 76 | Địa Tuấn | Thiết Phiến Tử | **Tống Thanh** |
-| 77 | Địa Nhạc | Thiết Khiếu Tử | **Lạc Hòa** |
-| 78 | Địa Tiệp | Hoa Hạng Hổ | **Cung Vượng** |
-| 79 | Địa Tốc | Trúng Tiễn Hổ | **Đinh Đắc Tôn** |
-| 80 | Địa Trấn | Tiểu Già Lạn | **Mục Xuân** |
-| 81 | Địa Cơ | Tháo Đạo Quỷ | **Tào Chính** |
-| 82 | Địa Ma | Vân Lý Kim Cương | **Tống Vạn** |
-| 83 | Địa Yêu | Mô Thiên | **Đỗ Thiên** |
-| 84 | Địa U | Bệnh Đại Trùng | **Tiết Vĩnh** |
-| 85 | Địa Phục | Kim Nhãn Biêu | **Thi Ân** |
-| 86 | Địa Tịch | Đả Hổ Tướng | **Lý Trung** |
-| 87 | Địa Không | Tiểu Bá Vương | **Chu Thông** |
-| 88 | Địa Cô | Kim Tiền Báo Tử | **Thang Long** |
-| 89 | Địa Toàn | Quỷ Diện Nhi | **Đỗ Hưng** |
-| 90 | Địa Đoản | Xuất Lâm Long | **Trâu Uyên** |
-| 91 | Địa Giác | Độc Giác Long | **Trâu Nhuận** |
-| 92 | Địa Tù | Hạn Địa Hốt Luật | **Chu Quý** |
-| 93 | Địa Tàng | Tiểu Diện Hổ | **Chu Phú** |
-| 94 | Địa Bình | Thiết Tý Bồ | **Thái Phúc** |
-| 95 | Địa Tổn | Nhất Chi Hoa | **Thái Khánh** |
-| 96 | Địa Nô | Thôi Mệnh Phán Quan | **Lý Lập** |
-| 97 | Địa Sát | Thanh Nhãn Hổ | **Lý Vân** |
-| 98 | Địa Ác | Một Diện Mục | **Tiêu Đĩnh** |
-| 99 | Địa Xú | Thạch Tướng Quân | **Thạch Dũng** |
-| 100 | Địa Số | Tiểu Úy Trì | **Tôn Tân** |
-| 101 | Địa Âm | Mẫu Đại Trùng | **Cố Đại Tẩu** |
-| 102 | Địa Hình | Thái Viên Tử | **Trương Thanh** |
-| 103 | Địa Tráng | Mẫu Dạ Xoa | **Tôn Nhị Nương** |
-| 104 | Địa Liệt | Hoạt Thiểm Bà | **Vương Định Lục** |
-| 105 | Địa Kiện | Hiểm Đạo Thần | **Úc Bảo Tứ** |
-| 106 | Địa Hao | Bạch Nhật Thử | **Bạch Thắng** |
-| 107 | Địa Tặc | Cổ Thượng Tảo | **Thời Thiên** |
-| 108 | Địa Cẩu | Kim Mao Khuyển | **Đoàn Cảnh Trụ** |
+| 37 | Địa Khôi | Thần Cơ Quân Sư | Chu Vũ |
+| 38 | Địa Sát | Trấn Tam Sơn | Hoàng Tín |
+| 39 | Địa Dũng | Bệnh Úy Trì | Tôn Lập |
+| 40 | Địa Kiệt | Xú Quận Mã | Tuyên Tán |
+| 41 | Địa Hùng | Tỉnh Mộc Hãn | Hác Tư Văn |
+| 42 | Địa Uy | Bách Thắng Tướng | Hàn Thao |
+| 43 | Địa Anh | Thiên Mục Tướng | Bành Kỷ |
+| 44 | Địa Kỳ | Thánh Thủy Tướng | Đơn Đình Khuê |
+| 45 | Địa Mãnh | Thần Hỏa Tướng | Ngụy Định Quốc |
+| 46 | Địa Văn | Thánh Thủ Thư Sinh | Tiêu Nhượng |
+| 47 | Địa Chính | Thiết Diện Khổng Mục | Bùi Tuyên |
+| 48 | Địa Khoát | Ma Vân Kim Sí | Âu Bằng |
+| 49 | Địa Hạp | Hỏa Nhãn Toan Nghê | Đặng Phi |
+| 50 | Địa Cường | Cẩm Mao Hổ | Yến Thuận |
+| 51 | Địa Ám | Cẩm Báo Tử | Dương Lâm |
+| 52 | Địa Trục | Oanh Thiên Lôi | Lăng Chấn |
+| 53 | Địa Hội | Thần Toán Tử | Tưởng Kính |
+| 54 | Địa Tá | Tiểu Ôn Hầu | Lã Phương |
+| 55 | Địa Hữu | Tái Nhân Quý | Quách Thịnh |
+| 56 | Địa Linh | Thần Y | An Đạo Toàn |
+| 57 | Địa Thú | Tử Nhiêm Bá | Hoàng Phủ Đoan |
+| 58 | Địa Vi | Ái Cước Hổ | Vương Anh |
+| 59 | Địa Tuệ | Nhất Trượng Thanh | Hỗ Tam Nương |
+| 60 | Địa Bạo | Táng Môn Thần | Bào Húc |
+| 61 | Địa Nhiên | Hỗn Thế Ma Vương | Phàn Thuỵ |
+| 62 | Địa Xương | Mao Đầu Tinh | Khổng Minh |
+| 63 | Địa Cuồng | Độc Hỏa Tinh | Khổng Lượng |
+| 64 | Địa Phi | Bát Tý Na Tra | Hạng Sung |
+| 65 | Địa Tẩu | Phi Thiên Đại Thánh | Lý Cổn |
+| 66 | Địa Xảo | Ngọc Tý Tượng | Kim Đại Kiên |
+| 67 | Địa Minh | Thiết Địch Tiên | Mã Lân |
+| 68 | Địa Tiến | Xuất Động Giao | Đồng Uy |
+| 69 | Địa Thoái | Phiên Giang Thần | Đồng Mãnh |
+| 70 | Địa Mãn | Ngọc Phạn Can | Mạnh Khang |
+| 71 | Địa Toại | Thông Tý Viên | Hầu Kiện |
+| 72 | Địa Chu | Khiêu Giản Hổ | Trần Đạt |
+| 73 | Địa Ẩn | Bạch Hoa Xà | Dương Xuân |
+| 74 | Địa Dị | Bạch Diện Lang Quân | Trịnh Thiên Thọ |
+| 75 | Địa Lý | Cửu Vĩ Quy | Đào Tông Vượng |
+| 76 | Địa Tuấn | Thiết Phiến Tử | Tống Thanh |
+| 77 | Địa Nhạc | Thiết Khiếu Tử | Lạc Hòa |
+| 78 | Địa Tiệp | Hoa Hạng Hổ | Cung Vượng |
+| 79 | Địa Tốc | Trúng Tiễn Hổ | Đinh Đắc Tôn |
+| 80 | Địa Trấn | Tiểu Già Lạn | Mục Xuân |
+| 81 | Địa Kê | Tháo Đao Quỷ | Tào Chính |
+| 82 | Địa Ma | Vân Lý Kim Cương | Tống Vạn |
+| 83 | Địa Yêu | Mô Trước Thiên | Đỗ Thiên |
+| 84 | Địa U | Bệnh Đại Trùng | Tiết Vĩnh |
+| 85 | Địa Phục | Kim Nhãn Bưu | Thi Ân |
+| 86 | Địa Tích | Đả Hổ Tướng | Lý Trung |
+| 87 | Địa Không | Tiểu Bá Vương | Chu Thông |
+| 88 | Địa Cô | Kim Tiền Báo Tử | Thang Long |
+| 89 | Địa Toàn | Quỷ Diện Nhi | Đỗ Hưng |
+| 90 | Địa Đoản | Xuất Lâm Long | Trâu Uyên |
+| 91 | Địa Giác | Độc Giác Long | Trâu Nhuận |
+| 92 | Địa Tù | Hạn Địa Hốt Luật | Chu Quý |
+| 93 | Địa Tàng | Tiếu Diện Hổ | Chu Phú |
+| 94 | Địa Bình | Thiết Tý Bác | Thái Phúc |
+| 95 | Địa Tổn | Nhất Chi Hoa | Thái Khánh |
+| 96 | Địa Nô | Thôi Mệnh Phán Quan | Lý Lập |
+| 97 | Địa Sát | Thanh Nhãn Hổ | Lý Vân |
+| 98 | Địa Ác | Một Diện Mục | Tiêu Đĩnh |
+| 99 | Địa Xú | Thạch Tướng Quân | Thạch Dũng |
+| 100 | Địa Số | Tiểu Úy Trì | Tôn Tân |
+| 101 | Địa Âm | Mẫu Đại Trùng | Cố Đại Tẩu |
+| 102 | Địa Hình | Thái Viên Tử | Trương Thanh |
+| 103 | Địa Tráng | Mẫu Dạ Xoa | Tôn Nhị Nương |
+| 104 | Địa Liệt | Hoạt Thiểm Bà | Vương Định Lục |
+| 105 | Địa Kiện | Hiểm Đạo Thần | Úc Bảo Tứ |
+| 106 | Địa Hao | Bạch Nhật Thử | Bạch Thắng |
+| 107 | Địa Tặc | Cổ Thượng Tảo | Thời Thiên |
+| 108 | Địa Cẩu | Kim Mao Khuyển | Đoàn Cảnh Trụ |
 
-*Hai **Trương Thanh** ở bảng Thiên Cương (16 — Một Vũ Tiễn) và Địa Sát (102 — Thái Viên Tử) là hai người khác hẳn nhau.*
-
-### Một số nhân vật quan trọng **không** nằm trong 108 (để khỏi nhầm)
-
-| Tên thường dùng (Việt) | Ghi chú ngắn |
-|------------------------|--------------|
-| **Triều Cái** (**Thác Tháp Thiên Vương**, 晁盖) | Thủ lĩnh trước Tống Giang; **chết trước** khi xếp tọa thứ một trăm linh tám, nên không có trong bia. |
-| **Vương Luân**, **Bạch Thắng** (trong vụ sinh tài), v.v. | Nhân vật quanh Triều Cái — Bạch Thắng sau này là một trong 108. |
-| **Vương Luân** (Bạch Y Tú Sĩ) | Chủ trại Lương Sơn đời đầu, bị Lâm Xung giết. |
-| **Cao Cầu**, **Tây Môn Khánh**, **Phan Kim Liên**, **Phương Lạp** | Quan lại / thế lực đối địch, không thuộc 108. |
-
----
-
-## Sau chiêu an: khi “trung” gặp “nghi”
-
-Phần sau chiêu an — các chiến dịch, những chết chóc, nỗi **nghi kỵ** của triều đình — là nơi **vỏ anh hùng** bong ra. Tống Giang muốn **chính danh** cho anh em; triều đình muốn **dùng xong rồi tiêu diệt hoặc chia rẽ**. Nhiều nhân vật chết **không oanh liệt** như trên sách võ hiệp lý tưởng — họ chết vì **mệnh lệnh**, vì **thuốc độc**, vì **phản bội**, vì **kiệt sức**. Đó là đoạn **dài và u ám** của nguyên tác; phim thường cô đọc lại, nhưng ai đọc truyện đủ dài sẽ hiểu: Thủy Hử kết bằng **sự mệt mỏi**, không chỉ bằng chiến thắng.
-
----
-
-## Lời kết
-
-Thủy Hử không kể về “anh hùng hoàn hảo”. Tống Giang mơ chiêu an; Lý Quỳ giết người như chém chuối; nhiều nhân vật có vết đen trong quá khứ; nhiều nữ nhân vật chịu **sắp đặt** theo logic nam quyền. Nhưng chính sự **không hoàn hảo** ấy khiến từng cuộc đời có hơi thở: họ là những kẻ bị lịch sử và bản tính đẩy vào Lương Sơn, rồi cùng nhau viết một bản anh hùng ca **đẫm máu và mơ hồ** — mơ về công lý mà không tin triều đình, mơ về huynh đệ mà cuối cùng vẫn tan trong gió sương của triều đại.
-
-Nếu đọc Thủy Hử chỉ để **ngắm võ**, ta sẽ lỡ; nếu đọc để **nghe từng số phận**, ta mới thấy vì sao truyện này sống lâu hơn nhiều triều đại — không phải vì nó “đúng đạo”, mà vì nó **thật về con người**: vừa cao thượng, vừa nhỏ nhen, vừa dũng mãnh, vừa bị lừa, và luôn **khát một chỗ đứng** giữa nước và đất.
-
----
-
-*Bài viết mang tính văn chương và tóm lược cốt truyện phổ biến; tên nhân vật theo các bản dịch Hán–Việt thông dụng, có thể lệch nhẹ theo phim hoặc nhà xuất bản. Các bản phim (Trung Quốc, Hồng Kông, truyền hình) cắt gọt hoặc nhấn mạnh nhân vật khác nhau.*
+Triều Cái không có tên trong bảng vì ông chết trước khi mọi người xếp thứ bậc.
